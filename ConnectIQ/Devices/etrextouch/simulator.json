@@ -1,0 +1,2038 @@
+{
+    "appStorageCapacity": 131072,
+    "constellationConfiguration": [
+        {
+            "configuration": [
+                "GPS L1",
+                "GPS L5",
+                "GALILEO L1",
+                "GALILEO L5",
+                "GLONASS",
+                "BEIDOU L1",
+                "BEIDOU L5",
+                "SATIQ"
+            ],
+            "name": "All SKUs"
+        }
+    ],
+    "display": {
+        "behaviors": [
+            {
+                "gesture": "swipeRight",
+                "id": "previousPage",
+                "maxDistToEdge": 39,
+                "minSwipeDeltaX": 31,
+                "minSwipeDeltaY": 31
+            },
+            {
+                "gesture": "swipeLeft",
+                "id": "nextPage"
+            },
+            {
+                "gesture": "swipeUp"
+            },
+            {
+                "gesture": "swipeDown"
+            },
+            {
+                "gesture": "hold"
+            },
+            {
+                "gesture": "release"
+            },
+            {
+                "gesture": "tap",
+                "id": "onSelect"
+            }
+        ],
+        "isTouch": true,
+        "landscapeOrientation": 0,
+        "location": {
+            "height": 400,
+            "width": 240,
+            "x": 91,
+            "y": 89
+        },
+        "shape": "rectangle"
+    },
+    "fonts": [
+        {
+            "fontSet": "ww",
+            "fonts": [
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "xtiny",
+                    "size": 4.4227,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "tiny",
+                    "size": 5.6863,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "small",
+                    "size": 6.3181,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "medium",
+                    "size": 8.2136,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "large",
+                    "size": 9.4772,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "numberMild",
+                    "size": 13.1926,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "numberMedium",
+                    "size": 15.8311,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "numberHot",
+                    "size": 27.0449,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "numberThaiHot",
+                    "size": 38.2586,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "glanceFont",
+                    "size": 8.2136,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "glanceNumberFont",
+                    "size": 8.2136,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "simExtNumber1",
+                    "size": 8.5752,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "RobotoCondensed-Bold",
+                    "type": "system_ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "type": "system_ttf"
+                }
+            ]
+        }
+    ],
+    "graphicsResourcePoolSize": 1048576,
+    "image": "device.png",
+    "layouts": [
+        {
+            "actionMenu": {
+                "area": {
+                    "height": 0,
+                    "width": 230,
+                    "x": 5,
+                    "y": 82
+                },
+                "colors": {
+                    "background": "EEEEEE",
+                    "entriesSpacing": "3E3E3E",
+                    "text": "000000"
+                },
+                "dismissButton": {
+                    "unselected": {
+                        "height": 47,
+                        "image": "action_menu_dismiss.png",
+                        "width": 47,
+                        "x": 191,
+                        "y": 29
+                    }
+                },
+                "entries": [
+                    {
+                        "alignment": "center",
+                        "height": 48,
+                        "selection": true,
+                        "spacing": 2,
+                        "stringMaxWidth": 230,
+                        "x": 0,
+                        "y": 0
+                    }
+                ],
+                "expands": false,
+                "minimumWidth": 230,
+                "roundedBackground": {
+                    "cornerRadius": 5
+                },
+                "transparentBackground": {
+                    "alpha": 0.6,
+                    "color": "000000"
+                },
+                "type": "partial",
+                "wrapEntries": true
+            },
+            "datafields": {
+                "datafields": [
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "2 Fields A"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "2 Fields B"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "2 Fields C"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "2 Fields D"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields A"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields B"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields C"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields D"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields E"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields F"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "6 Fields A"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "6 Fields B"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "6 Fields C"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "6 Fields D"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 105
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 178
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 58,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 59,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 4,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "simExtNumber1",
+                                    "justification": "center",
+                                    "width": 116,
+                                    "x": 55,
+                                    "y": 47
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 56,
+                                    "y": 19
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 65,
+                                    "width": 116,
+                                    "x": 121,
+                                    "y": 251
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "8 Fields"
+                    }
+                ]
+            },
+            "map": [
+                {
+                    "file": "map_zoom_out.png",
+                    "id": "zoomOut",
+                    "x": 197,
+                    "y": 183
+                },
+                {
+                    "file": "map_zoom_in.png",
+                    "id": "zoomIn",
+                    "x": 197,
+                    "y": 142
+                },
+                {
+                    "file": "map_pinpoint.png",
+                    "id": "pinpoint",
+                    "x": 0,
+                    "y": 139
+                },
+                {
+                    "file": "navigation_pointer.png",
+                    "id": "navigationPointer",
+                    "x": 116,
+                    "y": 250
+                },
+                {
+                    "file": "map_reticle.png",
+                    "id": "centerPointer",
+                    "x": 116,
+                    "y": 210
+                }
+            ],
+            "menu2": {
+                "customTitle": {
+                    "height": 39,
+                    "width": 240,
+                    "x": 0,
+                    "y": 0
+                },
+                "doneButtons": {
+                    "bottom": true
+                },
+                "items": {
+                    "checks": [
+                        {
+                            "alignment": "left",
+                            "disabledIconFile": "menu2_checkbox_off.png",
+                            "enabledIconFile": "menu2_checkbox_on.png",
+                            "x": 19,
+                            "y": 12
+                        },
+                        {
+                            "alignment": "right",
+                            "disabledIconFile": "menu2_checkbox_off.png",
+                            "enabledIconFile": "menu2_checkbox_on.png",
+                            "x": 191,
+                            "y": 14
+                        }
+                    ],
+                    "divider": 2,
+                    "dividerColor": "909090",
+                    "drawDivider": true,
+                    "icons": {
+                        "check": "right",
+                        "icon": "right",
+                        "leftLocation": {
+                            "height": 35,
+                            "width": 35,
+                            "x": 7,
+                            "y": 9
+                        },
+                        "rightLocation": {
+                            "height": 35,
+                            "width": 35,
+                            "x": 198,
+                            "y": 10
+                        },
+                        "toggle": "right"
+                    },
+                    "item": {
+                        "backgroundColor": "E8ECE8",
+                        "height": 55,
+                        "labelFont": "medium",
+                        "subLabelFont": "small",
+                        "width": 230,
+                        "wrapLabel": false,
+                        "xOffset": 10
+                    },
+                    "labelAlignments": {
+                        "basic": "left",
+                        "check": "left",
+                        "icon": "left",
+                        "toggle": "left"
+                    },
+                    "labelXOffsets": {
+                        "basicLeft": 10,
+                        "checkLeft": 55,
+                        "checkRight": -137,
+                        "iconLeft": 31,
+                        "iconRight": -144,
+                        "toggleLeft": 21,
+                        "toggleRihgt": -148
+                    },
+                    "region": {
+                        "height": 55,
+                        "width": 230,
+                        "x": 0,
+                        "y": 0
+                    },
+                    "stringWidths": {
+                        "basic": 220,
+                        "check": 194,
+                        "icon": 182,
+                        "toggle": 195
+                    },
+                    "toggles": [
+                        {
+                            "alignment": "left",
+                            "disabledIconFile": "menu2_toggle_off.png",
+                            "enabledIconFile": "menu2_toggle_on.png",
+                            "x": 0,
+                            "y": 10
+                        },
+                        {
+                            "alignment": "right",
+                            "disabledIconFile": "menu2_toggle_off.png",
+                            "enabledIconFile": "menu2_toggle_on.png",
+                            "x": 204,
+                            "y": 11
+                        }
+                    ]
+                },
+                "mode": "scroll",
+                "title": {
+                    "backButton": {
+                        "height": 27,
+                        "image": "menu2_back.png",
+                        "width": 27,
+                        "x": 4,
+                        "y": 6
+                    },
+                    "backgroundColor": "E0E0E0",
+                    "height": 39,
+                    "textColor": "000000",
+                    "width": 240,
+                    "x": 0,
+                    "y": 0
+                },
+                "titleString": {
+                    "font": "small",
+                    "lineCount": 2,
+                    "width": 185,
+                    "width2": 88,
+                    "x": 129,
+                    "x2": 80,
+                    "y": 16,
+                    "y2": 32
+                }
+            },
+            "orientation": "portrait",
+            "pageIndicator": {
+                "colors": {
+                    "background": "DCDCDC",
+                    "nonSelected": "B3B3B3",
+                    "selected": "000000"
+                },
+                "height": 20,
+                "location": "bottom",
+                "segment": {
+                    "cornerRadius": 10,
+                    "gap": 3,
+                    "height": 6,
+                    "width": 16,
+                    "x": 81,
+                    "y": 385
+                },
+                "timeout": 5000,
+                "type": "flat"
+            },
+            "picker": {
+                "backgroundColor": "E0E0E0",
+                "entries": [
+                    {
+                        "height": 110,
+                        "width": 155,
+                        "x": 43,
+                        "y": 164
+                    }
+                ],
+                "icons": [
+                    {
+                        "height": 45,
+                        "iconFile": "picker_accept.png",
+                        "id": "accept",
+                        "width": 45,
+                        "x": 175,
+                        "y": 197
+                    },
+                    {
+                        "height": 45,
+                        "iconFile": "picker_up_arrow.png",
+                        "id": "next",
+                        "width": 45,
+                        "x": 98,
+                        "y": 87
+                    },
+                    {
+                        "height": 45,
+                        "iconFile": "picker_down_arrow.png",
+                        "id": "previous",
+                        "width": 45,
+                        "x": 98,
+                        "y": 307
+                    }
+                ],
+                "showConfirm": true,
+                "title": {
+                    "height": 39,
+                    "width": 240,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "toast": {
+                "autoDismissTime": 8000,
+                "colors": {
+                    "background": "E0E0E0",
+                    "text": "000000"
+                },
+                "dismissButton": {
+                    "text": {
+                        "label": "OK",
+                        "unselectedYOffset": -3
+                    },
+                    "unselected": {
+                        "height": 49,
+                        "image": "button_unselected.png",
+                        "width": 240,
+                        "x": 0,
+                        "y": 351
+                    }
+                },
+                "height": 400,
+                "icon": {
+                    "height": 40,
+                    "width": 40,
+                    "x": 120,
+                    "y": 102
+                },
+                "text": {
+                    "font": "medium",
+                    "fontSingleLine": "medium",
+                    "height": 30,
+                    "lineCount": 3,
+                    "scroll": false,
+                    "shortenWithEllipsis": false,
+                    "staticJustification": 5,
+                    "width": 226,
+                    "x": 6,
+                    "y": 177
+                },
+                "type": "fullscreen",
+                "width": 282,
+                "x": 0,
+                "y": 0
+            }
+        }
+    ],
+    "ppi": 156,
+    "sensorSampleRate": {
+        "highFrequencyRate": true,
+        "maxAccelRate": 100,
+        "maxGyroRate": 100,
+        "maxMagRate": 50
+    },
+    "solarChargingSupport": false,
+    "watchdogCount": 250000
+}

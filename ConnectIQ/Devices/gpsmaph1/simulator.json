@@ -1,0 +1,2223 @@
+{
+    "appStorageCapacity": 131072,
+    "constellationConfiguration": [
+        {
+            "configuration": [
+                "GPS L1",
+                "GPS L5",
+                "GALILEO L1",
+                "GALILEO L5",
+                "GLONASS",
+                "BEIDOU L1",
+                "BEIDOU L5",
+                "SATIQ"
+            ],
+            "name": "Drisko"
+        }
+    ],
+    "display": {
+        "behaviors": [
+            {
+                "gesture": "swipeRight",
+                "id": "previousPage",
+                "maxDistToEdge": 39,
+                "minSwipeDeltaX": 31,
+                "minSwipeDeltaY": 31
+            },
+            {
+                "gesture": "swipeLeft",
+                "id": "nextPage"
+            },
+            {
+                "gesture": "swipeUp"
+            },
+            {
+                "gesture": "swipeDown"
+            },
+            {
+                "gesture": "hold"
+            },
+            {
+                "gesture": "release"
+            },
+            {
+                "gesture": "tap",
+                "id": "onSelect"
+            }
+        ],
+        "isTouch": true,
+        "landscapeOrientation": 0,
+        "location": {
+            "height": 470,
+            "width": 282,
+            "x": 75,
+            "y": 77
+        },
+        "shape": "rectangle"
+    },
+    "flashlightConfiguration": [
+        {
+            "colors": [
+                "FFFFFF"
+            ],
+            "name": "Drisko"
+        }
+    ],
+    "fonts": [
+        {
+            "fontSet": "ww",
+            "fonts": [
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "xtiny",
+                    "size": 5.6863,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "tiny",
+                    "size": 6.9499,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "small",
+                    "size": 7.5817,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "medium",
+                    "size": 9.4772,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "large",
+                    "size": 11.3726,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "numberMild",
+                    "size": 15.8311,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "numberMedium",
+                    "size": 23.7467,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "numberHot",
+                    "size": 31.6623,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "numberThaiHot",
+                    "size": 44.8549,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "glanceFont",
+                    "size": 9.4772,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "glanceNumberFont",
+                    "size": 9.4772,
+                    "type": "ttf"
+                },
+                {
+                    "filename": "RobotoCondensed-Bold",
+                    "name": "RobotoCondensed-Bold",
+                    "type": "system_ttf"
+                },
+                {
+                    "filename": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "name": "DejaVuGarmin_Rec_with_bionic_numbers",
+                    "type": "system_ttf"
+                }
+            ]
+        }
+    ],
+    "graphicsResourcePoolSize": 1048576,
+    "image": "device.png",
+    "keys": [
+        {
+            "id": "upLeft",
+            "location": {
+                "height": 34,
+                "width": 37,
+                "x": 161,
+                "y": 647
+            },
+            "pressDownSupport": false
+        },
+        {
+            "id": "up",
+            "location": {
+                "height": 34,
+                "width": 38,
+                "x": 198,
+                "y": 647
+            },
+            "pressDownSupport": false
+        },
+        {
+            "id": "upRight",
+            "location": {
+                "height": 34,
+                "width": 36,
+                "x": 236,
+                "y": 647
+            },
+            "pressDownSupport": false
+        },
+        {
+            "behavior": "previousPage",
+            "id": "left",
+            "location": {
+                "height": 29,
+                "width": 37,
+                "x": 161,
+                "y": 681
+            },
+            "pressDownSupport": false
+        },
+        {
+            "behavior": "nextPage",
+            "id": "right",
+            "location": {
+                "height": 29,
+                "width": 36,
+                "x": 236,
+                "y": 681
+            },
+            "pressDownSupport": false
+        },
+        {
+            "id": "downLeft",
+            "location": {
+                "height": 33,
+                "width": 37,
+                "x": 161,
+                "y": 710
+            },
+            "pressDownSupport": false
+        },
+        {
+            "id": "down",
+            "location": {
+                "height": 33,
+                "width": 38,
+                "x": 198,
+                "y": 710
+            },
+            "pressDownSupport": false
+        },
+        {
+            "id": "downRight",
+            "location": {
+                "height": 33,
+                "width": 36,
+                "x": 236,
+                "y": 710
+            },
+            "pressDownSupport": false
+        },
+        {
+            "id": "zin",
+            "location": {
+                "height": 29,
+                "width": 71,
+                "x": 61,
+                "y": 638
+            },
+            "pressDownSupport": false
+        },
+        {
+            "id": "zout",
+            "location": {
+                "height": 29,
+                "width": 69,
+                "x": 300,
+                "y": 638
+            },
+            "pressDownSupport": false
+        },
+        {
+            "id": "find",
+            "location": {
+                "height": 38,
+                "width": 70,
+                "x": 66,
+                "y": 677
+            }
+        },
+        {
+            "behavior": "nextPage",
+            "id": "page",
+            "location": {
+                "height": 36,
+                "width": 72,
+                "x": 293,
+                "y": 678
+            }
+        },
+        {
+            "behavior": "onMenu",
+            "id": "menu",
+            "location": {
+                "height": 34,
+                "width": 71,
+                "x": 290,
+                "y": 725
+            }
+        },
+        {
+            "behavior": "onBack",
+            "id": "esc",
+            "location": {
+                "height": 51,
+                "width": 125,
+                "x": 75,
+                "y": 771
+            }
+        },
+        {
+            "behavior": "onSelect",
+            "id": "enter",
+            "location": {
+                "height": 52,
+                "width": 128,
+                "x": 229,
+                "y": 769
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "actionMenu": {
+                "area": {
+                    "height": 0,
+                    "width": 270,
+                    "x": 6,
+                    "y": 90
+                },
+                "colors": {
+                    "background": "EEEEEE",
+                    "entriesSpacing": "3E3E3E",
+                    "text": "000000"
+                },
+                "dismissButton": {
+                    "unselected": {
+                        "height": 54,
+                        "image": "action_menu_dismiss.png",
+                        "width": 54,
+                        "x": 226,
+                        "y": 29
+                    }
+                },
+                "entries": [
+                    {
+                        "alignment": "center",
+                        "height": 50,
+                        "selection": true,
+                        "spacing": 2,
+                        "stringMaxWidth": 270,
+                        "x": 0,
+                        "y": 0
+                    }
+                ],
+                "expands": false,
+                "minimumWidth": 270,
+                "roundedBackground": {
+                    "cornerRadius": 5
+                },
+                "selectionDisplay": {
+                    "height": 49,
+                    "image": "button_selected.png",
+                    "width": 276,
+                    "x": -3,
+                    "y": 87
+                },
+                "transparentBackground": {
+                    "alpha": 0.6,
+                    "color": "000000"
+                },
+                "type": "partial",
+                "wrapEntries": true
+            },
+            "datafields": {
+                "datafields": [
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "2 Fields A"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "2 Fields B"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "2 Fields C"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "2 Fields D"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields A"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields B"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields C"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields D"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields E"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "4 Fields F"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "6 Fields A"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "6 Fields B"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "6 Fields C"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "6 Fields D"
+                    },
+                    {
+                        "drawBorders": true,
+                        "fields": [
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 32
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 123
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 214
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 68,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 70,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 4,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            },
+                            {
+                                "data": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "width": 137,
+                                    "x": 63,
+                                    "y": 59
+                                },
+                                "label": {
+                                    "font": "small",
+                                    "justification": "center",
+                                    "x": 65,
+                                    "y": 28
+                                },
+                                "labelDisabled": false,
+                                "location": {
+                                    "height": 83,
+                                    "width": 137,
+                                    "x": 142,
+                                    "y": 305
+                                },
+                                "obscurity": []
+                            }
+                        ],
+                        "name": "8 Fields"
+                    }
+                ],
+                "isTouchable": true
+            },
+            "map": [
+                {
+                    "file": "map_zoom_out.png",
+                    "id": "zoomOut",
+                    "x": 236,
+                    "y": 190
+                },
+                {
+                    "file": "map_zoom_in.png",
+                    "id": "zoomIn",
+                    "x": 236,
+                    "y": 142
+                },
+                {
+                    "file": "map_pinpoint.png",
+                    "id": "pinpoint",
+                    "x": 0,
+                    "y": 140
+                },
+                {
+                    "file": "navigation_pointer.png",
+                    "id": "navigationPointer",
+                    "x": 116,
+                    "y": 250
+                },
+                {
+                    "file": "map_reticle.png",
+                    "id": "centerPointer",
+                    "x": 116,
+                    "y": 210
+                }
+            ],
+            "menu2": {
+                "customTitle": {
+                    "height": 44,
+                    "width": 282,
+                    "x": 0,
+                    "y": 0
+                },
+                "doneButtons": {
+                    "bottom": true
+                },
+                "items": {
+                    "checks": [
+                        {
+                            "alignment": "left",
+                            "disabledIconFile": "menu2_checkbox_off.png",
+                            "enabledIconFile": "menu2_checkbox_on.png",
+                            "x": 18,
+                            "y": 11
+                        },
+                        {
+                            "alignment": "right",
+                            "disabledIconFile": "menu2_checkbox_off.png",
+                            "enabledIconFile": "menu2_checkbox_on.png",
+                            "x": 232,
+                            "y": 12
+                        }
+                    ],
+                    "divider": 2,
+                    "dividerColor": "909090",
+                    "drawDivider": true,
+                    "icons": {
+                        "check": "right",
+                        "icon": "right",
+                        "leftLocation": {
+                            "height": 35,
+                            "width": 35,
+                            "x": 7,
+                            "y": 9
+                        },
+                        "rightLocation": {
+                            "height": 35,
+                            "width": 35,
+                            "x": 240,
+                            "y": 7
+                        },
+                        "toggle": "right"
+                    },
+                    "item": {
+                        "activeBackgroundColor": "FFFFFF",
+                        "activeLabelColor": "000000",
+                        "activeRoundedBackground": {
+                            "cornerRadius": 5
+                        },
+                        "backgroundColor": "E8ECE8",
+                        "height": 55,
+                        "labelFont": "medium",
+                        "subLabelFont": "small",
+                        "width": 282,
+                        "wrapLabel": false,
+                        "xOffset": 10
+                    },
+                    "labelAlignments": {
+                        "basic": "left",
+                        "check": "left",
+                        "icon": "left",
+                        "toggle": "left"
+                    },
+                    "labelXOffsets": {
+                        "basicLeft": 10,
+                        "checkLeft": 126,
+                        "checkRight": -157,
+                        "iconLeft": 103,
+                        "iconRight": -100,
+                        "toggleLeft": 166,
+                        "toggleRihgt": -6
+                    },
+                    "region": {
+                        "height": 55,
+                        "width": 282,
+                        "x": 0,
+                        "y": 0
+                    },
+                    "stringWidths": {
+                        "basic": 254,
+                        "check": 370,
+                        "icon": 360,
+                        "toggle": 370
+                    },
+                    "toggles": [
+                        {
+                            "alignment": "left",
+                            "disabledIconFile": "menu2_toggle_off.png",
+                            "enabledIconFile": "menu2_toggle_on.png",
+                            "x": 11,
+                            "y": 7
+                        },
+                        {
+                            "alignment": "right",
+                            "disabledIconFile": "menu2_toggle_off.png",
+                            "enabledIconFile": "menu2_toggle_on.png",
+                            "x": 253,
+                            "y": 8
+                        }
+                    ]
+                },
+                "mode": "scrollButtons",
+                "title": {
+                    "backButton": {
+                        "height": 32,
+                        "image": "menu2_back.png",
+                        "width": 32,
+                        "x": 4,
+                        "y": 6
+                    },
+                    "backgroundColor": "E0E0E0",
+                    "border": {
+                        "color": "909090",
+                        "height": 1,
+                        "width": 282,
+                        "x": 0,
+                        "y": 44
+                    },
+                    "height": 44,
+                    "textColor": "000000",
+                    "width": 282,
+                    "x": 0,
+                    "y": 0
+                },
+                "titleString": {
+                    "font": "small",
+                    "lineCount": 2,
+                    "width": 245,
+                    "width2": 75,
+                    "x": 162,
+                    "x2": 78,
+                    "y": 19,
+                    "y2": 38
+                }
+            },
+            "orientation": "portrait",
+            "pageIndicator": {
+                "colors": {
+                    "background": "DCDCDC",
+                    "nonSelected": "B3B3B3",
+                    "selected": "000000"
+                },
+                "height": 23,
+                "location": "bottom",
+                "segment": {
+                    "cornerRadius": 10,
+                    "gap": 3,
+                    "height": 6,
+                    "width": 16,
+                    "x": 102,
+                    "y": 453
+                },
+                "timeout": 5000,
+                "type": "flat"
+            },
+            "picker": {
+                "backgroundColor": "E0E0E0",
+                "entries": [
+                    {
+                        "height": 132,
+                        "width": 183,
+                        "x": 50,
+                        "y": 191
+                    }
+                ],
+                "icons": [
+                    {
+                        "height": 45,
+                        "iconFile": "picker_accept.png",
+                        "id": "accept",
+                        "width": 45,
+                        "x": 210,
+                        "y": 235
+                    },
+                    {
+                        "height": 45,
+                        "iconFile": "picker_up_arrow.png",
+                        "id": "next",
+                        "width": 45,
+                        "x": 119,
+                        "y": 103
+                    },
+                    {
+                        "height": 45,
+                        "iconFile": "picker_down_arrow.png",
+                        "id": "previous",
+                        "width": 45,
+                        "x": 119,
+                        "y": 367
+                    }
+                ],
+                "showConfirm": true,
+                "title": {
+                    "height": 44,
+                    "width": 282,
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "toast": {
+                "autoDismissTime": 8000,
+                "colors": {
+                    "background": "E0E0E0",
+                    "text": "000000"
+                },
+                "dismissButton": {
+                    "selected": {
+                        "height": 49,
+                        "image": "button_selected.png",
+                        "width": 271,
+                        "x": 5,
+                        "y": 415
+                    },
+                    "text": {
+                        "label": "OK",
+                        "selectedYOffset": -6
+                    },
+                    "unselected": {
+                        "height": 60,
+                        "image": "button_unselected.png",
+                        "width": 282,
+                        "x": 0,
+                        "y": 410
+                    }
+                },
+                "height": 470,
+                "icon": {
+                    "height": 40,
+                    "width": 40,
+                    "x": 141,
+                    "y": 119
+                },
+                "text": {
+                    "font": "medium",
+                    "fontSingleLine": "medium",
+                    "height": 30,
+                    "lineCount": 3,
+                    "scroll": false,
+                    "shortenWithEllipsis": false,
+                    "staticJustification": 5,
+                    "width": 250,
+                    "x": 16,
+                    "y": 219
+                },
+                "type": "fullscreen",
+                "width": 282,
+                "x": 0,
+                "y": 0
+            }
+        }
+    ],
+    "ppi": 156,
+    "sensorSampleRate": {
+        "highFrequencyRate": true,
+        "maxAccelRate": 100,
+        "maxGyroRate": 100,
+        "maxMagRate": 50
+    },
+    "solarChargingSupport": false,
+    "watchdogCount": 250000,
+    "wifiExclusions": [
+        "fitRecording"
+    ]
+}

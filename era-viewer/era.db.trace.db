@@ -1,0 +1,60 @@
+2025-02-22 07:54:13 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-02-22 09:24:16 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-02-28 18:09:39 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-01 09:21:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-02 00:14:06 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-02 18:37:26 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-06 18:43:13 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-06 19:14:02 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-06 19:47:57 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-08 07:58:06 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-08 09:14:02 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-13 20:29:26 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-13 20:58:38 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-24 10:11:08 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]
+2025-03-31 09:59:16 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "DEVELOPERS" уже существует
+Table "DEVELOPERS" already exists; SQL statement:
+CREATE TABLE developers (id INT PRIMARY KEY AUTO_INCREMENT, UUID CHAR(36) NOT NULL UNIQUE, name VARCHAR(255) NOT NULL, keyPath TEXT) [42101-199]

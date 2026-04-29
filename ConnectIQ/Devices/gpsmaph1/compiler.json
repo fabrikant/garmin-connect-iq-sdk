@@ -1,0 +1,166 @@
+{
+    "alphaBlendingSupport": true,
+    "appTypes": [
+        {
+            "memoryLimit": 32768,
+            "type": "background"
+        },
+        {
+            "memoryLimit": 131072,
+            "type": "datafield"
+        },
+        {
+            "memoryLimit": 1048576,
+            "type": "widget"
+        },
+        {
+            "memoryLimit": 2359296,
+            "type": "watchApp"
+        }
+    ],
+    "bitsPerPixel": 16,
+    "deviceFamily": "rectangle-282x470",
+    "deviceGroup": "API level 5.0",
+    "deviceId": "gpsmaph1",
+    "deviceVersion": "1e696c3f7b5811f9e425f0318fcca0c20f2430b8",
+    "displayName": "GPSMAP® H1 / H1i Plus",
+    "displayType": "lcd",
+    "hardwarePartNumber": "010-02920-00",
+    "imageFormats": [
+        "png",
+        "jpg"
+    ],
+    "imageUrl": "https://res.garmin.com/en/products/010-02920-00/g/cf-sm.jpg",
+    "launcherIcon": {
+        "height": 32,
+        "width": 32
+    },
+    "orientation": 0,
+    "partNumbers": [
+        {
+            "connectIQVersion": "5.0.0",
+            "languages": [
+                {
+                    "code": "hrv",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "ces",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "dan",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "dut",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "eng",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "fin",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "fre",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "deu",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "gre",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "heb",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "hun",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "ita",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "nob",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "pol",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "por",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "rus",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "slo",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "slv",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "spa",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "swe",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "ind",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "zsm",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "vie",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "zhs",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "zht",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "jpn",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "kor",
+                    "fontSet": "ww"
+                },
+                {
+                    "code": "tha",
+                    "fontSet": "ww"
+                }
+            ],
+            "number": "006-B4552-00"
+        }
+    ],
+    "resolution": {
+        "height": 470,
+        "width": 282
+    },
+    "screenRotationSupport": false,
+    "webDocDeviceGroup": "Outdoor Handhelds",
+    "worldWidePartNumber": "006-B4552-00"
+}
