@@ -2366,6 +2366,12 @@
             "type": "pulseox"
         }
     ],
+    "sensorSampleRate": {
+        "highFrequencyRate": true,
+        "maxAccelRate": 100,
+        "maxGyroRate": 100,
+        "maxMagRate": 50
+    },
     "watchdogCount": 240000,
     "wifiExclusions": [
         "normal"

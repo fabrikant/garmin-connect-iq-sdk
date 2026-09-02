@@ -24,7 +24,7 @@
     "deviceFamily": "rectangle-246x322",
     "deviceGroup": "API level 6.0",
     "deviceId": "edge540",
-    "deviceVersion": "64e9a617e9472a32c43687e18cd12264b67a820e",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Edge® 540 / 540 Solar",
     "displayType": "lcd",
     "hardwarePartNumber": "010-02694-00",
@@ -37,11 +37,12 @@
         "height": 35,
         "width": 35
     },
+    "maxPrgFilespace": 128000000,
     "orientation": 0,
     "partNumbers": [
         {
             "connectIQVersion": "6.0.0",
-            "firmwareVersion": 3018,
+            "firmwareVersion": 3130,
             "languages": [
                 {
                     "code": "hrv",

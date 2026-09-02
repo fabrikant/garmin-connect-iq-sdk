@@ -24,7 +24,7 @@
     "deviceFamily": "rectangle-282x470",
     "deviceGroup": "API level 6.0",
     "deviceId": "edge1040",
-    "deviceVersion": "64e9a617e9472a32c43687e18cd12264b67a820e",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Edge® 1040 / 1040 Solar",
     "displayType": "lcd",
     "hardwarePartNumber": "010-02503-00",
@@ -37,11 +37,12 @@
         "height": 40,
         "width": 40
     },
+    "maxPrgFilespace": 128000000,
     "orientation": 0,
     "partNumbers": [
         {
             "connectIQVersion": "6.0.0",
-            "firmwareVersion": 3018,
+            "firmwareVersion": 3130,
             "languages": [
                 {
                     "code": "hrv",
@@ -127,8 +128,8 @@
             "number": "006-B3843-00"
         },
         {
-            "connectIQVersion": "5.1.2",
-            "firmwareVersion": 2922,
+            "connectIQVersion": "6.0.0",
+            "firmwareVersion": 3019,
             "languages": [
                 {
                     "code": "eng",

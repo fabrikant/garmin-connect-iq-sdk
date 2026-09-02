@@ -2265,6 +2265,28 @@
                 ],
                 "isTouchable": true
             },
+            "map": [
+                {
+                    "file": "navigation_pointer.png",
+                    "id": "navigationPointer",
+                    "x": 224,
+                    "y": 324
+                },
+                {
+                    "file": "north_pointer.png",
+                    "id": "northPointer",
+                    "x": 72,
+                    "y": 73
+                },
+                {
+                    "file": "map_back.png",
+                    "height": 66,
+                    "id": "back",
+                    "width": 66,
+                    "x": 17,
+                    "y": 16
+                }
+            ],
             "menu2": {
                 "customFooter": {
                     "height": 89,

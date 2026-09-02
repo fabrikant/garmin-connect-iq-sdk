@@ -34,7 +34,7 @@
     "deviceFamily": "round-280x280",
     "deviceGroup": "API level 3.4",
     "deviceId": "descentmk2",
-    "deviceVersion": "6126e9ae3c11c1aed9fd49fb66713a1531a5ac8e",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Descent™ Mk2 / Mk2i",
     "displayType": "mip",
     "faceIt": {
@@ -151,8 +151,8 @@
     },
     "partNumbers": [
         {
-            "connectIQVersion": "3.4.4",
-            "firmwareVersion": 2610,
+            "connectIQVersion": "3.4.5",
+            "firmwareVersion": 2800,
             "languages": [
                 {
                     "code": "ara",
@@ -270,8 +270,8 @@
             "number": "006-B3258-00"
         },
         {
-            "connectIQVersion": "3.4.4",
-            "firmwareVersion": 2620,
+            "connectIQVersion": "3.4.5",
+            "firmwareVersion": 2800,
             "languages": [
                 {
                     "code": "eng",

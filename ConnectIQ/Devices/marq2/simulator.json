@@ -2566,7 +2566,7 @@
         "maxGyroRate": 100,
         "maxMagRate": 50
     },
-    "solarChargingSupport": true,
+    "solarChargingSupport": false,
     "watchdogCount": 240000,
     "wifiExclusions": [
         "normal"

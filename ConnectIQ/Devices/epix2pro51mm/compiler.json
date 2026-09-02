@@ -35,7 +35,7 @@
     "deviceFamily": "round-454x454",
     "deviceGroup": "API level 5.2",
     "deviceId": "epix2pro51mm",
-    "deviceVersion": "5c7ae9cf907f88c116a91dc4ffd75be9b5b7d2e9",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "epix™ Pro (Gen 2) 51mm / D2™ Mach 1 Pro / tactix® 7 – AMOLED Edition",
     "displayType": "amoled",
     "enhancedGraphicSupport": true,
@@ -87,6 +87,7 @@
         "height": 60,
         "width": 60
     },
+    "maxPrgFilespace": 67108864,
     "orientation": 0,
     "partNumbers": [
         {

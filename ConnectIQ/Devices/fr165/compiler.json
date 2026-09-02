@@ -31,7 +31,7 @@
     "deviceFamily": "round-390x390",
     "deviceGroup": "API level 5.2",
     "deviceId": "fr165",
-    "deviceVersion": "5c7ae9cf907f88c116a91dc4ffd75be9b5b7d2e9",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Forerunner® 165",
     "displayType": "amoled",
     "enhancedGraphicSupport": false,
@@ -78,6 +78,7 @@
         "height": 54,
         "width": 54
     },
+    "maxPrgFilespace": 67108864,
     "orientation": 0,
     "partNumbers": [
         {

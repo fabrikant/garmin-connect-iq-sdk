@@ -1,6 +1,6 @@
 {
     "analogHands": {
-        "baseRadius": 23,
+        "baseRadius": 21,
         "colors": {
             "baseCircle": "FFFFFF",
             "foregroundCircle": "000000",
@@ -9,33 +9,33 @@
             "minuteHand": "808080",
             "minuteOutline": "FFFFFF"
         },
-        "foregroundRadius": 11,
+        "foregroundRadius": 8,
         "handRadius": 27,
         "hour": {
             "polyline": [
                 {
-                    "x": -13,
-                    "y": -48
+                    "x": -14,
+                    "y": -46
                 },
                 {
-                    "x": -13,
-                    "y": 118
+                    "x": -14,
+                    "y": 114
                 },
                 {
                     "x": 0,
-                    "y": 133
+                    "y": 131
                 },
                 {
-                    "x": 13,
-                    "y": 118
+                    "x": 14,
+                    "y": 114
                 },
                 {
-                    "x": 13,
-                    "y": -48
+                    "x": 14,
+                    "y": -46
                 },
                 {
-                    "x": -13,
-                    "y": -48
+                    "x": -14,
+                    "y": -46
                 }
             ],
             "position": 270
@@ -44,28 +44,28 @@
         "minute": {
             "polyline": [
                 {
-                    "x": -13,
-                    "y": -48
+                    "x": -14,
+                    "y": -46
                 },
                 {
-                    "x": -13,
-                    "y": 163
+                    "x": -14,
+                    "y": 159
                 },
                 {
                     "x": 0,
-                    "y": 178
+                    "y": 176
                 },
                 {
-                    "x": 13,
-                    "y": 163
+                    "x": 14,
+                    "y": 159
                 },
                 {
-                    "x": 13,
-                    "y": -48
+                    "x": 14,
+                    "y": -46
                 },
                 {
-                    "x": -13,
-                    "y": -48
+                    "x": -14,
+                    "y": -46
                 }
             ],
             "position": 90
@@ -1085,7 +1085,7 @@
                                 },
                                 "labelDisabled": false,
                                 "location": {
-                                    "height": 139,
+                                    "height": 170,
                                     "width": 390,
                                     "x": 0,
                                     "y": 0
@@ -1102,7 +1102,7 @@
                                     "justification": "center",
                                     "width": 183,
                                     "x": 107,
-                                    "y": 143
+                                    "y": 81
                                 },
                                 "label": {
                                     "font": "simExtNumber1",
@@ -1112,10 +1112,10 @@
                                 },
                                 "labelDisabled": false,
                                 "location": {
-                                    "height": 108,
+                                    "height": 97,
                                     "width": 194,
                                     "x": 0,
-                                    "y": 140
+                                    "y": 200
                                 },
                                 "obscurity": [
                                     "left"
@@ -1127,7 +1127,7 @@
                                     "justification": "center",
                                     "width": 183,
                                     "x": 87,
-                                    "y": 143
+                                    "y": 81
                                 },
                                 "label": {
                                     "font": "simExtNumber1",
@@ -1137,10 +1137,10 @@
                                 },
                                 "labelDisabled": false,
                                 "location": {
-                                    "height": 108,
+                                    "height": 97,
                                     "width": 194,
                                     "x": 195,
-                                    "y": 140
+                                    "y": 200
                                 },
                                 "obscurity": [
                                     "right"
@@ -1152,7 +1152,7 @@
                                     "justification": "center",
                                     "width": 344,
                                     "x": 195,
-                                    "y": 109
+                                    "y": 64
                                 },
                                 "label": {
                                     "font": "simExtNumber1",
@@ -1162,10 +1162,10 @@
                                 },
                                 "labelDisabled": false,
                                 "location": {
-                                    "height": 139,
+                                    "height": 97,
                                     "width": 390,
                                     "x": 0,
-                                    "y": 251
+                                    "y": 292
                                 },
                                 "obscurity": [
                                     "left",
@@ -1729,13 +1729,7 @@
                                     "x": 195,
                                     "y": 81
                                 },
-                                "label": {
-                                    "font": "simExtNumber1",
-                                    "justification": "center",
-                                    "x": 195,
-                                    "y": 52
-                                },
-                                "labelDisabled": false,
+                                "labelDisabled": true,
                                 "location": {
                                     "height": 124,
                                     "width": 390,
@@ -1756,13 +1750,7 @@
                                     "x": 97,
                                     "y": 66
                                 },
-                                "label": {
-                                    "font": "simExtNumber1",
-                                    "justification": "center",
-                                    "x": 106,
-                                    "y": 32
-                                },
-                                "labelDisabled": false,
+                                "labelDisabled": true,
                                 "location": {
                                     "height": 97,
                                     "width": 129,
@@ -1781,13 +1769,7 @@
                                     "x": 97,
                                     "y": 66
                                 },
-                                "label": {
-                                    "font": "simExtNumber1",
-                                    "justification": "center",
-                                    "x": 0,
-                                    "y": 50
-                                },
-                                "labelDisabled": false,
+                                "labelDisabled": true,
                                 "location": {
                                     "height": 97,
                                     "width": 195,
@@ -1806,13 +1788,7 @@
                                     "x": 97,
                                     "y": 66
                                 },
-                                "label": {
-                                    "font": "simExtNumber1",
-                                    "justification": "center",
-                                    "x": 98,
-                                    "y": 32
-                                },
-                                "labelDisabled": false,
+                                "labelDisabled": true,
                                 "location": {
                                     "height": 97,
                                     "width": 129,
@@ -1831,13 +1807,7 @@
                                     "x": 97,
                                     "y": 66
                                 },
-                                "label": {
-                                    "font": "simExtNumber1",
-                                    "justification": "center",
-                                    "x": 0,
-                                    "y": 50
-                                },
-                                "labelDisabled": false,
+                                "labelDisabled": true,
                                 "location": {
                                     "height": 97,
                                     "width": 195,
@@ -1856,13 +1826,7 @@
                                     "x": 195,
                                     "y": 55
                                 },
-                                "label": {
-                                    "font": "simExtNumber1",
-                                    "justification": "center",
-                                    "x": 195,
-                                    "y": 39
-                                },
-                                "labelDisabled": false,
+                                "labelDisabled": true,
                                 "location": {
                                     "height": 68,
                                     "width": 390,

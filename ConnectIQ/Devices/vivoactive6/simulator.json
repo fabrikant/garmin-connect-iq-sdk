@@ -3005,7 +3005,7 @@
     "sensorHistory": [
         {
             "interval": 60,
-            "size": 2880,
+            "size": 360,
             "type": "heartrate"
         },
         {

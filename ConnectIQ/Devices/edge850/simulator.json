@@ -1340,7 +1340,7 @@
                                 "obscurity": []
                             }
                         ],
-                        "name": "1 Fields A"
+                        "name": "1 Field A"
                     },
                     {
                         "drawBorders": true,
@@ -1369,7 +1369,7 @@
                                 "obscurity": []
                             }
                         ],
-                        "name": "1 Fields B"
+                        "name": "1 Field B"
                     },
                     {
                         "drawBorders": true,
@@ -1398,7 +1398,7 @@
                                 "obscurity": []
                             }
                         ],
-                        "name": "1 Fields C"
+                        "name": "1 Field C"
                     },
                     {
                         "drawBorders": true,

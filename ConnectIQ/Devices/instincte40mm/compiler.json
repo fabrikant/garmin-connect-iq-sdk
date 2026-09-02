@@ -30,9 +30,9 @@
         "width": 17
     },
     "deviceFamily": "semioctagon-166x166",
-    "deviceGroup": "API level 5.1",
+    "deviceGroup": "API level 6.0",
     "deviceId": "instincte40mm",
-    "deviceVersion": "8fc30743a4191ec19bcafa28e3ffcc2b5a958a17",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Instinct® E 40mm",
     "displayType": "mip",
     "hardwarePartNumber": "010-02932-00",
@@ -53,7 +53,8 @@
     },
     "partNumbers": [
         {
-            "connectIQVersion": "5.1.0",
+            "connectIQVersion": "6.0.2",
+            "firmwareVersion": 1415,
             "languages": [
                 {
                     "code": "ara",

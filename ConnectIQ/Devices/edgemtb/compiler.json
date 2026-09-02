@@ -24,7 +24,7 @@
     "deviceFamily": "rectangle-240x320",
     "deviceGroup": "API level 6.0",
     "deviceId": "edgemtb",
-    "deviceVersion": "64e9a617e9472a32c43687e18cd12264b67a820e",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Edge® MTB",
     "displayType": "lcd",
     "hardwarePartNumber": "010-02993-00",
@@ -33,12 +33,13 @@
         "height": 36,
         "width": 36
     },
+    "maxPrgFilespace": 128000000,
     "orientation": 0,
     "outputColorSpace": "ARGB2222",
     "partNumbers": [
         {
             "connectIQVersion": "6.0.0",
-            "firmwareVersion": 3018,
+            "firmwareVersion": 3130,
             "languages": [
                 {
                     "code": "hrv",

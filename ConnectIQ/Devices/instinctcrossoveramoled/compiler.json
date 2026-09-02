@@ -29,9 +29,9 @@
         "width": 38
     },
     "deviceFamily": "round-390x390",
-    "deviceGroup": "API level 5.1",
+    "deviceGroup": "API level 6.0",
     "deviceId": "instinctcrossoveramoled",
-    "deviceVersion": "ee2c90490395184b79ae3ac26e4ed9ec835c5208",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Instinct® Crossover AMOLED",
     "displayType": "amoled",
     "enhancedGraphicSupport": true,
@@ -44,7 +44,8 @@
     "orientation": 0,
     "partNumbers": [
         {
-            "connectIQVersion": "5.1.0",
+            "connectIQVersion": "6.0.2",
+            "firmwareVersion": 1415,
             "languages": [
                 {
                     "code": "ara",

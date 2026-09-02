@@ -20,7 +20,11 @@
         "behaviors": [
             {
                 "gesture": "swipeRight",
-                "id": "onBack"
+                "id": "onBack",
+                "maxDistToEdge": 81,
+                "maxSwipeDuration": 250,
+                "minSwipeDeltaX": 78,
+                "minSwipeDeltaY": 78
             },
             {
                 "gesture": "swipeLeft"

@@ -576,14 +576,14 @@
                                     "font": "numberMedium",
                                     "justification": "center",
                                     "width": 99,
-                                    "x": 97,
-                                    "y": 49
+                                    "x": 76,
+                                    "y": 50
                                 },
                                 "label": {
                                     "font": "xtiny",
                                     "justification": "center",
-                                    "x": 60,
-                                    "y": 15
+                                    "x": 61,
+                                    "y": 16
                                 },
                                 "labelDisabled": false,
                                 "location": {
@@ -602,14 +602,14 @@
                                     "font": "numberThaiHot",
                                     "justification": "center",
                                     "width": 147,
-                                    "x": 82,
-                                    "y": 54
+                                    "x": 83,
+                                    "y": 55
                                 },
                                 "label": {
                                     "font": "xtiny",
                                     "justification": "center",
-                                    "x": 89,
-                                    "y": 14
+                                    "x": 90,
+                                    "y": 15
                                 },
                                 "labelDisabled": false,
                                 "location": {
@@ -625,14 +625,14 @@
                                     "font": "numberMedium",
                                     "justification": "center",
                                     "width": 82,
-                                    "x": 80,
-                                    "y": 44
+                                    "x": 81,
+                                    "y": 45
                                 },
                                 "label": {
                                     "font": "xtiny",
                                     "justification": "center",
-                                    "x": 82,
-                                    "y": 14
+                                    "x": 83,
+                                    "y": 15
                                 },
                                 "labelDisabled": false,
                                 "location": {

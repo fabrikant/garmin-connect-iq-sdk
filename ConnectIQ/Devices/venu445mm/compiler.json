@@ -35,7 +35,7 @@
     "deviceFamily": "round-454x454",
     "deviceGroup": "API level 6.0",
     "deviceId": "venu445mm",
-    "deviceVersion": "64e9a617e9472a32c43687e18cd12264b67a820e",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Venu® 4 45mm / D2™ Air X15",
     "displayType": "amoled",
     "enhancedGraphicSupport": true,
@@ -50,11 +50,12 @@
         "height": 65,
         "width": 65
     },
+    "maxPrgFilespace": 67108864,
     "orientation": 0,
     "partNumbers": [
         {
-            "connectIQVersion": "6.0.0",
-            "firmwareVersion": 1628,
+            "connectIQVersion": "6.0.2",
+            "firmwareVersion": 1733,
             "languages": [
                 {
                     "code": "ara",
@@ -204,8 +205,8 @@
             "number": "006-B4643-00"
         },
         {
-            "connectIQVersion": "6.0.0",
-            "firmwareVersion": 1628,
+            "connectIQVersion": "6.0.2",
+            "firmwareVersion": 1733,
             "languages": [
                 {
                     "code": "ara",

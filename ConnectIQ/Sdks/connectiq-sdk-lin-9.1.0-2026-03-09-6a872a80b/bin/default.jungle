@@ -22,8 +22,8 @@ base.lang.pol = resources-pol
 base.lang.kor = resources-kor
 base.lang.ces = resources-ces
 base.lang.dan = resources-dan
-base.lang.ron = resources-ron
 base.lang.tur = resources-tur
+base.lang.ron = resources-ron
 base.lang.ara = resources-ara
 base.lang.rus = resources-rus
 base.lang.por = resources-por
@@ -66,8 +66,8 @@ round-360x360.lang.pol = $(round-360x360.lang.pol);resources-round-360x360-pol
 round-360x360.lang.kor = $(round-360x360.lang.kor);resources-round-360x360-kor
 round-360x360.lang.ces = $(round-360x360.lang.ces);resources-round-360x360-ces
 round-360x360.lang.dan = $(round-360x360.lang.dan);resources-round-360x360-dan
-round-360x360.lang.ron = $(round-360x360.lang.ron);resources-round-360x360-ron
 round-360x360.lang.tur = $(round-360x360.lang.tur);resources-round-360x360-tur
+round-360x360.lang.ron = $(round-360x360.lang.ron);resources-round-360x360-ron
 round-360x360.lang.ara = $(round-360x360.lang.ara);resources-round-360x360-ara
 round-360x360.lang.rus = $(round-360x360.lang.rus);resources-round-360x360-rus
 round-360x360.lang.por = $(round-360x360.lang.por);resources-round-360x360-por
@@ -110,8 +110,8 @@ semioctagon-166x166.lang.pol = $(semioctagon-166x166.lang.pol);resources-semioct
 semioctagon-166x166.lang.kor = $(semioctagon-166x166.lang.kor);resources-semioctagon-166x166-kor
 semioctagon-166x166.lang.ces = $(semioctagon-166x166.lang.ces);resources-semioctagon-166x166-ces
 semioctagon-166x166.lang.dan = $(semioctagon-166x166.lang.dan);resources-semioctagon-166x166-dan
-semioctagon-166x166.lang.ron = $(semioctagon-166x166.lang.ron);resources-semioctagon-166x166-ron
 semioctagon-166x166.lang.tur = $(semioctagon-166x166.lang.tur);resources-semioctagon-166x166-tur
+semioctagon-166x166.lang.ron = $(semioctagon-166x166.lang.ron);resources-semioctagon-166x166-ron
 semioctagon-166x166.lang.ara = $(semioctagon-166x166.lang.ara);resources-semioctagon-166x166-ara
 semioctagon-166x166.lang.rus = $(semioctagon-166x166.lang.rus);resources-semioctagon-166x166-rus
 semioctagon-166x166.lang.por = $(semioctagon-166x166.lang.por);resources-semioctagon-166x166-por
@@ -154,8 +154,8 @@ rectangle-480x800.lang.pol = $(rectangle-480x800.lang.pol);resources-rectangle-4
 rectangle-480x800.lang.kor = $(rectangle-480x800.lang.kor);resources-rectangle-480x800-kor
 rectangle-480x800.lang.ces = $(rectangle-480x800.lang.ces);resources-rectangle-480x800-ces
 rectangle-480x800.lang.dan = $(rectangle-480x800.lang.dan);resources-rectangle-480x800-dan
-rectangle-480x800.lang.ron = $(rectangle-480x800.lang.ron);resources-rectangle-480x800-ron
 rectangle-480x800.lang.tur = $(rectangle-480x800.lang.tur);resources-rectangle-480x800-tur
+rectangle-480x800.lang.ron = $(rectangle-480x800.lang.ron);resources-rectangle-480x800-ron
 rectangle-480x800.lang.ara = $(rectangle-480x800.lang.ara);resources-rectangle-480x800-ara
 rectangle-480x800.lang.rus = $(rectangle-480x800.lang.rus);resources-rectangle-480x800-rus
 rectangle-480x800.lang.por = $(rectangle-480x800.lang.por);resources-rectangle-480x800-por
@@ -198,8 +198,8 @@ rectangle-205x148.lang.pol = $(rectangle-205x148.lang.pol);resources-rectangle-2
 rectangle-205x148.lang.kor = $(rectangle-205x148.lang.kor);resources-rectangle-205x148-kor
 rectangle-205x148.lang.ces = $(rectangle-205x148.lang.ces);resources-rectangle-205x148-ces
 rectangle-205x148.lang.dan = $(rectangle-205x148.lang.dan);resources-rectangle-205x148-dan
-rectangle-205x148.lang.ron = $(rectangle-205x148.lang.ron);resources-rectangle-205x148-ron
 rectangle-205x148.lang.tur = $(rectangle-205x148.lang.tur);resources-rectangle-205x148-tur
+rectangle-205x148.lang.ron = $(rectangle-205x148.lang.ron);resources-rectangle-205x148-ron
 rectangle-205x148.lang.ara = $(rectangle-205x148.lang.ara);resources-rectangle-205x148-ara
 rectangle-205x148.lang.rus = $(rectangle-205x148.lang.rus);resources-rectangle-205x148-rus
 rectangle-205x148.lang.por = $(rectangle-205x148.lang.por);resources-rectangle-205x148-por
@@ -242,8 +242,8 @@ round-208x208.lang.pol = $(round-208x208.lang.pol);resources-round-208x208-pol
 round-208x208.lang.kor = $(round-208x208.lang.kor);resources-round-208x208-kor
 round-208x208.lang.ces = $(round-208x208.lang.ces);resources-round-208x208-ces
 round-208x208.lang.dan = $(round-208x208.lang.dan);resources-round-208x208-dan
-round-208x208.lang.ron = $(round-208x208.lang.ron);resources-round-208x208-ron
 round-208x208.lang.tur = $(round-208x208.lang.tur);resources-round-208x208-tur
+round-208x208.lang.ron = $(round-208x208.lang.ron);resources-round-208x208-ron
 round-208x208.lang.ara = $(round-208x208.lang.ara);resources-round-208x208-ara
 round-208x208.lang.rus = $(round-208x208.lang.rus);resources-round-208x208-rus
 round-208x208.lang.por = $(round-208x208.lang.por);resources-round-208x208-por
@@ -267,50 +267,6 @@ round-208x208.lang.bul = $(round-208x208.lang.bul);resources-round-208x208-bul
 round-208x208.lang.slv = $(round-208x208.lang.slv);resources-round-208x208-slv
 
 
-# Set the semioctagon-176x176 family qualifier
-semioctagon-176x176 = $(semioctagon)
-semioctagon-176x176.resourcePath = $(semioctagon-176x176.resourcePath);resources-semioctagon-176x176
-semioctagon-176x176.personality = $(semioctagon-176x176.personality);resources-semioctagon-176x176
-
-# Set the semioctagon-176x176 language-specific string resources
-semioctagon-176x176.lang.hun = $(semioctagon-176x176.lang.hun);resources-semioctagon-176x176-hun
-semioctagon-176x176.lang.nob = $(semioctagon-176x176.lang.nob);resources-semioctagon-176x176-nob
-semioctagon-176x176.lang.swe = $(semioctagon-176x176.lang.swe);resources-semioctagon-176x176-swe
-semioctagon-176x176.lang.dut = $(semioctagon-176x176.lang.dut);resources-semioctagon-176x176-dut
-semioctagon-176x176.lang.heb = $(semioctagon-176x176.lang.heb);resources-semioctagon-176x176-heb
-semioctagon-176x176.lang.zhs = $(semioctagon-176x176.lang.zhs);resources-semioctagon-176x176-zhs
-semioctagon-176x176.lang.zht = $(semioctagon-176x176.lang.zht);resources-semioctagon-176x176-zht
-semioctagon-176x176.lang.est = $(semioctagon-176x176.lang.est);resources-semioctagon-176x176-est
-semioctagon-176x176.lang.fin = $(semioctagon-176x176.lang.fin);resources-semioctagon-176x176-fin
-semioctagon-176x176.lang.pol = $(semioctagon-176x176.lang.pol);resources-semioctagon-176x176-pol
-semioctagon-176x176.lang.kor = $(semioctagon-176x176.lang.kor);resources-semioctagon-176x176-kor
-semioctagon-176x176.lang.ces = $(semioctagon-176x176.lang.ces);resources-semioctagon-176x176-ces
-semioctagon-176x176.lang.dan = $(semioctagon-176x176.lang.dan);resources-semioctagon-176x176-dan
-semioctagon-176x176.lang.ron = $(semioctagon-176x176.lang.ron);resources-semioctagon-176x176-ron
-semioctagon-176x176.lang.tur = $(semioctagon-176x176.lang.tur);resources-semioctagon-176x176-tur
-semioctagon-176x176.lang.ara = $(semioctagon-176x176.lang.ara);resources-semioctagon-176x176-ara
-semioctagon-176x176.lang.rus = $(semioctagon-176x176.lang.rus);resources-semioctagon-176x176-rus
-semioctagon-176x176.lang.por = $(semioctagon-176x176.lang.por);resources-semioctagon-176x176-por
-semioctagon-176x176.lang.vie = $(semioctagon-176x176.lang.vie);resources-semioctagon-176x176-vie
-semioctagon-176x176.lang.deu = $(semioctagon-176x176.lang.deu);resources-semioctagon-176x176-deu
-semioctagon-176x176.lang.zsm = $(semioctagon-176x176.lang.zsm);resources-semioctagon-176x176-zsm
-semioctagon-176x176.lang.lit = $(semioctagon-176x176.lang.lit);resources-semioctagon-176x176-lit
-semioctagon-176x176.lang.ita = $(semioctagon-176x176.lang.ita);resources-semioctagon-176x176-ita
-semioctagon-176x176.lang.fre = $(semioctagon-176x176.lang.fre);resources-semioctagon-176x176-fre
-semioctagon-176x176.lang.gre = $(semioctagon-176x176.lang.gre);resources-semioctagon-176x176-gre
-semioctagon-176x176.lang.ukr = $(semioctagon-176x176.lang.ukr);resources-semioctagon-176x176-ukr
-semioctagon-176x176.lang.ind = $(semioctagon-176x176.lang.ind);resources-semioctagon-176x176-ind
-semioctagon-176x176.lang.eng = $(semioctagon-176x176.lang.eng);resources-semioctagon-176x176-eng
-semioctagon-176x176.lang.lav = $(semioctagon-176x176.lang.lav);resources-semioctagon-176x176-lav
-semioctagon-176x176.lang.spa = $(semioctagon-176x176.lang.spa);resources-semioctagon-176x176-spa
-semioctagon-176x176.lang.jpn = $(semioctagon-176x176.lang.jpn);resources-semioctagon-176x176-jpn
-semioctagon-176x176.lang.tha = $(semioctagon-176x176.lang.tha);resources-semioctagon-176x176-tha
-semioctagon-176x176.lang.hrv = $(semioctagon-176x176.lang.hrv);resources-semioctagon-176x176-hrv
-semioctagon-176x176.lang.slo = $(semioctagon-176x176.lang.slo);resources-semioctagon-176x176-slo
-semioctagon-176x176.lang.bul = $(semioctagon-176x176.lang.bul);resources-semioctagon-176x176-bul
-semioctagon-176x176.lang.slv = $(semioctagon-176x176.lang.slv);resources-semioctagon-176x176-slv
-
-
 # Set the rectangle-200x265 family qualifier
 rectangle-200x265 = $(rectangle)
 rectangle-200x265.resourcePath = $(rectangle-200x265.resourcePath);resources-rectangle-200x265
@@ -330,8 +286,8 @@ rectangle-200x265.lang.pol = $(rectangle-200x265.lang.pol);resources-rectangle-2
 rectangle-200x265.lang.kor = $(rectangle-200x265.lang.kor);resources-rectangle-200x265-kor
 rectangle-200x265.lang.ces = $(rectangle-200x265.lang.ces);resources-rectangle-200x265-ces
 rectangle-200x265.lang.dan = $(rectangle-200x265.lang.dan);resources-rectangle-200x265-dan
-rectangle-200x265.lang.ron = $(rectangle-200x265.lang.ron);resources-rectangle-200x265-ron
 rectangle-200x265.lang.tur = $(rectangle-200x265.lang.tur);resources-rectangle-200x265-tur
+rectangle-200x265.lang.ron = $(rectangle-200x265.lang.ron);resources-rectangle-200x265-ron
 rectangle-200x265.lang.ara = $(rectangle-200x265.lang.ara);resources-rectangle-200x265-ara
 rectangle-200x265.lang.rus = $(rectangle-200x265.lang.rus);resources-rectangle-200x265-rus
 rectangle-200x265.lang.por = $(rectangle-200x265.lang.por);resources-rectangle-200x265-por
@@ -355,48 +311,48 @@ rectangle-200x265.lang.bul = $(rectangle-200x265.lang.bul);resources-rectangle-2
 rectangle-200x265.lang.slv = $(rectangle-200x265.lang.slv);resources-rectangle-200x265-slv
 
 
-# Set the semioctagon-163x156 family qualifier
-semioctagon-163x156 = $(semioctagon)
-semioctagon-163x156.resourcePath = $(semioctagon-163x156.resourcePath);resources-semioctagon-163x156
-semioctagon-163x156.personality = $(semioctagon-163x156.personality);resources-semioctagon-163x156
+# Set the semioctagon-176x176 family qualifier
+semioctagon-176x176 = $(semioctagon)
+semioctagon-176x176.resourcePath = $(semioctagon-176x176.resourcePath);resources-semioctagon-176x176
+semioctagon-176x176.personality = $(semioctagon-176x176.personality);resources-semioctagon-176x176
 
-# Set the semioctagon-163x156 language-specific string resources
-semioctagon-163x156.lang.hun = $(semioctagon-163x156.lang.hun);resources-semioctagon-163x156-hun
-semioctagon-163x156.lang.nob = $(semioctagon-163x156.lang.nob);resources-semioctagon-163x156-nob
-semioctagon-163x156.lang.swe = $(semioctagon-163x156.lang.swe);resources-semioctagon-163x156-swe
-semioctagon-163x156.lang.dut = $(semioctagon-163x156.lang.dut);resources-semioctagon-163x156-dut
-semioctagon-163x156.lang.heb = $(semioctagon-163x156.lang.heb);resources-semioctagon-163x156-heb
-semioctagon-163x156.lang.zhs = $(semioctagon-163x156.lang.zhs);resources-semioctagon-163x156-zhs
-semioctagon-163x156.lang.zht = $(semioctagon-163x156.lang.zht);resources-semioctagon-163x156-zht
-semioctagon-163x156.lang.est = $(semioctagon-163x156.lang.est);resources-semioctagon-163x156-est
-semioctagon-163x156.lang.fin = $(semioctagon-163x156.lang.fin);resources-semioctagon-163x156-fin
-semioctagon-163x156.lang.pol = $(semioctagon-163x156.lang.pol);resources-semioctagon-163x156-pol
-semioctagon-163x156.lang.kor = $(semioctagon-163x156.lang.kor);resources-semioctagon-163x156-kor
-semioctagon-163x156.lang.ces = $(semioctagon-163x156.lang.ces);resources-semioctagon-163x156-ces
-semioctagon-163x156.lang.dan = $(semioctagon-163x156.lang.dan);resources-semioctagon-163x156-dan
-semioctagon-163x156.lang.ron = $(semioctagon-163x156.lang.ron);resources-semioctagon-163x156-ron
-semioctagon-163x156.lang.tur = $(semioctagon-163x156.lang.tur);resources-semioctagon-163x156-tur
-semioctagon-163x156.lang.ara = $(semioctagon-163x156.lang.ara);resources-semioctagon-163x156-ara
-semioctagon-163x156.lang.rus = $(semioctagon-163x156.lang.rus);resources-semioctagon-163x156-rus
-semioctagon-163x156.lang.por = $(semioctagon-163x156.lang.por);resources-semioctagon-163x156-por
-semioctagon-163x156.lang.vie = $(semioctagon-163x156.lang.vie);resources-semioctagon-163x156-vie
-semioctagon-163x156.lang.deu = $(semioctagon-163x156.lang.deu);resources-semioctagon-163x156-deu
-semioctagon-163x156.lang.zsm = $(semioctagon-163x156.lang.zsm);resources-semioctagon-163x156-zsm
-semioctagon-163x156.lang.lit = $(semioctagon-163x156.lang.lit);resources-semioctagon-163x156-lit
-semioctagon-163x156.lang.ita = $(semioctagon-163x156.lang.ita);resources-semioctagon-163x156-ita
-semioctagon-163x156.lang.fre = $(semioctagon-163x156.lang.fre);resources-semioctagon-163x156-fre
-semioctagon-163x156.lang.gre = $(semioctagon-163x156.lang.gre);resources-semioctagon-163x156-gre
-semioctagon-163x156.lang.ukr = $(semioctagon-163x156.lang.ukr);resources-semioctagon-163x156-ukr
-semioctagon-163x156.lang.ind = $(semioctagon-163x156.lang.ind);resources-semioctagon-163x156-ind
-semioctagon-163x156.lang.eng = $(semioctagon-163x156.lang.eng);resources-semioctagon-163x156-eng
-semioctagon-163x156.lang.lav = $(semioctagon-163x156.lang.lav);resources-semioctagon-163x156-lav
-semioctagon-163x156.lang.spa = $(semioctagon-163x156.lang.spa);resources-semioctagon-163x156-spa
-semioctagon-163x156.lang.jpn = $(semioctagon-163x156.lang.jpn);resources-semioctagon-163x156-jpn
-semioctagon-163x156.lang.tha = $(semioctagon-163x156.lang.tha);resources-semioctagon-163x156-tha
-semioctagon-163x156.lang.hrv = $(semioctagon-163x156.lang.hrv);resources-semioctagon-163x156-hrv
-semioctagon-163x156.lang.slo = $(semioctagon-163x156.lang.slo);resources-semioctagon-163x156-slo
-semioctagon-163x156.lang.bul = $(semioctagon-163x156.lang.bul);resources-semioctagon-163x156-bul
-semioctagon-163x156.lang.slv = $(semioctagon-163x156.lang.slv);resources-semioctagon-163x156-slv
+# Set the semioctagon-176x176 language-specific string resources
+semioctagon-176x176.lang.hun = $(semioctagon-176x176.lang.hun);resources-semioctagon-176x176-hun
+semioctagon-176x176.lang.nob = $(semioctagon-176x176.lang.nob);resources-semioctagon-176x176-nob
+semioctagon-176x176.lang.swe = $(semioctagon-176x176.lang.swe);resources-semioctagon-176x176-swe
+semioctagon-176x176.lang.dut = $(semioctagon-176x176.lang.dut);resources-semioctagon-176x176-dut
+semioctagon-176x176.lang.heb = $(semioctagon-176x176.lang.heb);resources-semioctagon-176x176-heb
+semioctagon-176x176.lang.zhs = $(semioctagon-176x176.lang.zhs);resources-semioctagon-176x176-zhs
+semioctagon-176x176.lang.zht = $(semioctagon-176x176.lang.zht);resources-semioctagon-176x176-zht
+semioctagon-176x176.lang.est = $(semioctagon-176x176.lang.est);resources-semioctagon-176x176-est
+semioctagon-176x176.lang.fin = $(semioctagon-176x176.lang.fin);resources-semioctagon-176x176-fin
+semioctagon-176x176.lang.pol = $(semioctagon-176x176.lang.pol);resources-semioctagon-176x176-pol
+semioctagon-176x176.lang.kor = $(semioctagon-176x176.lang.kor);resources-semioctagon-176x176-kor
+semioctagon-176x176.lang.ces = $(semioctagon-176x176.lang.ces);resources-semioctagon-176x176-ces
+semioctagon-176x176.lang.dan = $(semioctagon-176x176.lang.dan);resources-semioctagon-176x176-dan
+semioctagon-176x176.lang.tur = $(semioctagon-176x176.lang.tur);resources-semioctagon-176x176-tur
+semioctagon-176x176.lang.ron = $(semioctagon-176x176.lang.ron);resources-semioctagon-176x176-ron
+semioctagon-176x176.lang.ara = $(semioctagon-176x176.lang.ara);resources-semioctagon-176x176-ara
+semioctagon-176x176.lang.rus = $(semioctagon-176x176.lang.rus);resources-semioctagon-176x176-rus
+semioctagon-176x176.lang.por = $(semioctagon-176x176.lang.por);resources-semioctagon-176x176-por
+semioctagon-176x176.lang.vie = $(semioctagon-176x176.lang.vie);resources-semioctagon-176x176-vie
+semioctagon-176x176.lang.deu = $(semioctagon-176x176.lang.deu);resources-semioctagon-176x176-deu
+semioctagon-176x176.lang.zsm = $(semioctagon-176x176.lang.zsm);resources-semioctagon-176x176-zsm
+semioctagon-176x176.lang.lit = $(semioctagon-176x176.lang.lit);resources-semioctagon-176x176-lit
+semioctagon-176x176.lang.ita = $(semioctagon-176x176.lang.ita);resources-semioctagon-176x176-ita
+semioctagon-176x176.lang.fre = $(semioctagon-176x176.lang.fre);resources-semioctagon-176x176-fre
+semioctagon-176x176.lang.gre = $(semioctagon-176x176.lang.gre);resources-semioctagon-176x176-gre
+semioctagon-176x176.lang.ukr = $(semioctagon-176x176.lang.ukr);resources-semioctagon-176x176-ukr
+semioctagon-176x176.lang.ind = $(semioctagon-176x176.lang.ind);resources-semioctagon-176x176-ind
+semioctagon-176x176.lang.eng = $(semioctagon-176x176.lang.eng);resources-semioctagon-176x176-eng
+semioctagon-176x176.lang.lav = $(semioctagon-176x176.lang.lav);resources-semioctagon-176x176-lav
+semioctagon-176x176.lang.spa = $(semioctagon-176x176.lang.spa);resources-semioctagon-176x176-spa
+semioctagon-176x176.lang.jpn = $(semioctagon-176x176.lang.jpn);resources-semioctagon-176x176-jpn
+semioctagon-176x176.lang.tha = $(semioctagon-176x176.lang.tha);resources-semioctagon-176x176-tha
+semioctagon-176x176.lang.hrv = $(semioctagon-176x176.lang.hrv);resources-semioctagon-176x176-hrv
+semioctagon-176x176.lang.slo = $(semioctagon-176x176.lang.slo);resources-semioctagon-176x176-slo
+semioctagon-176x176.lang.bul = $(semioctagon-176x176.lang.bul);resources-semioctagon-176x176-bul
+semioctagon-176x176.lang.slv = $(semioctagon-176x176.lang.slv);resources-semioctagon-176x176-slv
 
 
 # Set the rectangle-420x600 family qualifier
@@ -418,8 +374,8 @@ rectangle-420x600.lang.pol = $(rectangle-420x600.lang.pol);resources-rectangle-4
 rectangle-420x600.lang.kor = $(rectangle-420x600.lang.kor);resources-rectangle-420x600-kor
 rectangle-420x600.lang.ces = $(rectangle-420x600.lang.ces);resources-rectangle-420x600-ces
 rectangle-420x600.lang.dan = $(rectangle-420x600.lang.dan);resources-rectangle-420x600-dan
-rectangle-420x600.lang.ron = $(rectangle-420x600.lang.ron);resources-rectangle-420x600-ron
 rectangle-420x600.lang.tur = $(rectangle-420x600.lang.tur);resources-rectangle-420x600-tur
+rectangle-420x600.lang.ron = $(rectangle-420x600.lang.ron);resources-rectangle-420x600-ron
 rectangle-420x600.lang.ara = $(rectangle-420x600.lang.ara);resources-rectangle-420x600-ara
 rectangle-420x600.lang.rus = $(rectangle-420x600.lang.rus);resources-rectangle-420x600-rus
 rectangle-420x600.lang.por = $(rectangle-420x600.lang.por);resources-rectangle-420x600-por
@@ -443,6 +399,50 @@ rectangle-420x600.lang.bul = $(rectangle-420x600.lang.bul);resources-rectangle-4
 rectangle-420x600.lang.slv = $(rectangle-420x600.lang.slv);resources-rectangle-420x600-slv
 
 
+# Set the semioctagon-163x156 family qualifier
+semioctagon-163x156 = $(semioctagon)
+semioctagon-163x156.resourcePath = $(semioctagon-163x156.resourcePath);resources-semioctagon-163x156
+semioctagon-163x156.personality = $(semioctagon-163x156.personality);resources-semioctagon-163x156
+
+# Set the semioctagon-163x156 language-specific string resources
+semioctagon-163x156.lang.hun = $(semioctagon-163x156.lang.hun);resources-semioctagon-163x156-hun
+semioctagon-163x156.lang.nob = $(semioctagon-163x156.lang.nob);resources-semioctagon-163x156-nob
+semioctagon-163x156.lang.swe = $(semioctagon-163x156.lang.swe);resources-semioctagon-163x156-swe
+semioctagon-163x156.lang.dut = $(semioctagon-163x156.lang.dut);resources-semioctagon-163x156-dut
+semioctagon-163x156.lang.heb = $(semioctagon-163x156.lang.heb);resources-semioctagon-163x156-heb
+semioctagon-163x156.lang.zhs = $(semioctagon-163x156.lang.zhs);resources-semioctagon-163x156-zhs
+semioctagon-163x156.lang.zht = $(semioctagon-163x156.lang.zht);resources-semioctagon-163x156-zht
+semioctagon-163x156.lang.est = $(semioctagon-163x156.lang.est);resources-semioctagon-163x156-est
+semioctagon-163x156.lang.fin = $(semioctagon-163x156.lang.fin);resources-semioctagon-163x156-fin
+semioctagon-163x156.lang.pol = $(semioctagon-163x156.lang.pol);resources-semioctagon-163x156-pol
+semioctagon-163x156.lang.kor = $(semioctagon-163x156.lang.kor);resources-semioctagon-163x156-kor
+semioctagon-163x156.lang.ces = $(semioctagon-163x156.lang.ces);resources-semioctagon-163x156-ces
+semioctagon-163x156.lang.dan = $(semioctagon-163x156.lang.dan);resources-semioctagon-163x156-dan
+semioctagon-163x156.lang.tur = $(semioctagon-163x156.lang.tur);resources-semioctagon-163x156-tur
+semioctagon-163x156.lang.ron = $(semioctagon-163x156.lang.ron);resources-semioctagon-163x156-ron
+semioctagon-163x156.lang.ara = $(semioctagon-163x156.lang.ara);resources-semioctagon-163x156-ara
+semioctagon-163x156.lang.rus = $(semioctagon-163x156.lang.rus);resources-semioctagon-163x156-rus
+semioctagon-163x156.lang.por = $(semioctagon-163x156.lang.por);resources-semioctagon-163x156-por
+semioctagon-163x156.lang.vie = $(semioctagon-163x156.lang.vie);resources-semioctagon-163x156-vie
+semioctagon-163x156.lang.deu = $(semioctagon-163x156.lang.deu);resources-semioctagon-163x156-deu
+semioctagon-163x156.lang.zsm = $(semioctagon-163x156.lang.zsm);resources-semioctagon-163x156-zsm
+semioctagon-163x156.lang.lit = $(semioctagon-163x156.lang.lit);resources-semioctagon-163x156-lit
+semioctagon-163x156.lang.ita = $(semioctagon-163x156.lang.ita);resources-semioctagon-163x156-ita
+semioctagon-163x156.lang.fre = $(semioctagon-163x156.lang.fre);resources-semioctagon-163x156-fre
+semioctagon-163x156.lang.gre = $(semioctagon-163x156.lang.gre);resources-semioctagon-163x156-gre
+semioctagon-163x156.lang.ukr = $(semioctagon-163x156.lang.ukr);resources-semioctagon-163x156-ukr
+semioctagon-163x156.lang.ind = $(semioctagon-163x156.lang.ind);resources-semioctagon-163x156-ind
+semioctagon-163x156.lang.eng = $(semioctagon-163x156.lang.eng);resources-semioctagon-163x156-eng
+semioctagon-163x156.lang.lav = $(semioctagon-163x156.lang.lav);resources-semioctagon-163x156-lav
+semioctagon-163x156.lang.spa = $(semioctagon-163x156.lang.spa);resources-semioctagon-163x156-spa
+semioctagon-163x156.lang.jpn = $(semioctagon-163x156.lang.jpn);resources-semioctagon-163x156-jpn
+semioctagon-163x156.lang.tha = $(semioctagon-163x156.lang.tha);resources-semioctagon-163x156-tha
+semioctagon-163x156.lang.hrv = $(semioctagon-163x156.lang.hrv);resources-semioctagon-163x156-hrv
+semioctagon-163x156.lang.slo = $(semioctagon-163x156.lang.slo);resources-semioctagon-163x156-slo
+semioctagon-163x156.lang.bul = $(semioctagon-163x156.lang.bul);resources-semioctagon-163x156-bul
+semioctagon-163x156.lang.slv = $(semioctagon-163x156.lang.slv);resources-semioctagon-163x156-slv
+
+
 # Set the rectangle-230x303 family qualifier
 rectangle-230x303 = $(rectangle)
 rectangle-230x303.resourcePath = $(rectangle-230x303.resourcePath);resources-rectangle-230x303
@@ -462,8 +462,8 @@ rectangle-230x303.lang.pol = $(rectangle-230x303.lang.pol);resources-rectangle-2
 rectangle-230x303.lang.kor = $(rectangle-230x303.lang.kor);resources-rectangle-230x303-kor
 rectangle-230x303.lang.ces = $(rectangle-230x303.lang.ces);resources-rectangle-230x303-ces
 rectangle-230x303.lang.dan = $(rectangle-230x303.lang.dan);resources-rectangle-230x303-dan
-rectangle-230x303.lang.ron = $(rectangle-230x303.lang.ron);resources-rectangle-230x303-ron
 rectangle-230x303.lang.tur = $(rectangle-230x303.lang.tur);resources-rectangle-230x303-tur
+rectangle-230x303.lang.ron = $(rectangle-230x303.lang.ron);resources-rectangle-230x303-ron
 rectangle-230x303.lang.ara = $(rectangle-230x303.lang.ara);resources-rectangle-230x303-ara
 rectangle-230x303.lang.rus = $(rectangle-230x303.lang.rus);resources-rectangle-230x303-rus
 rectangle-230x303.lang.por = $(rectangle-230x303.lang.por);resources-rectangle-230x303-por
@@ -506,8 +506,8 @@ round-260x260.lang.pol = $(round-260x260.lang.pol);resources-round-260x260-pol
 round-260x260.lang.kor = $(round-260x260.lang.kor);resources-round-260x260-kor
 round-260x260.lang.ces = $(round-260x260.lang.ces);resources-round-260x260-ces
 round-260x260.lang.dan = $(round-260x260.lang.dan);resources-round-260x260-dan
-round-260x260.lang.ron = $(round-260x260.lang.ron);resources-round-260x260-ron
 round-260x260.lang.tur = $(round-260x260.lang.tur);resources-round-260x260-tur
+round-260x260.lang.ron = $(round-260x260.lang.ron);resources-round-260x260-ron
 round-260x260.lang.ara = $(round-260x260.lang.ara);resources-round-260x260-ara
 round-260x260.lang.rus = $(round-260x260.lang.rus);resources-round-260x260-rus
 round-260x260.lang.por = $(round-260x260.lang.por);resources-round-260x260-por
@@ -550,8 +550,8 @@ round-390x390.lang.pol = $(round-390x390.lang.pol);resources-round-390x390-pol
 round-390x390.lang.kor = $(round-390x390.lang.kor);resources-round-390x390-kor
 round-390x390.lang.ces = $(round-390x390.lang.ces);resources-round-390x390-ces
 round-390x390.lang.dan = $(round-390x390.lang.dan);resources-round-390x390-dan
-round-390x390.lang.ron = $(round-390x390.lang.ron);resources-round-390x390-ron
 round-390x390.lang.tur = $(round-390x390.lang.tur);resources-round-390x390-tur
+round-390x390.lang.ron = $(round-390x390.lang.ron);resources-round-390x390-ron
 round-390x390.lang.ara = $(round-390x390.lang.ara);resources-round-390x390-ara
 round-390x390.lang.rus = $(round-390x390.lang.rus);resources-round-390x390-rus
 round-390x390.lang.por = $(round-390x390.lang.por);resources-round-390x390-por
@@ -594,8 +594,8 @@ round-218x218.lang.pol = $(round-218x218.lang.pol);resources-round-218x218-pol
 round-218x218.lang.kor = $(round-218x218.lang.kor);resources-round-218x218-kor
 round-218x218.lang.ces = $(round-218x218.lang.ces);resources-round-218x218-ces
 round-218x218.lang.dan = $(round-218x218.lang.dan);resources-round-218x218-dan
-round-218x218.lang.ron = $(round-218x218.lang.ron);resources-round-218x218-ron
 round-218x218.lang.tur = $(round-218x218.lang.tur);resources-round-218x218-tur
+round-218x218.lang.ron = $(round-218x218.lang.ron);resources-round-218x218-ron
 round-218x218.lang.ara = $(round-218x218.lang.ara);resources-round-218x218-ara
 round-218x218.lang.rus = $(round-218x218.lang.rus);resources-round-218x218-rus
 round-218x218.lang.por = $(round-218x218.lang.por);resources-round-218x218-por
@@ -638,8 +638,8 @@ semiround-215x180.lang.pol = $(semiround-215x180.lang.pol);resources-semiround-2
 semiround-215x180.lang.kor = $(semiround-215x180.lang.kor);resources-semiround-215x180-kor
 semiround-215x180.lang.ces = $(semiround-215x180.lang.ces);resources-semiround-215x180-ces
 semiround-215x180.lang.dan = $(semiround-215x180.lang.dan);resources-semiround-215x180-dan
-semiround-215x180.lang.ron = $(semiround-215x180.lang.ron);resources-semiround-215x180-ron
 semiround-215x180.lang.tur = $(semiround-215x180.lang.tur);resources-semiround-215x180-tur
+semiround-215x180.lang.ron = $(semiround-215x180.lang.ron);resources-semiround-215x180-ron
 semiround-215x180.lang.ara = $(semiround-215x180.lang.ara);resources-semiround-215x180-ara
 semiround-215x180.lang.rus = $(semiround-215x180.lang.rus);resources-semiround-215x180-rus
 semiround-215x180.lang.por = $(semiround-215x180.lang.por);resources-semiround-215x180-por
@@ -682,8 +682,8 @@ rectangle-240x320.lang.pol = $(rectangle-240x320.lang.pol);resources-rectangle-2
 rectangle-240x320.lang.kor = $(rectangle-240x320.lang.kor);resources-rectangle-240x320-kor
 rectangle-240x320.lang.ces = $(rectangle-240x320.lang.ces);resources-rectangle-240x320-ces
 rectangle-240x320.lang.dan = $(rectangle-240x320.lang.dan);resources-rectangle-240x320-dan
-rectangle-240x320.lang.ron = $(rectangle-240x320.lang.ron);resources-rectangle-240x320-ron
 rectangle-240x320.lang.tur = $(rectangle-240x320.lang.tur);resources-rectangle-240x320-tur
+rectangle-240x320.lang.ron = $(rectangle-240x320.lang.ron);resources-rectangle-240x320-ron
 rectangle-240x320.lang.ara = $(rectangle-240x320.lang.ara);resources-rectangle-240x320-ara
 rectangle-240x320.lang.rus = $(rectangle-240x320.lang.rus);resources-rectangle-240x320-rus
 rectangle-240x320.lang.por = $(rectangle-240x320.lang.por);resources-rectangle-240x320-por
@@ -726,8 +726,8 @@ round-454x454.lang.pol = $(round-454x454.lang.pol);resources-round-454x454-pol
 round-454x454.lang.kor = $(round-454x454.lang.kor);resources-round-454x454-kor
 round-454x454.lang.ces = $(round-454x454.lang.ces);resources-round-454x454-ces
 round-454x454.lang.dan = $(round-454x454.lang.dan);resources-round-454x454-dan
-round-454x454.lang.ron = $(round-454x454.lang.ron);resources-round-454x454-ron
 round-454x454.lang.tur = $(round-454x454.lang.tur);resources-round-454x454-tur
+round-454x454.lang.ron = $(round-454x454.lang.ron);resources-round-454x454-ron
 round-454x454.lang.ara = $(round-454x454.lang.ara);resources-round-454x454-ara
 round-454x454.lang.rus = $(round-454x454.lang.rus);resources-round-454x454-rus
 round-454x454.lang.por = $(round-454x454.lang.por);resources-round-454x454-por
@@ -770,8 +770,8 @@ semiround.lang.pol = $(semiround.lang.pol);resources-semiround-pol
 semiround.lang.kor = $(semiround.lang.kor);resources-semiround-kor
 semiround.lang.ces = $(semiround.lang.ces);resources-semiround-ces
 semiround.lang.dan = $(semiround.lang.dan);resources-semiround-dan
-semiround.lang.ron = $(semiround.lang.ron);resources-semiround-ron
 semiround.lang.tur = $(semiround.lang.tur);resources-semiround-tur
+semiround.lang.ron = $(semiround.lang.ron);resources-semiround-ron
 semiround.lang.ara = $(semiround.lang.ara);resources-semiround-ara
 semiround.lang.rus = $(semiround.lang.rus);resources-semiround-rus
 semiround.lang.por = $(semiround.lang.por);resources-semiround-por
@@ -814,8 +814,8 @@ rectangle-148x205.lang.pol = $(rectangle-148x205.lang.pol);resources-rectangle-1
 rectangle-148x205.lang.kor = $(rectangle-148x205.lang.kor);resources-rectangle-148x205-kor
 rectangle-148x205.lang.ces = $(rectangle-148x205.lang.ces);resources-rectangle-148x205-ces
 rectangle-148x205.lang.dan = $(rectangle-148x205.lang.dan);resources-rectangle-148x205-dan
-rectangle-148x205.lang.ron = $(rectangle-148x205.lang.ron);resources-rectangle-148x205-ron
 rectangle-148x205.lang.tur = $(rectangle-148x205.lang.tur);resources-rectangle-148x205-tur
+rectangle-148x205.lang.ron = $(rectangle-148x205.lang.ron);resources-rectangle-148x205-ron
 rectangle-148x205.lang.ara = $(rectangle-148x205.lang.ara);resources-rectangle-148x205-ara
 rectangle-148x205.lang.rus = $(rectangle-148x205.lang.rus);resources-rectangle-148x205-rus
 rectangle-148x205.lang.por = $(rectangle-148x205.lang.por);resources-rectangle-148x205-por
@@ -858,8 +858,8 @@ rectangle-240x400.lang.pol = $(rectangle-240x400.lang.pol);resources-rectangle-2
 rectangle-240x400.lang.kor = $(rectangle-240x400.lang.kor);resources-rectangle-240x400-kor
 rectangle-240x400.lang.ces = $(rectangle-240x400.lang.ces);resources-rectangle-240x400-ces
 rectangle-240x400.lang.dan = $(rectangle-240x400.lang.dan);resources-rectangle-240x400-dan
-rectangle-240x400.lang.ron = $(rectangle-240x400.lang.ron);resources-rectangle-240x400-ron
 rectangle-240x400.lang.tur = $(rectangle-240x400.lang.tur);resources-rectangle-240x400-tur
+rectangle-240x400.lang.ron = $(rectangle-240x400.lang.ron);resources-rectangle-240x400-ron
 rectangle-240x400.lang.ara = $(rectangle-240x400.lang.ara);resources-rectangle-240x400-ara
 rectangle-240x400.lang.rus = $(rectangle-240x400.lang.rus);resources-rectangle-240x400-rus
 rectangle-240x400.lang.por = $(rectangle-240x400.lang.por);resources-rectangle-240x400-por
@@ -902,8 +902,8 @@ rectangle-246x322.lang.pol = $(rectangle-246x322.lang.pol);resources-rectangle-2
 rectangle-246x322.lang.kor = $(rectangle-246x322.lang.kor);resources-rectangle-246x322-kor
 rectangle-246x322.lang.ces = $(rectangle-246x322.lang.ces);resources-rectangle-246x322-ces
 rectangle-246x322.lang.dan = $(rectangle-246x322.lang.dan);resources-rectangle-246x322-dan
-rectangle-246x322.lang.ron = $(rectangle-246x322.lang.ron);resources-rectangle-246x322-ron
 rectangle-246x322.lang.tur = $(rectangle-246x322.lang.tur);resources-rectangle-246x322-tur
+rectangle-246x322.lang.ron = $(rectangle-246x322.lang.ron);resources-rectangle-246x322-ron
 rectangle-246x322.lang.ara = $(rectangle-246x322.lang.ara);resources-rectangle-246x322-ara
 rectangle-246x322.lang.rus = $(rectangle-246x322.lang.rus);resources-rectangle-246x322-rus
 rectangle-246x322.lang.por = $(rectangle-246x322.lang.por);resources-rectangle-246x322-por
@@ -946,8 +946,8 @@ rectangle-320x360.lang.pol = $(rectangle-320x360.lang.pol);resources-rectangle-3
 rectangle-320x360.lang.kor = $(rectangle-320x360.lang.kor);resources-rectangle-320x360-kor
 rectangle-320x360.lang.ces = $(rectangle-320x360.lang.ces);resources-rectangle-320x360-ces
 rectangle-320x360.lang.dan = $(rectangle-320x360.lang.dan);resources-rectangle-320x360-dan
-rectangle-320x360.lang.ron = $(rectangle-320x360.lang.ron);resources-rectangle-320x360-ron
 rectangle-320x360.lang.tur = $(rectangle-320x360.lang.tur);resources-rectangle-320x360-tur
+rectangle-320x360.lang.ron = $(rectangle-320x360.lang.ron);resources-rectangle-320x360-ron
 rectangle-320x360.lang.ara = $(rectangle-320x360.lang.ara);resources-rectangle-320x360-ara
 rectangle-320x360.lang.rus = $(rectangle-320x360.lang.rus);resources-rectangle-320x360-rus
 rectangle-320x360.lang.por = $(rectangle-320x360.lang.por);resources-rectangle-320x360-por
@@ -990,8 +990,8 @@ rectangle-240x240.lang.pol = $(rectangle-240x240.lang.pol);resources-rectangle-2
 rectangle-240x240.lang.kor = $(rectangle-240x240.lang.kor);resources-rectangle-240x240-kor
 rectangle-240x240.lang.ces = $(rectangle-240x240.lang.ces);resources-rectangle-240x240-ces
 rectangle-240x240.lang.dan = $(rectangle-240x240.lang.dan);resources-rectangle-240x240-dan
-rectangle-240x240.lang.ron = $(rectangle-240x240.lang.ron);resources-rectangle-240x240-ron
 rectangle-240x240.lang.tur = $(rectangle-240x240.lang.tur);resources-rectangle-240x240-tur
+rectangle-240x240.lang.ron = $(rectangle-240x240.lang.ron);resources-rectangle-240x240-ron
 rectangle-240x240.lang.ara = $(rectangle-240x240.lang.ara);resources-rectangle-240x240-ara
 rectangle-240x240.lang.rus = $(rectangle-240x240.lang.rus);resources-rectangle-240x240-rus
 rectangle-240x240.lang.por = $(rectangle-240x240.lang.por);resources-rectangle-240x240-por
@@ -1034,8 +1034,8 @@ round-416x416.lang.pol = $(round-416x416.lang.pol);resources-round-416x416-pol
 round-416x416.lang.kor = $(round-416x416.lang.kor);resources-round-416x416-kor
 round-416x416.lang.ces = $(round-416x416.lang.ces);resources-round-416x416-ces
 round-416x416.lang.dan = $(round-416x416.lang.dan);resources-round-416x416-dan
-round-416x416.lang.ron = $(round-416x416.lang.ron);resources-round-416x416-ron
 round-416x416.lang.tur = $(round-416x416.lang.tur);resources-round-416x416-tur
+round-416x416.lang.ron = $(round-416x416.lang.ron);resources-round-416x416-ron
 round-416x416.lang.ara = $(round-416x416.lang.ara);resources-round-416x416-ara
 round-416x416.lang.rus = $(round-416x416.lang.rus);resources-round-416x416-rus
 round-416x416.lang.por = $(round-416x416.lang.por);resources-round-416x416-por
@@ -1078,8 +1078,8 @@ rectangle-448x486.lang.pol = $(rectangle-448x486.lang.pol);resources-rectangle-4
 rectangle-448x486.lang.kor = $(rectangle-448x486.lang.kor);resources-rectangle-448x486-kor
 rectangle-448x486.lang.ces = $(rectangle-448x486.lang.ces);resources-rectangle-448x486-ces
 rectangle-448x486.lang.dan = $(rectangle-448x486.lang.dan);resources-rectangle-448x486-dan
-rectangle-448x486.lang.ron = $(rectangle-448x486.lang.ron);resources-rectangle-448x486-ron
 rectangle-448x486.lang.tur = $(rectangle-448x486.lang.tur);resources-rectangle-448x486-tur
+rectangle-448x486.lang.ron = $(rectangle-448x486.lang.ron);resources-rectangle-448x486-ron
 rectangle-448x486.lang.ara = $(rectangle-448x486.lang.ara);resources-rectangle-448x486-ara
 rectangle-448x486.lang.rus = $(rectangle-448x486.lang.rus);resources-rectangle-448x486-rus
 rectangle-448x486.lang.por = $(rectangle-448x486.lang.por);resources-rectangle-448x486-por
@@ -1122,8 +1122,8 @@ round.lang.pol = $(round.lang.pol);resources-round-pol
 round.lang.kor = $(round.lang.kor);resources-round-kor
 round.lang.ces = $(round.lang.ces);resources-round-ces
 round.lang.dan = $(round.lang.dan);resources-round-dan
-round.lang.ron = $(round.lang.ron);resources-round-ron
 round.lang.tur = $(round.lang.tur);resources-round-tur
+round.lang.ron = $(round.lang.ron);resources-round-ron
 round.lang.ara = $(round.lang.ara);resources-round-ara
 round.lang.rus = $(round.lang.rus);resources-round-rus
 round.lang.por = $(round.lang.por);resources-round-por
@@ -1166,8 +1166,8 @@ round-240x240.lang.pol = $(round-240x240.lang.pol);resources-round-240x240-pol
 round-240x240.lang.kor = $(round-240x240.lang.kor);resources-round-240x240-kor
 round-240x240.lang.ces = $(round-240x240.lang.ces);resources-round-240x240-ces
 round-240x240.lang.dan = $(round-240x240.lang.dan);resources-round-240x240-dan
-round-240x240.lang.ron = $(round-240x240.lang.ron);resources-round-240x240-ron
 round-240x240.lang.tur = $(round-240x240.lang.tur);resources-round-240x240-tur
+round-240x240.lang.ron = $(round-240x240.lang.ron);resources-round-240x240-ron
 round-240x240.lang.ara = $(round-240x240.lang.ara);resources-round-240x240-ara
 round-240x240.lang.rus = $(round-240x240.lang.rus);resources-round-240x240-rus
 round-240x240.lang.por = $(round-240x240.lang.por);resources-round-240x240-por
@@ -1210,8 +1210,8 @@ rectangle.lang.pol = $(rectangle.lang.pol);resources-rectangle-pol
 rectangle.lang.kor = $(rectangle.lang.kor);resources-rectangle-kor
 rectangle.lang.ces = $(rectangle.lang.ces);resources-rectangle-ces
 rectangle.lang.dan = $(rectangle.lang.dan);resources-rectangle-dan
-rectangle.lang.ron = $(rectangle.lang.ron);resources-rectangle-ron
 rectangle.lang.tur = $(rectangle.lang.tur);resources-rectangle-tur
+rectangle.lang.ron = $(rectangle.lang.ron);resources-rectangle-ron
 rectangle.lang.ara = $(rectangle.lang.ara);resources-rectangle-ara
 rectangle.lang.rus = $(rectangle.lang.rus);resources-rectangle-rus
 rectangle.lang.por = $(rectangle.lang.por);resources-rectangle-por
@@ -1235,50 +1235,6 @@ rectangle.lang.bul = $(rectangle.lang.bul);resources-rectangle-bul
 rectangle.lang.slv = $(rectangle.lang.slv);resources-rectangle-slv
 
 
-# Set the round-280x280 family qualifier
-round-280x280 = $(round)
-round-280x280.resourcePath = $(round-280x280.resourcePath);resources-round-280x280
-round-280x280.personality = $(round-280x280.personality);resources-round-280x280
-
-# Set the round-280x280 language-specific string resources
-round-280x280.lang.hun = $(round-280x280.lang.hun);resources-round-280x280-hun
-round-280x280.lang.nob = $(round-280x280.lang.nob);resources-round-280x280-nob
-round-280x280.lang.swe = $(round-280x280.lang.swe);resources-round-280x280-swe
-round-280x280.lang.dut = $(round-280x280.lang.dut);resources-round-280x280-dut
-round-280x280.lang.heb = $(round-280x280.lang.heb);resources-round-280x280-heb
-round-280x280.lang.zhs = $(round-280x280.lang.zhs);resources-round-280x280-zhs
-round-280x280.lang.zht = $(round-280x280.lang.zht);resources-round-280x280-zht
-round-280x280.lang.est = $(round-280x280.lang.est);resources-round-280x280-est
-round-280x280.lang.fin = $(round-280x280.lang.fin);resources-round-280x280-fin
-round-280x280.lang.pol = $(round-280x280.lang.pol);resources-round-280x280-pol
-round-280x280.lang.kor = $(round-280x280.lang.kor);resources-round-280x280-kor
-round-280x280.lang.ces = $(round-280x280.lang.ces);resources-round-280x280-ces
-round-280x280.lang.dan = $(round-280x280.lang.dan);resources-round-280x280-dan
-round-280x280.lang.ron = $(round-280x280.lang.ron);resources-round-280x280-ron
-round-280x280.lang.tur = $(round-280x280.lang.tur);resources-round-280x280-tur
-round-280x280.lang.ara = $(round-280x280.lang.ara);resources-round-280x280-ara
-round-280x280.lang.rus = $(round-280x280.lang.rus);resources-round-280x280-rus
-round-280x280.lang.por = $(round-280x280.lang.por);resources-round-280x280-por
-round-280x280.lang.vie = $(round-280x280.lang.vie);resources-round-280x280-vie
-round-280x280.lang.deu = $(round-280x280.lang.deu);resources-round-280x280-deu
-round-280x280.lang.zsm = $(round-280x280.lang.zsm);resources-round-280x280-zsm
-round-280x280.lang.lit = $(round-280x280.lang.lit);resources-round-280x280-lit
-round-280x280.lang.ita = $(round-280x280.lang.ita);resources-round-280x280-ita
-round-280x280.lang.fre = $(round-280x280.lang.fre);resources-round-280x280-fre
-round-280x280.lang.gre = $(round-280x280.lang.gre);resources-round-280x280-gre
-round-280x280.lang.ukr = $(round-280x280.lang.ukr);resources-round-280x280-ukr
-round-280x280.lang.ind = $(round-280x280.lang.ind);resources-round-280x280-ind
-round-280x280.lang.eng = $(round-280x280.lang.eng);resources-round-280x280-eng
-round-280x280.lang.lav = $(round-280x280.lang.lav);resources-round-280x280-lav
-round-280x280.lang.spa = $(round-280x280.lang.spa);resources-round-280x280-spa
-round-280x280.lang.jpn = $(round-280x280.lang.jpn);resources-round-280x280-jpn
-round-280x280.lang.tha = $(round-280x280.lang.tha);resources-round-280x280-tha
-round-280x280.lang.hrv = $(round-280x280.lang.hrv);resources-round-280x280-hrv
-round-280x280.lang.slo = $(round-280x280.lang.slo);resources-round-280x280-slo
-round-280x280.lang.bul = $(round-280x280.lang.bul);resources-round-280x280-bul
-round-280x280.lang.slv = $(round-280x280.lang.slv);resources-round-280x280-slv
-
-
 # Set the rectangle-282x470 family qualifier
 rectangle-282x470 = $(rectangle)
 rectangle-282x470.resourcePath = $(rectangle-282x470.resourcePath);resources-rectangle-282x470
@@ -1298,8 +1254,8 @@ rectangle-282x470.lang.pol = $(rectangle-282x470.lang.pol);resources-rectangle-2
 rectangle-282x470.lang.kor = $(rectangle-282x470.lang.kor);resources-rectangle-282x470-kor
 rectangle-282x470.lang.ces = $(rectangle-282x470.lang.ces);resources-rectangle-282x470-ces
 rectangle-282x470.lang.dan = $(rectangle-282x470.lang.dan);resources-rectangle-282x470-dan
-rectangle-282x470.lang.ron = $(rectangle-282x470.lang.ron);resources-rectangle-282x470-ron
 rectangle-282x470.lang.tur = $(rectangle-282x470.lang.tur);resources-rectangle-282x470-tur
+rectangle-282x470.lang.ron = $(rectangle-282x470.lang.ron);resources-rectangle-282x470-ron
 rectangle-282x470.lang.ara = $(rectangle-282x470.lang.ara);resources-rectangle-282x470-ara
 rectangle-282x470.lang.rus = $(rectangle-282x470.lang.rus);resources-rectangle-282x470-rus
 rectangle-282x470.lang.por = $(rectangle-282x470.lang.por);resources-rectangle-282x470-por
@@ -1323,6 +1279,50 @@ rectangle-282x470.lang.bul = $(rectangle-282x470.lang.bul);resources-rectangle-2
 rectangle-282x470.lang.slv = $(rectangle-282x470.lang.slv);resources-rectangle-282x470-slv
 
 
+# Set the round-280x280 family qualifier
+round-280x280 = $(round)
+round-280x280.resourcePath = $(round-280x280.resourcePath);resources-round-280x280
+round-280x280.personality = $(round-280x280.personality);resources-round-280x280
+
+# Set the round-280x280 language-specific string resources
+round-280x280.lang.hun = $(round-280x280.lang.hun);resources-round-280x280-hun
+round-280x280.lang.nob = $(round-280x280.lang.nob);resources-round-280x280-nob
+round-280x280.lang.swe = $(round-280x280.lang.swe);resources-round-280x280-swe
+round-280x280.lang.dut = $(round-280x280.lang.dut);resources-round-280x280-dut
+round-280x280.lang.heb = $(round-280x280.lang.heb);resources-round-280x280-heb
+round-280x280.lang.zhs = $(round-280x280.lang.zhs);resources-round-280x280-zhs
+round-280x280.lang.zht = $(round-280x280.lang.zht);resources-round-280x280-zht
+round-280x280.lang.est = $(round-280x280.lang.est);resources-round-280x280-est
+round-280x280.lang.fin = $(round-280x280.lang.fin);resources-round-280x280-fin
+round-280x280.lang.pol = $(round-280x280.lang.pol);resources-round-280x280-pol
+round-280x280.lang.kor = $(round-280x280.lang.kor);resources-round-280x280-kor
+round-280x280.lang.ces = $(round-280x280.lang.ces);resources-round-280x280-ces
+round-280x280.lang.dan = $(round-280x280.lang.dan);resources-round-280x280-dan
+round-280x280.lang.tur = $(round-280x280.lang.tur);resources-round-280x280-tur
+round-280x280.lang.ron = $(round-280x280.lang.ron);resources-round-280x280-ron
+round-280x280.lang.ara = $(round-280x280.lang.ara);resources-round-280x280-ara
+round-280x280.lang.rus = $(round-280x280.lang.rus);resources-round-280x280-rus
+round-280x280.lang.por = $(round-280x280.lang.por);resources-round-280x280-por
+round-280x280.lang.vie = $(round-280x280.lang.vie);resources-round-280x280-vie
+round-280x280.lang.deu = $(round-280x280.lang.deu);resources-round-280x280-deu
+round-280x280.lang.zsm = $(round-280x280.lang.zsm);resources-round-280x280-zsm
+round-280x280.lang.lit = $(round-280x280.lang.lit);resources-round-280x280-lit
+round-280x280.lang.ita = $(round-280x280.lang.ita);resources-round-280x280-ita
+round-280x280.lang.fre = $(round-280x280.lang.fre);resources-round-280x280-fre
+round-280x280.lang.gre = $(round-280x280.lang.gre);resources-round-280x280-gre
+round-280x280.lang.ukr = $(round-280x280.lang.ukr);resources-round-280x280-ukr
+round-280x280.lang.ind = $(round-280x280.lang.ind);resources-round-280x280-ind
+round-280x280.lang.eng = $(round-280x280.lang.eng);resources-round-280x280-eng
+round-280x280.lang.lav = $(round-280x280.lang.lav);resources-round-280x280-lav
+round-280x280.lang.spa = $(round-280x280.lang.spa);resources-round-280x280-spa
+round-280x280.lang.jpn = $(round-280x280.lang.jpn);resources-round-280x280-jpn
+round-280x280.lang.tha = $(round-280x280.lang.tha);resources-round-280x280-tha
+round-280x280.lang.hrv = $(round-280x280.lang.hrv);resources-round-280x280-hrv
+round-280x280.lang.slo = $(round-280x280.lang.slo);resources-round-280x280-slo
+round-280x280.lang.bul = $(round-280x280.lang.bul);resources-round-280x280-bul
+round-280x280.lang.slv = $(round-280x280.lang.slv);resources-round-280x280-slv
+
+
 # Set the semioctagon family qualifier
 semioctagon = $(base)
 semioctagon.resourcePath = $(semioctagon.resourcePath);resources-semioctagon
@@ -1342,8 +1342,8 @@ semioctagon.lang.pol = $(semioctagon.lang.pol);resources-semioctagon-pol
 semioctagon.lang.kor = $(semioctagon.lang.kor);resources-semioctagon-kor
 semioctagon.lang.ces = $(semioctagon.lang.ces);resources-semioctagon-ces
 semioctagon.lang.dan = $(semioctagon.lang.dan);resources-semioctagon-dan
-semioctagon.lang.ron = $(semioctagon.lang.ron);resources-semioctagon-ron
 semioctagon.lang.tur = $(semioctagon.lang.tur);resources-semioctagon-tur
+semioctagon.lang.ron = $(semioctagon.lang.ron);resources-semioctagon-ron
 semioctagon.lang.ara = $(semioctagon.lang.ara);resources-semioctagon-ara
 semioctagon.lang.rus = $(semioctagon.lang.rus);resources-semioctagon-rus
 semioctagon.lang.por = $(semioctagon.lang.por);resources-semioctagon-por
@@ -1931,33 +1931,6 @@ descentmk2s.lang.tha = $(descentmk2s.lang.tha);resources-descentmk2s-tha
 descentmk2s.lang.vie = $(descentmk2s.lang.vie);resources-descentmk2s-vie
 
 
-# Set the d2bravo_titanium family qualifier
-d2bravo_titanium = $(round-218x218)
-d2bravo_titanium.resourcePath = $(d2bravo_titanium.resourcePath);resources-d2bravo_titanium
-d2bravo_titanium.personality = $(d2bravo_titanium.personality);$(devicesPath)\d2bravo_titanium;resources-d2bravo_titanium
-
-# Set the d2bravo_titanium language-specific string resources
-d2bravo_titanium.lang.hrv = $(d2bravo_titanium.lang.hrv);resources-d2bravo_titanium-hrv
-d2bravo_titanium.lang.ces = $(d2bravo_titanium.lang.ces);resources-d2bravo_titanium-ces
-d2bravo_titanium.lang.dan = $(d2bravo_titanium.lang.dan);resources-d2bravo_titanium-dan
-d2bravo_titanium.lang.dut = $(d2bravo_titanium.lang.dut);resources-d2bravo_titanium-dut
-d2bravo_titanium.lang.eng = $(d2bravo_titanium.lang.eng);resources-d2bravo_titanium-eng
-d2bravo_titanium.lang.fin = $(d2bravo_titanium.lang.fin);resources-d2bravo_titanium-fin
-d2bravo_titanium.lang.fre = $(d2bravo_titanium.lang.fre);resources-d2bravo_titanium-fre
-d2bravo_titanium.lang.deu = $(d2bravo_titanium.lang.deu);resources-d2bravo_titanium-deu
-d2bravo_titanium.lang.gre = $(d2bravo_titanium.lang.gre);resources-d2bravo_titanium-gre
-d2bravo_titanium.lang.hun = $(d2bravo_titanium.lang.hun);resources-d2bravo_titanium-hun
-d2bravo_titanium.lang.ita = $(d2bravo_titanium.lang.ita);resources-d2bravo_titanium-ita
-d2bravo_titanium.lang.nob = $(d2bravo_titanium.lang.nob);resources-d2bravo_titanium-nob
-d2bravo_titanium.lang.pol = $(d2bravo_titanium.lang.pol);resources-d2bravo_titanium-pol
-d2bravo_titanium.lang.por = $(d2bravo_titanium.lang.por);resources-d2bravo_titanium-por
-d2bravo_titanium.lang.rus = $(d2bravo_titanium.lang.rus);resources-d2bravo_titanium-rus
-d2bravo_titanium.lang.slo = $(d2bravo_titanium.lang.slo);resources-d2bravo_titanium-slo
-d2bravo_titanium.lang.slv = $(d2bravo_titanium.lang.slv);resources-d2bravo_titanium-slv
-d2bravo_titanium.lang.spa = $(d2bravo_titanium.lang.spa);resources-d2bravo_titanium-spa
-d2bravo_titanium.lang.swe = $(d2bravo_titanium.lang.swe);resources-d2bravo_titanium-swe
-
-
 # Set the edge1050 family qualifier
 edge1050 = $(rectangle-480x800)
 edge1050.resourcePath = $(edge1050.resourcePath);resources-edge1050
@@ -1992,6 +1965,33 @@ edge1050.lang.zht = $(edge1050.lang.zht);resources-edge1050-zht
 edge1050.lang.jpn = $(edge1050.lang.jpn);resources-edge1050-jpn
 edge1050.lang.kor = $(edge1050.lang.kor);resources-edge1050-kor
 edge1050.lang.tha = $(edge1050.lang.tha);resources-edge1050-tha
+
+
+# Set the d2bravo_titanium family qualifier
+d2bravo_titanium = $(round-218x218)
+d2bravo_titanium.resourcePath = $(d2bravo_titanium.resourcePath);resources-d2bravo_titanium
+d2bravo_titanium.personality = $(d2bravo_titanium.personality);$(devicesPath)\d2bravo_titanium;resources-d2bravo_titanium
+
+# Set the d2bravo_titanium language-specific string resources
+d2bravo_titanium.lang.hrv = $(d2bravo_titanium.lang.hrv);resources-d2bravo_titanium-hrv
+d2bravo_titanium.lang.ces = $(d2bravo_titanium.lang.ces);resources-d2bravo_titanium-ces
+d2bravo_titanium.lang.dan = $(d2bravo_titanium.lang.dan);resources-d2bravo_titanium-dan
+d2bravo_titanium.lang.dut = $(d2bravo_titanium.lang.dut);resources-d2bravo_titanium-dut
+d2bravo_titanium.lang.eng = $(d2bravo_titanium.lang.eng);resources-d2bravo_titanium-eng
+d2bravo_titanium.lang.fin = $(d2bravo_titanium.lang.fin);resources-d2bravo_titanium-fin
+d2bravo_titanium.lang.fre = $(d2bravo_titanium.lang.fre);resources-d2bravo_titanium-fre
+d2bravo_titanium.lang.deu = $(d2bravo_titanium.lang.deu);resources-d2bravo_titanium-deu
+d2bravo_titanium.lang.gre = $(d2bravo_titanium.lang.gre);resources-d2bravo_titanium-gre
+d2bravo_titanium.lang.hun = $(d2bravo_titanium.lang.hun);resources-d2bravo_titanium-hun
+d2bravo_titanium.lang.ita = $(d2bravo_titanium.lang.ita);resources-d2bravo_titanium-ita
+d2bravo_titanium.lang.nob = $(d2bravo_titanium.lang.nob);resources-d2bravo_titanium-nob
+d2bravo_titanium.lang.pol = $(d2bravo_titanium.lang.pol);resources-d2bravo_titanium-pol
+d2bravo_titanium.lang.por = $(d2bravo_titanium.lang.por);resources-d2bravo_titanium-por
+d2bravo_titanium.lang.rus = $(d2bravo_titanium.lang.rus);resources-d2bravo_titanium-rus
+d2bravo_titanium.lang.slo = $(d2bravo_titanium.lang.slo);resources-d2bravo_titanium-slo
+d2bravo_titanium.lang.slv = $(d2bravo_titanium.lang.slv);resources-d2bravo_titanium-slv
+d2bravo_titanium.lang.spa = $(d2bravo_titanium.lang.spa);resources-d2bravo_titanium-spa
+d2bravo_titanium.lang.swe = $(d2bravo_titanium.lang.swe);resources-d2bravo_titanium-swe
 
 
 # Set the fr235 family qualifier
@@ -2108,50 +2108,6 @@ enduro3.lang.kor = $(enduro3.lang.kor);resources-enduro3-kor
 enduro3.lang.tha = $(enduro3.lang.tha);resources-enduro3-tha
 
 
-# Set the instincte45mm family qualifier
-instincte45mm = $(semioctagon-176x176)
-instincte45mm.resourcePath = $(instincte45mm.resourcePath);resources-instincte45mm
-instincte45mm.personality = $(instincte45mm.personality);$(devicesPath)\instincte45mm;resources-instincte45mm
-
-# Set the instincte45mm language-specific string resources
-instincte45mm.lang.ara = $(instincte45mm.lang.ara);resources-instincte45mm-ara
-instincte45mm.lang.bul = $(instincte45mm.lang.bul);resources-instincte45mm-bul
-instincte45mm.lang.ces = $(instincte45mm.lang.ces);resources-instincte45mm-ces
-instincte45mm.lang.dan = $(instincte45mm.lang.dan);resources-instincte45mm-dan
-instincte45mm.lang.deu = $(instincte45mm.lang.deu);resources-instincte45mm-deu
-instincte45mm.lang.dut = $(instincte45mm.lang.dut);resources-instincte45mm-dut
-instincte45mm.lang.eng = $(instincte45mm.lang.eng);resources-instincte45mm-eng
-instincte45mm.lang.est = $(instincte45mm.lang.est);resources-instincte45mm-est
-instincte45mm.lang.fin = $(instincte45mm.lang.fin);resources-instincte45mm-fin
-instincte45mm.lang.fre = $(instincte45mm.lang.fre);resources-instincte45mm-fre
-instincte45mm.lang.gre = $(instincte45mm.lang.gre);resources-instincte45mm-gre
-instincte45mm.lang.heb = $(instincte45mm.lang.heb);resources-instincte45mm-heb
-instincte45mm.lang.hrv = $(instincte45mm.lang.hrv);resources-instincte45mm-hrv
-instincte45mm.lang.hun = $(instincte45mm.lang.hun);resources-instincte45mm-hun
-instincte45mm.lang.ita = $(instincte45mm.lang.ita);resources-instincte45mm-ita
-instincte45mm.lang.lav = $(instincte45mm.lang.lav);resources-instincte45mm-lav
-instincte45mm.lang.lit = $(instincte45mm.lang.lit);resources-instincte45mm-lit
-instincte45mm.lang.nob = $(instincte45mm.lang.nob);resources-instincte45mm-nob
-instincte45mm.lang.pol = $(instincte45mm.lang.pol);resources-instincte45mm-pol
-instincte45mm.lang.por = $(instincte45mm.lang.por);resources-instincte45mm-por
-instincte45mm.lang.ron = $(instincte45mm.lang.ron);resources-instincte45mm-ron
-instincte45mm.lang.rus = $(instincte45mm.lang.rus);resources-instincte45mm-rus
-instincte45mm.lang.slo = $(instincte45mm.lang.slo);resources-instincte45mm-slo
-instincte45mm.lang.slv = $(instincte45mm.lang.slv);resources-instincte45mm-slv
-instincte45mm.lang.spa = $(instincte45mm.lang.spa);resources-instincte45mm-spa
-instincte45mm.lang.swe = $(instincte45mm.lang.swe);resources-instincte45mm-swe
-instincte45mm.lang.tur = $(instincte45mm.lang.tur);resources-instincte45mm-tur
-instincte45mm.lang.ukr = $(instincte45mm.lang.ukr);resources-instincte45mm-ukr
-instincte45mm.lang.ind = $(instincte45mm.lang.ind);resources-instincte45mm-ind
-instincte45mm.lang.zsm = $(instincte45mm.lang.zsm);resources-instincte45mm-zsm
-instincte45mm.lang.vie = $(instincte45mm.lang.vie);resources-instincte45mm-vie
-instincte45mm.lang.zhs = $(instincte45mm.lang.zhs);resources-instincte45mm-zhs
-instincte45mm.lang.zht = $(instincte45mm.lang.zht);resources-instincte45mm-zht
-instincte45mm.lang.jpn = $(instincte45mm.lang.jpn);resources-instincte45mm-jpn
-instincte45mm.lang.kor = $(instincte45mm.lang.kor);resources-instincte45mm-kor
-instincte45mm.lang.tha = $(instincte45mm.lang.tha);resources-instincte45mm-tha
-
-
 # Set the enduro family qualifier
 enduro = $(round-280x280)
 enduro.resourcePath = $(enduro.resourcePath);resources-enduro
@@ -2194,6 +2150,50 @@ enduro.lang.jpn = $(enduro.lang.jpn);resources-enduro-jpn
 enduro.lang.kor = $(enduro.lang.kor);resources-enduro-kor
 enduro.lang.tha = $(enduro.lang.tha);resources-enduro-tha
 enduro.lang.vie = $(enduro.lang.vie);resources-enduro-vie
+
+
+# Set the instincte45mm family qualifier
+instincte45mm = $(semioctagon-176x176)
+instincte45mm.resourcePath = $(instincte45mm.resourcePath);resources-instincte45mm
+instincte45mm.personality = $(instincte45mm.personality);$(devicesPath)\instincte45mm;resources-instincte45mm
+
+# Set the instincte45mm language-specific string resources
+instincte45mm.lang.ara = $(instincte45mm.lang.ara);resources-instincte45mm-ara
+instincte45mm.lang.bul = $(instincte45mm.lang.bul);resources-instincte45mm-bul
+instincte45mm.lang.ces = $(instincte45mm.lang.ces);resources-instincte45mm-ces
+instincte45mm.lang.dan = $(instincte45mm.lang.dan);resources-instincte45mm-dan
+instincte45mm.lang.deu = $(instincte45mm.lang.deu);resources-instincte45mm-deu
+instincte45mm.lang.dut = $(instincte45mm.lang.dut);resources-instincte45mm-dut
+instincte45mm.lang.eng = $(instincte45mm.lang.eng);resources-instincte45mm-eng
+instincte45mm.lang.est = $(instincte45mm.lang.est);resources-instincte45mm-est
+instincte45mm.lang.fin = $(instincte45mm.lang.fin);resources-instincte45mm-fin
+instincte45mm.lang.fre = $(instincte45mm.lang.fre);resources-instincte45mm-fre
+instincte45mm.lang.gre = $(instincte45mm.lang.gre);resources-instincte45mm-gre
+instincte45mm.lang.heb = $(instincte45mm.lang.heb);resources-instincte45mm-heb
+instincte45mm.lang.hrv = $(instincte45mm.lang.hrv);resources-instincte45mm-hrv
+instincte45mm.lang.hun = $(instincte45mm.lang.hun);resources-instincte45mm-hun
+instincte45mm.lang.ita = $(instincte45mm.lang.ita);resources-instincte45mm-ita
+instincte45mm.lang.lav = $(instincte45mm.lang.lav);resources-instincte45mm-lav
+instincte45mm.lang.lit = $(instincte45mm.lang.lit);resources-instincte45mm-lit
+instincte45mm.lang.nob = $(instincte45mm.lang.nob);resources-instincte45mm-nob
+instincte45mm.lang.pol = $(instincte45mm.lang.pol);resources-instincte45mm-pol
+instincte45mm.lang.por = $(instincte45mm.lang.por);resources-instincte45mm-por
+instincte45mm.lang.ron = $(instincte45mm.lang.ron);resources-instincte45mm-ron
+instincte45mm.lang.rus = $(instincte45mm.lang.rus);resources-instincte45mm-rus
+instincte45mm.lang.slo = $(instincte45mm.lang.slo);resources-instincte45mm-slo
+instincte45mm.lang.slv = $(instincte45mm.lang.slv);resources-instincte45mm-slv
+instincte45mm.lang.spa = $(instincte45mm.lang.spa);resources-instincte45mm-spa
+instincte45mm.lang.swe = $(instincte45mm.lang.swe);resources-instincte45mm-swe
+instincte45mm.lang.tur = $(instincte45mm.lang.tur);resources-instincte45mm-tur
+instincte45mm.lang.ukr = $(instincte45mm.lang.ukr);resources-instincte45mm-ukr
+instincte45mm.lang.ind = $(instincte45mm.lang.ind);resources-instincte45mm-ind
+instincte45mm.lang.zsm = $(instincte45mm.lang.zsm);resources-instincte45mm-zsm
+instincte45mm.lang.vie = $(instincte45mm.lang.vie);resources-instincte45mm-vie
+instincte45mm.lang.zhs = $(instincte45mm.lang.zhs);resources-instincte45mm-zhs
+instincte45mm.lang.zht = $(instincte45mm.lang.zht);resources-instincte45mm-zht
+instincte45mm.lang.jpn = $(instincte45mm.lang.jpn);resources-instincte45mm-jpn
+instincte45mm.lang.kor = $(instincte45mm.lang.kor);resources-instincte45mm-kor
+instincte45mm.lang.tha = $(instincte45mm.lang.tha);resources-instincte45mm-tha
 
 
 # Set the edge530 family qualifier
@@ -2300,41 +2300,6 @@ descentmk1.lang.tha = $(descentmk1.lang.tha);resources-descentmk1-tha
 descentmk1.lang.vie = $(descentmk1.lang.vie);resources-descentmk1-vie
 
 
-# Set the edge130 family qualifier
-edge130 = $(rectangle-230x303)
-edge130.resourcePath = $(edge130.resourcePath);resources-edge130
-edge130.personality = $(edge130.personality);$(devicesPath)\edge130;resources-edge130
-
-# Set the edge130 language-specific string resources
-edge130.lang.eng = $(edge130.lang.eng);resources-edge130-eng
-edge130.lang.ind = $(edge130.lang.ind);resources-edge130-ind
-edge130.lang.zsm = $(edge130.lang.zsm);resources-edge130-zsm
-edge130.lang.zhs = $(edge130.lang.zhs);resources-edge130-zhs
-edge130.lang.zht = $(edge130.lang.zht);resources-edge130-zht
-edge130.lang.jpn = $(edge130.lang.jpn);resources-edge130-jpn
-edge130.lang.kor = $(edge130.lang.kor);resources-edge130-kor
-edge130.lang.tha = $(edge130.lang.tha);resources-edge130-tha
-edge130.lang.vie = $(edge130.lang.vie);resources-edge130-vie
-edge130.lang.hrv = $(edge130.lang.hrv);resources-edge130-hrv
-edge130.lang.ces = $(edge130.lang.ces);resources-edge130-ces
-edge130.lang.dan = $(edge130.lang.dan);resources-edge130-dan
-edge130.lang.dut = $(edge130.lang.dut);resources-edge130-dut
-edge130.lang.fin = $(edge130.lang.fin);resources-edge130-fin
-edge130.lang.fre = $(edge130.lang.fre);resources-edge130-fre
-edge130.lang.deu = $(edge130.lang.deu);resources-edge130-deu
-edge130.lang.gre = $(edge130.lang.gre);resources-edge130-gre
-edge130.lang.heb = $(edge130.lang.heb);resources-edge130-heb
-edge130.lang.hun = $(edge130.lang.hun);resources-edge130-hun
-edge130.lang.ita = $(edge130.lang.ita);resources-edge130-ita
-edge130.lang.nob = $(edge130.lang.nob);resources-edge130-nob
-edge130.lang.pol = $(edge130.lang.pol);resources-edge130-pol
-edge130.lang.rus = $(edge130.lang.rus);resources-edge130-rus
-edge130.lang.slo = $(edge130.lang.slo);resources-edge130-slo
-edge130.lang.slv = $(edge130.lang.slv);resources-edge130-slv
-edge130.lang.spa = $(edge130.lang.spa);resources-edge130-spa
-edge130.lang.swe = $(edge130.lang.swe);resources-edge130-swe
-
-
 # Set the fenix7xpronowifi family qualifier
 fenix7xpronowifi = $(round-280x280)
 fenix7xpronowifi.resourcePath = $(fenix7xpronowifi.resourcePath);resources-fenix7xpronowifi
@@ -2377,6 +2342,41 @@ fenix7xpronowifi.lang.zht = $(fenix7xpronowifi.lang.zht);resources-fenix7xpronow
 fenix7xpronowifi.lang.jpn = $(fenix7xpronowifi.lang.jpn);resources-fenix7xpronowifi-jpn
 fenix7xpronowifi.lang.kor = $(fenix7xpronowifi.lang.kor);resources-fenix7xpronowifi-kor
 fenix7xpronowifi.lang.tha = $(fenix7xpronowifi.lang.tha);resources-fenix7xpronowifi-tha
+
+
+# Set the edge130 family qualifier
+edge130 = $(rectangle-230x303)
+edge130.resourcePath = $(edge130.resourcePath);resources-edge130
+edge130.personality = $(edge130.personality);$(devicesPath)\edge130;resources-edge130
+
+# Set the edge130 language-specific string resources
+edge130.lang.eng = $(edge130.lang.eng);resources-edge130-eng
+edge130.lang.ind = $(edge130.lang.ind);resources-edge130-ind
+edge130.lang.zsm = $(edge130.lang.zsm);resources-edge130-zsm
+edge130.lang.zhs = $(edge130.lang.zhs);resources-edge130-zhs
+edge130.lang.zht = $(edge130.lang.zht);resources-edge130-zht
+edge130.lang.jpn = $(edge130.lang.jpn);resources-edge130-jpn
+edge130.lang.kor = $(edge130.lang.kor);resources-edge130-kor
+edge130.lang.tha = $(edge130.lang.tha);resources-edge130-tha
+edge130.lang.vie = $(edge130.lang.vie);resources-edge130-vie
+edge130.lang.hrv = $(edge130.lang.hrv);resources-edge130-hrv
+edge130.lang.ces = $(edge130.lang.ces);resources-edge130-ces
+edge130.lang.dan = $(edge130.lang.dan);resources-edge130-dan
+edge130.lang.dut = $(edge130.lang.dut);resources-edge130-dut
+edge130.lang.fin = $(edge130.lang.fin);resources-edge130-fin
+edge130.lang.fre = $(edge130.lang.fre);resources-edge130-fre
+edge130.lang.deu = $(edge130.lang.deu);resources-edge130-deu
+edge130.lang.gre = $(edge130.lang.gre);resources-edge130-gre
+edge130.lang.heb = $(edge130.lang.heb);resources-edge130-heb
+edge130.lang.hun = $(edge130.lang.hun);resources-edge130-hun
+edge130.lang.ita = $(edge130.lang.ita);resources-edge130-ita
+edge130.lang.nob = $(edge130.lang.nob);resources-edge130-nob
+edge130.lang.pol = $(edge130.lang.pol);resources-edge130-pol
+edge130.lang.rus = $(edge130.lang.rus);resources-edge130-rus
+edge130.lang.slo = $(edge130.lang.slo);resources-edge130-slo
+edge130.lang.slv = $(edge130.lang.slv);resources-edge130-slv
+edge130.lang.spa = $(edge130.lang.spa);resources-edge130-spa
+edge130.lang.swe = $(edge130.lang.swe);resources-edge130-swe
 
 
 # Set the fenix5 family qualifier
@@ -2894,46 +2894,6 @@ epix.lang.swe = $(epix.lang.swe);resources-epix-swe
 epix.lang.jpn = $(epix.lang.jpn);resources-epix-jpn
 
 
-# Set the fr245 family qualifier
-fr245 = $(round-240x240)
-fr245.resourcePath = $(fr245.resourcePath);resources-fr245
-fr245.personality = $(fr245.personality);$(devicesPath)\fr245;resources-fr245
-
-# Set the fr245 language-specific string resources
-fr245.lang.eng = $(fr245.lang.eng);resources-fr245-eng
-fr245.lang.ind = $(fr245.lang.ind);resources-fr245-ind
-fr245.lang.zsm = $(fr245.lang.zsm);resources-fr245-zsm
-fr245.lang.zhs = $(fr245.lang.zhs);resources-fr245-zhs
-fr245.lang.zht = $(fr245.lang.zht);resources-fr245-zht
-fr245.lang.jpn = $(fr245.lang.jpn);resources-fr245-jpn
-fr245.lang.kor = $(fr245.lang.kor);resources-fr245-kor
-fr245.lang.tha = $(fr245.lang.tha);resources-fr245-tha
-fr245.lang.vie = $(fr245.lang.vie);resources-fr245-vie
-fr245.lang.ara = $(fr245.lang.ara);resources-fr245-ara
-fr245.lang.hrv = $(fr245.lang.hrv);resources-fr245-hrv
-fr245.lang.ces = $(fr245.lang.ces);resources-fr245-ces
-fr245.lang.dan = $(fr245.lang.dan);resources-fr245-dan
-fr245.lang.dut = $(fr245.lang.dut);resources-fr245-dut
-fr245.lang.est = $(fr245.lang.est);resources-fr245-est
-fr245.lang.fin = $(fr245.lang.fin);resources-fr245-fin
-fr245.lang.fre = $(fr245.lang.fre);resources-fr245-fre
-fr245.lang.deu = $(fr245.lang.deu);resources-fr245-deu
-fr245.lang.gre = $(fr245.lang.gre);resources-fr245-gre
-fr245.lang.heb = $(fr245.lang.heb);resources-fr245-heb
-fr245.lang.hun = $(fr245.lang.hun);resources-fr245-hun
-fr245.lang.ita = $(fr245.lang.ita);resources-fr245-ita
-fr245.lang.lav = $(fr245.lang.lav);resources-fr245-lav
-fr245.lang.lit = $(fr245.lang.lit);resources-fr245-lit
-fr245.lang.nob = $(fr245.lang.nob);resources-fr245-nob
-fr245.lang.pol = $(fr245.lang.pol);resources-fr245-pol
-fr245.lang.ron = $(fr245.lang.ron);resources-fr245-ron
-fr245.lang.rus = $(fr245.lang.rus);resources-fr245-rus
-fr245.lang.slo = $(fr245.lang.slo);resources-fr245-slo
-fr245.lang.slv = $(fr245.lang.slv);resources-fr245-slv
-fr245.lang.spa = $(fr245.lang.spa);resources-fr245-spa
-fr245.lang.swe = $(fr245.lang.swe);resources-fr245-swe
-
-
 # Set the marq2aviator family qualifier
 marq2aviator = $(round-390x390)
 marq2aviator.resourcePath = $(marq2aviator.resourcePath);resources-marq2aviator
@@ -2976,6 +2936,46 @@ marq2aviator.lang.zht = $(marq2aviator.lang.zht);resources-marq2aviator-zht
 marq2aviator.lang.jpn = $(marq2aviator.lang.jpn);resources-marq2aviator-jpn
 marq2aviator.lang.kor = $(marq2aviator.lang.kor);resources-marq2aviator-kor
 marq2aviator.lang.tha = $(marq2aviator.lang.tha);resources-marq2aviator-tha
+
+
+# Set the fr245 family qualifier
+fr245 = $(round-240x240)
+fr245.resourcePath = $(fr245.resourcePath);resources-fr245
+fr245.personality = $(fr245.personality);$(devicesPath)\fr245;resources-fr245
+
+# Set the fr245 language-specific string resources
+fr245.lang.eng = $(fr245.lang.eng);resources-fr245-eng
+fr245.lang.ind = $(fr245.lang.ind);resources-fr245-ind
+fr245.lang.zsm = $(fr245.lang.zsm);resources-fr245-zsm
+fr245.lang.zhs = $(fr245.lang.zhs);resources-fr245-zhs
+fr245.lang.zht = $(fr245.lang.zht);resources-fr245-zht
+fr245.lang.jpn = $(fr245.lang.jpn);resources-fr245-jpn
+fr245.lang.kor = $(fr245.lang.kor);resources-fr245-kor
+fr245.lang.tha = $(fr245.lang.tha);resources-fr245-tha
+fr245.lang.vie = $(fr245.lang.vie);resources-fr245-vie
+fr245.lang.ara = $(fr245.lang.ara);resources-fr245-ara
+fr245.lang.hrv = $(fr245.lang.hrv);resources-fr245-hrv
+fr245.lang.ces = $(fr245.lang.ces);resources-fr245-ces
+fr245.lang.dan = $(fr245.lang.dan);resources-fr245-dan
+fr245.lang.dut = $(fr245.lang.dut);resources-fr245-dut
+fr245.lang.est = $(fr245.lang.est);resources-fr245-est
+fr245.lang.fin = $(fr245.lang.fin);resources-fr245-fin
+fr245.lang.fre = $(fr245.lang.fre);resources-fr245-fre
+fr245.lang.deu = $(fr245.lang.deu);resources-fr245-deu
+fr245.lang.gre = $(fr245.lang.gre);resources-fr245-gre
+fr245.lang.heb = $(fr245.lang.heb);resources-fr245-heb
+fr245.lang.hun = $(fr245.lang.hun);resources-fr245-hun
+fr245.lang.ita = $(fr245.lang.ita);resources-fr245-ita
+fr245.lang.lav = $(fr245.lang.lav);resources-fr245-lav
+fr245.lang.lit = $(fr245.lang.lit);resources-fr245-lit
+fr245.lang.nob = $(fr245.lang.nob);resources-fr245-nob
+fr245.lang.pol = $(fr245.lang.pol);resources-fr245-pol
+fr245.lang.ron = $(fr245.lang.ron);resources-fr245-ron
+fr245.lang.rus = $(fr245.lang.rus);resources-fr245-rus
+fr245.lang.slo = $(fr245.lang.slo);resources-fr245-slo
+fr245.lang.slv = $(fr245.lang.slv);resources-fr245-slv
+fr245.lang.spa = $(fr245.lang.spa);resources-fr245-spa
+fr245.lang.swe = $(fr245.lang.swe);resources-fr245-swe
 
 
 # Set the fenix5splus family qualifier
@@ -3873,50 +3873,6 @@ edge1030bontrager.lang.spa = $(edge1030bontrager.lang.spa);resources-edge1030bon
 edge1030bontrager.lang.swe = $(edge1030bontrager.lang.swe);resources-edge1030bontrager-swe
 
 
-# Set the descentg2 family qualifier
-descentg2 = $(round-390x390)
-descentg2.resourcePath = $(descentg2.resourcePath);resources-descentg2
-descentg2.personality = $(descentg2.personality);$(devicesPath)\descentg2;resources-descentg2
-
-# Set the descentg2 language-specific string resources
-descentg2.lang.ara = $(descentg2.lang.ara);resources-descentg2-ara
-descentg2.lang.bul = $(descentg2.lang.bul);resources-descentg2-bul
-descentg2.lang.ces = $(descentg2.lang.ces);resources-descentg2-ces
-descentg2.lang.dan = $(descentg2.lang.dan);resources-descentg2-dan
-descentg2.lang.deu = $(descentg2.lang.deu);resources-descentg2-deu
-descentg2.lang.dut = $(descentg2.lang.dut);resources-descentg2-dut
-descentg2.lang.eng = $(descentg2.lang.eng);resources-descentg2-eng
-descentg2.lang.est = $(descentg2.lang.est);resources-descentg2-est
-descentg2.lang.fin = $(descentg2.lang.fin);resources-descentg2-fin
-descentg2.lang.fre = $(descentg2.lang.fre);resources-descentg2-fre
-descentg2.lang.gre = $(descentg2.lang.gre);resources-descentg2-gre
-descentg2.lang.heb = $(descentg2.lang.heb);resources-descentg2-heb
-descentg2.lang.hrv = $(descentg2.lang.hrv);resources-descentg2-hrv
-descentg2.lang.hun = $(descentg2.lang.hun);resources-descentg2-hun
-descentg2.lang.ita = $(descentg2.lang.ita);resources-descentg2-ita
-descentg2.lang.lav = $(descentg2.lang.lav);resources-descentg2-lav
-descentg2.lang.lit = $(descentg2.lang.lit);resources-descentg2-lit
-descentg2.lang.nob = $(descentg2.lang.nob);resources-descentg2-nob
-descentg2.lang.pol = $(descentg2.lang.pol);resources-descentg2-pol
-descentg2.lang.por = $(descentg2.lang.por);resources-descentg2-por
-descentg2.lang.ron = $(descentg2.lang.ron);resources-descentg2-ron
-descentg2.lang.rus = $(descentg2.lang.rus);resources-descentg2-rus
-descentg2.lang.slo = $(descentg2.lang.slo);resources-descentg2-slo
-descentg2.lang.slv = $(descentg2.lang.slv);resources-descentg2-slv
-descentg2.lang.spa = $(descentg2.lang.spa);resources-descentg2-spa
-descentg2.lang.swe = $(descentg2.lang.swe);resources-descentg2-swe
-descentg2.lang.tur = $(descentg2.lang.tur);resources-descentg2-tur
-descentg2.lang.ukr = $(descentg2.lang.ukr);resources-descentg2-ukr
-descentg2.lang.ind = $(descentg2.lang.ind);resources-descentg2-ind
-descentg2.lang.zsm = $(descentg2.lang.zsm);resources-descentg2-zsm
-descentg2.lang.vie = $(descentg2.lang.vie);resources-descentg2-vie
-descentg2.lang.zhs = $(descentg2.lang.zhs);resources-descentg2-zhs
-descentg2.lang.zht = $(descentg2.lang.zht);resources-descentg2-zht
-descentg2.lang.jpn = $(descentg2.lang.jpn);resources-descentg2-jpn
-descentg2.lang.kor = $(descentg2.lang.kor);resources-descentg2-kor
-descentg2.lang.tha = $(descentg2.lang.tha);resources-descentg2-tha
-
-
 # Set the fr970 family qualifier
 fr970 = $(round-454x454)
 fr970.resourcePath = $(fr970.resourcePath);resources-fr970
@@ -3959,6 +3915,50 @@ fr970.lang.zht = $(fr970.lang.zht);resources-fr970-zht
 fr970.lang.jpn = $(fr970.lang.jpn);resources-fr970-jpn
 fr970.lang.kor = $(fr970.lang.kor);resources-fr970-kor
 fr970.lang.tha = $(fr970.lang.tha);resources-fr970-tha
+
+
+# Set the descentg2 family qualifier
+descentg2 = $(round-390x390)
+descentg2.resourcePath = $(descentg2.resourcePath);resources-descentg2
+descentg2.personality = $(descentg2.personality);$(devicesPath)\descentg2;resources-descentg2
+
+# Set the descentg2 language-specific string resources
+descentg2.lang.ara = $(descentg2.lang.ara);resources-descentg2-ara
+descentg2.lang.bul = $(descentg2.lang.bul);resources-descentg2-bul
+descentg2.lang.ces = $(descentg2.lang.ces);resources-descentg2-ces
+descentg2.lang.dan = $(descentg2.lang.dan);resources-descentg2-dan
+descentg2.lang.deu = $(descentg2.lang.deu);resources-descentg2-deu
+descentg2.lang.dut = $(descentg2.lang.dut);resources-descentg2-dut
+descentg2.lang.eng = $(descentg2.lang.eng);resources-descentg2-eng
+descentg2.lang.est = $(descentg2.lang.est);resources-descentg2-est
+descentg2.lang.fin = $(descentg2.lang.fin);resources-descentg2-fin
+descentg2.lang.fre = $(descentg2.lang.fre);resources-descentg2-fre
+descentg2.lang.gre = $(descentg2.lang.gre);resources-descentg2-gre
+descentg2.lang.heb = $(descentg2.lang.heb);resources-descentg2-heb
+descentg2.lang.hrv = $(descentg2.lang.hrv);resources-descentg2-hrv
+descentg2.lang.hun = $(descentg2.lang.hun);resources-descentg2-hun
+descentg2.lang.ita = $(descentg2.lang.ita);resources-descentg2-ita
+descentg2.lang.lav = $(descentg2.lang.lav);resources-descentg2-lav
+descentg2.lang.lit = $(descentg2.lang.lit);resources-descentg2-lit
+descentg2.lang.nob = $(descentg2.lang.nob);resources-descentg2-nob
+descentg2.lang.pol = $(descentg2.lang.pol);resources-descentg2-pol
+descentg2.lang.por = $(descentg2.lang.por);resources-descentg2-por
+descentg2.lang.ron = $(descentg2.lang.ron);resources-descentg2-ron
+descentg2.lang.rus = $(descentg2.lang.rus);resources-descentg2-rus
+descentg2.lang.slo = $(descentg2.lang.slo);resources-descentg2-slo
+descentg2.lang.slv = $(descentg2.lang.slv);resources-descentg2-slv
+descentg2.lang.spa = $(descentg2.lang.spa);resources-descentg2-spa
+descentg2.lang.swe = $(descentg2.lang.swe);resources-descentg2-swe
+descentg2.lang.tur = $(descentg2.lang.tur);resources-descentg2-tur
+descentg2.lang.ukr = $(descentg2.lang.ukr);resources-descentg2-ukr
+descentg2.lang.ind = $(descentg2.lang.ind);resources-descentg2-ind
+descentg2.lang.zsm = $(descentg2.lang.zsm);resources-descentg2-zsm
+descentg2.lang.vie = $(descentg2.lang.vie);resources-descentg2-vie
+descentg2.lang.zhs = $(descentg2.lang.zhs);resources-descentg2-zhs
+descentg2.lang.zht = $(descentg2.lang.zht);resources-descentg2-zht
+descentg2.lang.jpn = $(descentg2.lang.jpn);resources-descentg2-jpn
+descentg2.lang.kor = $(descentg2.lang.kor);resources-descentg2-kor
+descentg2.lang.tha = $(descentg2.lang.tha);resources-descentg2-tha
 
 
 # Set the descentg1 family qualifier
@@ -5190,6 +5190,50 @@ d2deltapx.lang.spa = $(d2deltapx.lang.spa);resources-d2deltapx-spa
 d2deltapx.lang.swe = $(d2deltapx.lang.swe);resources-d2deltapx-swe
 
 
+# Set the fr70 family qualifier
+fr70 = $(round-390x390)
+fr70.resourcePath = $(fr70.resourcePath);resources-fr70
+fr70.personality = $(fr70.personality);$(devicesPath)\fr70;resources-fr70
+
+# Set the fr70 language-specific string resources
+fr70.lang.ara = $(fr70.lang.ara);resources-fr70-ara
+fr70.lang.bul = $(fr70.lang.bul);resources-fr70-bul
+fr70.lang.ces = $(fr70.lang.ces);resources-fr70-ces
+fr70.lang.dan = $(fr70.lang.dan);resources-fr70-dan
+fr70.lang.deu = $(fr70.lang.deu);resources-fr70-deu
+fr70.lang.dut = $(fr70.lang.dut);resources-fr70-dut
+fr70.lang.eng = $(fr70.lang.eng);resources-fr70-eng
+fr70.lang.est = $(fr70.lang.est);resources-fr70-est
+fr70.lang.fin = $(fr70.lang.fin);resources-fr70-fin
+fr70.lang.fre = $(fr70.lang.fre);resources-fr70-fre
+fr70.lang.gre = $(fr70.lang.gre);resources-fr70-gre
+fr70.lang.heb = $(fr70.lang.heb);resources-fr70-heb
+fr70.lang.hrv = $(fr70.lang.hrv);resources-fr70-hrv
+fr70.lang.hun = $(fr70.lang.hun);resources-fr70-hun
+fr70.lang.ita = $(fr70.lang.ita);resources-fr70-ita
+fr70.lang.lav = $(fr70.lang.lav);resources-fr70-lav
+fr70.lang.lit = $(fr70.lang.lit);resources-fr70-lit
+fr70.lang.nob = $(fr70.lang.nob);resources-fr70-nob
+fr70.lang.pol = $(fr70.lang.pol);resources-fr70-pol
+fr70.lang.por = $(fr70.lang.por);resources-fr70-por
+fr70.lang.ron = $(fr70.lang.ron);resources-fr70-ron
+fr70.lang.rus = $(fr70.lang.rus);resources-fr70-rus
+fr70.lang.slo = $(fr70.lang.slo);resources-fr70-slo
+fr70.lang.slv = $(fr70.lang.slv);resources-fr70-slv
+fr70.lang.spa = $(fr70.lang.spa);resources-fr70-spa
+fr70.lang.swe = $(fr70.lang.swe);resources-fr70-swe
+fr70.lang.tur = $(fr70.lang.tur);resources-fr70-tur
+fr70.lang.ukr = $(fr70.lang.ukr);resources-fr70-ukr
+fr70.lang.ind = $(fr70.lang.ind);resources-fr70-ind
+fr70.lang.zsm = $(fr70.lang.zsm);resources-fr70-zsm
+fr70.lang.vie = $(fr70.lang.vie);resources-fr70-vie
+fr70.lang.zhs = $(fr70.lang.zhs);resources-fr70-zhs
+fr70.lang.zht = $(fr70.lang.zht);resources-fr70-zht
+fr70.lang.jpn = $(fr70.lang.jpn);resources-fr70-jpn
+fr70.lang.kor = $(fr70.lang.kor);resources-fr70-kor
+fr70.lang.tha = $(fr70.lang.tha);resources-fr70-tha
+
+
 # Set the fr945lte family qualifier
 fr945lte = $(round-240x240)
 fr945lte.resourcePath = $(fr945lte.resourcePath);resources-fr945lte
@@ -5524,42 +5568,6 @@ d2mach2.lang.kor = $(d2mach2.lang.kor);resources-d2mach2-kor
 d2mach2.lang.tha = $(d2mach2.lang.tha);resources-d2mach2-tha
 
 
-# Set the d2air family qualifier
-d2air = $(round-390x390)
-d2air.resourcePath = $(d2air.resourcePath);resources-d2air
-d2air.personality = $(d2air.personality);$(devicesPath)\d2air;resources-d2air
-
-# Set the d2air language-specific string resources
-d2air.lang.dan = $(d2air.lang.dan);resources-d2air-dan
-d2air.lang.dut = $(d2air.lang.dut);resources-d2air-dut
-d2air.lang.eng = $(d2air.lang.eng);resources-d2air-eng
-d2air.lang.fin = $(d2air.lang.fin);resources-d2air-fin
-d2air.lang.fre = $(d2air.lang.fre);resources-d2air-fre
-d2air.lang.deu = $(d2air.lang.deu);resources-d2air-deu
-d2air.lang.ita = $(d2air.lang.ita);resources-d2air-ita
-d2air.lang.nob = $(d2air.lang.nob);resources-d2air-nob
-d2air.lang.spa = $(d2air.lang.spa);resources-d2air-spa
-d2air.lang.swe = $(d2air.lang.swe);resources-d2air-swe
-d2air.lang.por = $(d2air.lang.por);resources-d2air-por
-d2air.lang.rus = $(d2air.lang.rus);resources-d2air-rus
-d2air.lang.ces = $(d2air.lang.ces);resources-d2air-ces
-d2air.lang.hun = $(d2air.lang.hun);resources-d2air-hun
-d2air.lang.pol = $(d2air.lang.pol);resources-d2air-pol
-d2air.lang.slo = $(d2air.lang.slo);resources-d2air-slo
-d2air.lang.heb = $(d2air.lang.heb);resources-d2air-heb
-d2air.lang.est = $(d2air.lang.est);resources-d2air-est
-d2air.lang.lav = $(d2air.lang.lav);resources-d2air-lav
-d2air.lang.lit = $(d2air.lang.lit);resources-d2air-lit
-d2air.lang.ukr = $(d2air.lang.ukr);resources-d2air-ukr
-d2air.lang.gre = $(d2air.lang.gre);resources-d2air-gre
-d2air.lang.ara = $(d2air.lang.ara);resources-d2air-ara
-d2air.lang.tur = $(d2air.lang.tur);resources-d2air-tur
-d2air.lang.hrv = $(d2air.lang.hrv);resources-d2air-hrv
-d2air.lang.slv = $(d2air.lang.slv);resources-d2air-slv
-d2air.lang.ron = $(d2air.lang.ron);resources-d2air-ron
-d2air.lang.bul = $(d2air.lang.bul);resources-d2air-bul
-
-
 # Set the d2mach1 family qualifier
 d2mach1 = $(round-416x416)
 d2mach1.resourcePath = $(d2mach1.resourcePath);resources-d2mach1
@@ -5604,48 +5612,40 @@ d2mach1.lang.tha = $(d2mach1.lang.tha);resources-d2mach1-tha
 d2mach1.lang.vie = $(d2mach1.lang.vie);resources-d2mach1-vie
 
 
-# Set the legacyherocaptainmarvel family qualifier
-legacyherocaptainmarvel = $(round-218x218)
-legacyherocaptainmarvel.resourcePath = $(legacyherocaptainmarvel.resourcePath);resources-legacyherocaptainmarvel
-legacyherocaptainmarvel.personality = $(legacyherocaptainmarvel.personality);$(devicesPath)\legacyherocaptainmarvel;resources-legacyherocaptainmarvel
+# Set the d2air family qualifier
+d2air = $(round-390x390)
+d2air.resourcePath = $(d2air.resourcePath);resources-d2air
+d2air.personality = $(d2air.personality);$(devicesPath)\d2air;resources-d2air
 
-# Set the legacyherocaptainmarvel language-specific string resources
-legacyherocaptainmarvel.lang.eng = $(legacyherocaptainmarvel.lang.eng);resources-legacyherocaptainmarvel-eng
-legacyherocaptainmarvel.lang.ind = $(legacyherocaptainmarvel.lang.ind);resources-legacyherocaptainmarvel-ind
-legacyherocaptainmarvel.lang.zsm = $(legacyherocaptainmarvel.lang.zsm);resources-legacyherocaptainmarvel-zsm
-legacyherocaptainmarvel.lang.zhs = $(legacyherocaptainmarvel.lang.zhs);resources-legacyherocaptainmarvel-zhs
-legacyherocaptainmarvel.lang.zht = $(legacyherocaptainmarvel.lang.zht);resources-legacyherocaptainmarvel-zht
-legacyherocaptainmarvel.lang.jpn = $(legacyherocaptainmarvel.lang.jpn);resources-legacyherocaptainmarvel-jpn
-legacyherocaptainmarvel.lang.kor = $(legacyherocaptainmarvel.lang.kor);resources-legacyherocaptainmarvel-kor
-legacyherocaptainmarvel.lang.tha = $(legacyherocaptainmarvel.lang.tha);resources-legacyherocaptainmarvel-tha
-legacyherocaptainmarvel.lang.vie = $(legacyherocaptainmarvel.lang.vie);resources-legacyherocaptainmarvel-vie
-legacyherocaptainmarvel.lang.dan = $(legacyherocaptainmarvel.lang.dan);resources-legacyherocaptainmarvel-dan
-legacyherocaptainmarvel.lang.dut = $(legacyherocaptainmarvel.lang.dut);resources-legacyherocaptainmarvel-dut
-legacyherocaptainmarvel.lang.fin = $(legacyherocaptainmarvel.lang.fin);resources-legacyherocaptainmarvel-fin
-legacyherocaptainmarvel.lang.fre = $(legacyherocaptainmarvel.lang.fre);resources-legacyherocaptainmarvel-fre
-legacyherocaptainmarvel.lang.deu = $(legacyherocaptainmarvel.lang.deu);resources-legacyherocaptainmarvel-deu
-legacyherocaptainmarvel.lang.ita = $(legacyherocaptainmarvel.lang.ita);resources-legacyherocaptainmarvel-ita
-legacyherocaptainmarvel.lang.nob = $(legacyherocaptainmarvel.lang.nob);resources-legacyherocaptainmarvel-nob
-legacyherocaptainmarvel.lang.spa = $(legacyherocaptainmarvel.lang.spa);resources-legacyherocaptainmarvel-spa
-legacyherocaptainmarvel.lang.swe = $(legacyherocaptainmarvel.lang.swe);resources-legacyherocaptainmarvel-swe
-legacyherocaptainmarvel.lang.por = $(legacyherocaptainmarvel.lang.por);resources-legacyherocaptainmarvel-por
-legacyherocaptainmarvel.lang.rus = $(legacyherocaptainmarvel.lang.rus);resources-legacyherocaptainmarvel-rus
-legacyherocaptainmarvel.lang.ces = $(legacyherocaptainmarvel.lang.ces);resources-legacyherocaptainmarvel-ces
-legacyherocaptainmarvel.lang.hun = $(legacyherocaptainmarvel.lang.hun);resources-legacyherocaptainmarvel-hun
-legacyherocaptainmarvel.lang.pol = $(legacyherocaptainmarvel.lang.pol);resources-legacyherocaptainmarvel-pol
-legacyherocaptainmarvel.lang.slo = $(legacyherocaptainmarvel.lang.slo);resources-legacyherocaptainmarvel-slo
-legacyherocaptainmarvel.lang.heb = $(legacyherocaptainmarvel.lang.heb);resources-legacyherocaptainmarvel-heb
-legacyherocaptainmarvel.lang.est = $(legacyherocaptainmarvel.lang.est);resources-legacyherocaptainmarvel-est
-legacyherocaptainmarvel.lang.lav = $(legacyherocaptainmarvel.lang.lav);resources-legacyherocaptainmarvel-lav
-legacyherocaptainmarvel.lang.lit = $(legacyherocaptainmarvel.lang.lit);resources-legacyherocaptainmarvel-lit
-legacyherocaptainmarvel.lang.ukr = $(legacyherocaptainmarvel.lang.ukr);resources-legacyherocaptainmarvel-ukr
-legacyherocaptainmarvel.lang.gre = $(legacyherocaptainmarvel.lang.gre);resources-legacyherocaptainmarvel-gre
-legacyherocaptainmarvel.lang.ara = $(legacyherocaptainmarvel.lang.ara);resources-legacyherocaptainmarvel-ara
-legacyherocaptainmarvel.lang.tur = $(legacyherocaptainmarvel.lang.tur);resources-legacyherocaptainmarvel-tur
-legacyherocaptainmarvel.lang.hrv = $(legacyherocaptainmarvel.lang.hrv);resources-legacyherocaptainmarvel-hrv
-legacyherocaptainmarvel.lang.slv = $(legacyherocaptainmarvel.lang.slv);resources-legacyherocaptainmarvel-slv
-legacyherocaptainmarvel.lang.ron = $(legacyherocaptainmarvel.lang.ron);resources-legacyherocaptainmarvel-ron
-legacyherocaptainmarvel.lang.bul = $(legacyherocaptainmarvel.lang.bul);resources-legacyherocaptainmarvel-bul
+# Set the d2air language-specific string resources
+d2air.lang.dan = $(d2air.lang.dan);resources-d2air-dan
+d2air.lang.dut = $(d2air.lang.dut);resources-d2air-dut
+d2air.lang.eng = $(d2air.lang.eng);resources-d2air-eng
+d2air.lang.fin = $(d2air.lang.fin);resources-d2air-fin
+d2air.lang.fre = $(d2air.lang.fre);resources-d2air-fre
+d2air.lang.deu = $(d2air.lang.deu);resources-d2air-deu
+d2air.lang.ita = $(d2air.lang.ita);resources-d2air-ita
+d2air.lang.nob = $(d2air.lang.nob);resources-d2air-nob
+d2air.lang.spa = $(d2air.lang.spa);resources-d2air-spa
+d2air.lang.swe = $(d2air.lang.swe);resources-d2air-swe
+d2air.lang.por = $(d2air.lang.por);resources-d2air-por
+d2air.lang.rus = $(d2air.lang.rus);resources-d2air-rus
+d2air.lang.ces = $(d2air.lang.ces);resources-d2air-ces
+d2air.lang.hun = $(d2air.lang.hun);resources-d2air-hun
+d2air.lang.pol = $(d2air.lang.pol);resources-d2air-pol
+d2air.lang.slo = $(d2air.lang.slo);resources-d2air-slo
+d2air.lang.heb = $(d2air.lang.heb);resources-d2air-heb
+d2air.lang.est = $(d2air.lang.est);resources-d2air-est
+d2air.lang.lav = $(d2air.lang.lav);resources-d2air-lav
+d2air.lang.lit = $(d2air.lang.lit);resources-d2air-lit
+d2air.lang.ukr = $(d2air.lang.ukr);resources-d2air-ukr
+d2air.lang.gre = $(d2air.lang.gre);resources-d2air-gre
+d2air.lang.ara = $(d2air.lang.ara);resources-d2air-ara
+d2air.lang.tur = $(d2air.lang.tur);resources-d2air-tur
+d2air.lang.hrv = $(d2air.lang.hrv);resources-d2air-hrv
+d2air.lang.slv = $(d2air.lang.slv);resources-d2air-slv
+d2air.lang.ron = $(d2air.lang.ron);resources-d2air-ron
+d2air.lang.bul = $(d2air.lang.bul);resources-d2air-bul
 
 
 # Set the fenix7spro family qualifier
@@ -5690,6 +5690,50 @@ fenix7spro.lang.zht = $(fenix7spro.lang.zht);resources-fenix7spro-zht
 fenix7spro.lang.jpn = $(fenix7spro.lang.jpn);resources-fenix7spro-jpn
 fenix7spro.lang.kor = $(fenix7spro.lang.kor);resources-fenix7spro-kor
 fenix7spro.lang.tha = $(fenix7spro.lang.tha);resources-fenix7spro-tha
+
+
+# Set the legacyherocaptainmarvel family qualifier
+legacyherocaptainmarvel = $(round-218x218)
+legacyherocaptainmarvel.resourcePath = $(legacyherocaptainmarvel.resourcePath);resources-legacyherocaptainmarvel
+legacyherocaptainmarvel.personality = $(legacyherocaptainmarvel.personality);$(devicesPath)\legacyherocaptainmarvel;resources-legacyherocaptainmarvel
+
+# Set the legacyherocaptainmarvel language-specific string resources
+legacyherocaptainmarvel.lang.eng = $(legacyherocaptainmarvel.lang.eng);resources-legacyherocaptainmarvel-eng
+legacyherocaptainmarvel.lang.ind = $(legacyherocaptainmarvel.lang.ind);resources-legacyherocaptainmarvel-ind
+legacyherocaptainmarvel.lang.zsm = $(legacyherocaptainmarvel.lang.zsm);resources-legacyherocaptainmarvel-zsm
+legacyherocaptainmarvel.lang.zhs = $(legacyherocaptainmarvel.lang.zhs);resources-legacyherocaptainmarvel-zhs
+legacyherocaptainmarvel.lang.zht = $(legacyherocaptainmarvel.lang.zht);resources-legacyherocaptainmarvel-zht
+legacyherocaptainmarvel.lang.jpn = $(legacyherocaptainmarvel.lang.jpn);resources-legacyherocaptainmarvel-jpn
+legacyherocaptainmarvel.lang.kor = $(legacyherocaptainmarvel.lang.kor);resources-legacyherocaptainmarvel-kor
+legacyherocaptainmarvel.lang.tha = $(legacyherocaptainmarvel.lang.tha);resources-legacyherocaptainmarvel-tha
+legacyherocaptainmarvel.lang.vie = $(legacyherocaptainmarvel.lang.vie);resources-legacyherocaptainmarvel-vie
+legacyherocaptainmarvel.lang.dan = $(legacyherocaptainmarvel.lang.dan);resources-legacyherocaptainmarvel-dan
+legacyherocaptainmarvel.lang.dut = $(legacyherocaptainmarvel.lang.dut);resources-legacyherocaptainmarvel-dut
+legacyherocaptainmarvel.lang.fin = $(legacyherocaptainmarvel.lang.fin);resources-legacyherocaptainmarvel-fin
+legacyherocaptainmarvel.lang.fre = $(legacyherocaptainmarvel.lang.fre);resources-legacyherocaptainmarvel-fre
+legacyherocaptainmarvel.lang.deu = $(legacyherocaptainmarvel.lang.deu);resources-legacyherocaptainmarvel-deu
+legacyherocaptainmarvel.lang.ita = $(legacyherocaptainmarvel.lang.ita);resources-legacyherocaptainmarvel-ita
+legacyherocaptainmarvel.lang.nob = $(legacyherocaptainmarvel.lang.nob);resources-legacyherocaptainmarvel-nob
+legacyherocaptainmarvel.lang.spa = $(legacyherocaptainmarvel.lang.spa);resources-legacyherocaptainmarvel-spa
+legacyherocaptainmarvel.lang.swe = $(legacyherocaptainmarvel.lang.swe);resources-legacyherocaptainmarvel-swe
+legacyherocaptainmarvel.lang.por = $(legacyherocaptainmarvel.lang.por);resources-legacyherocaptainmarvel-por
+legacyherocaptainmarvel.lang.rus = $(legacyherocaptainmarvel.lang.rus);resources-legacyherocaptainmarvel-rus
+legacyherocaptainmarvel.lang.ces = $(legacyherocaptainmarvel.lang.ces);resources-legacyherocaptainmarvel-ces
+legacyherocaptainmarvel.lang.hun = $(legacyherocaptainmarvel.lang.hun);resources-legacyherocaptainmarvel-hun
+legacyherocaptainmarvel.lang.pol = $(legacyherocaptainmarvel.lang.pol);resources-legacyherocaptainmarvel-pol
+legacyherocaptainmarvel.lang.slo = $(legacyherocaptainmarvel.lang.slo);resources-legacyherocaptainmarvel-slo
+legacyherocaptainmarvel.lang.heb = $(legacyherocaptainmarvel.lang.heb);resources-legacyherocaptainmarvel-heb
+legacyherocaptainmarvel.lang.est = $(legacyherocaptainmarvel.lang.est);resources-legacyherocaptainmarvel-est
+legacyherocaptainmarvel.lang.lav = $(legacyherocaptainmarvel.lang.lav);resources-legacyherocaptainmarvel-lav
+legacyherocaptainmarvel.lang.lit = $(legacyherocaptainmarvel.lang.lit);resources-legacyherocaptainmarvel-lit
+legacyherocaptainmarvel.lang.ukr = $(legacyherocaptainmarvel.lang.ukr);resources-legacyherocaptainmarvel-ukr
+legacyherocaptainmarvel.lang.gre = $(legacyherocaptainmarvel.lang.gre);resources-legacyherocaptainmarvel-gre
+legacyherocaptainmarvel.lang.ara = $(legacyherocaptainmarvel.lang.ara);resources-legacyherocaptainmarvel-ara
+legacyherocaptainmarvel.lang.tur = $(legacyherocaptainmarvel.lang.tur);resources-legacyherocaptainmarvel-tur
+legacyherocaptainmarvel.lang.hrv = $(legacyherocaptainmarvel.lang.hrv);resources-legacyherocaptainmarvel-hrv
+legacyherocaptainmarvel.lang.slv = $(legacyherocaptainmarvel.lang.slv);resources-legacyherocaptainmarvel-slv
+legacyherocaptainmarvel.lang.ron = $(legacyherocaptainmarvel.lang.ron);resources-legacyherocaptainmarvel-ron
+legacyherocaptainmarvel.lang.bul = $(legacyherocaptainmarvel.lang.bul);resources-legacyherocaptainmarvel-bul
 
 
 # Set the d2charlie family qualifier
@@ -5806,6 +5850,50 @@ d2airx10.lang.spa = $(d2airx10.lang.spa);resources-d2airx10-spa
 d2airx10.lang.swe = $(d2airx10.lang.swe);resources-d2airx10-swe
 d2airx10.lang.tur = $(d2airx10.lang.tur);resources-d2airx10-tur
 d2airx10.lang.ukr = $(d2airx10.lang.ukr);resources-d2airx10-ukr
+
+
+# Set the fr170 family qualifier
+fr170 = $(round-390x390)
+fr170.resourcePath = $(fr170.resourcePath);resources-fr170
+fr170.personality = $(fr170.personality);$(devicesPath)\fr170;resources-fr170
+
+# Set the fr170 language-specific string resources
+fr170.lang.ara = $(fr170.lang.ara);resources-fr170-ara
+fr170.lang.bul = $(fr170.lang.bul);resources-fr170-bul
+fr170.lang.ces = $(fr170.lang.ces);resources-fr170-ces
+fr170.lang.dan = $(fr170.lang.dan);resources-fr170-dan
+fr170.lang.deu = $(fr170.lang.deu);resources-fr170-deu
+fr170.lang.dut = $(fr170.lang.dut);resources-fr170-dut
+fr170.lang.eng = $(fr170.lang.eng);resources-fr170-eng
+fr170.lang.est = $(fr170.lang.est);resources-fr170-est
+fr170.lang.fin = $(fr170.lang.fin);resources-fr170-fin
+fr170.lang.fre = $(fr170.lang.fre);resources-fr170-fre
+fr170.lang.gre = $(fr170.lang.gre);resources-fr170-gre
+fr170.lang.heb = $(fr170.lang.heb);resources-fr170-heb
+fr170.lang.hrv = $(fr170.lang.hrv);resources-fr170-hrv
+fr170.lang.hun = $(fr170.lang.hun);resources-fr170-hun
+fr170.lang.ita = $(fr170.lang.ita);resources-fr170-ita
+fr170.lang.lav = $(fr170.lang.lav);resources-fr170-lav
+fr170.lang.lit = $(fr170.lang.lit);resources-fr170-lit
+fr170.lang.nob = $(fr170.lang.nob);resources-fr170-nob
+fr170.lang.pol = $(fr170.lang.pol);resources-fr170-pol
+fr170.lang.por = $(fr170.lang.por);resources-fr170-por
+fr170.lang.ron = $(fr170.lang.ron);resources-fr170-ron
+fr170.lang.rus = $(fr170.lang.rus);resources-fr170-rus
+fr170.lang.slo = $(fr170.lang.slo);resources-fr170-slo
+fr170.lang.slv = $(fr170.lang.slv);resources-fr170-slv
+fr170.lang.spa = $(fr170.lang.spa);resources-fr170-spa
+fr170.lang.swe = $(fr170.lang.swe);resources-fr170-swe
+fr170.lang.tur = $(fr170.lang.tur);resources-fr170-tur
+fr170.lang.ukr = $(fr170.lang.ukr);resources-fr170-ukr
+fr170.lang.ind = $(fr170.lang.ind);resources-fr170-ind
+fr170.lang.zsm = $(fr170.lang.zsm);resources-fr170-zsm
+fr170.lang.vie = $(fr170.lang.vie);resources-fr170-vie
+fr170.lang.zhs = $(fr170.lang.zhs);resources-fr170-zhs
+fr170.lang.zht = $(fr170.lang.zht);resources-fr170-zht
+fr170.lang.jpn = $(fr170.lang.jpn);resources-fr170-jpn
+fr170.lang.kor = $(fr170.lang.kor);resources-fr170-kor
+fr170.lang.tha = $(fr170.lang.tha);resources-fr170-tha
 
 
 # Set the edge130plus family qualifier
@@ -6311,6 +6399,50 @@ marqcommander.lang.jpn = $(marqcommander.lang.jpn);resources-marqcommander-jpn
 marqcommander.lang.kor = $(marqcommander.lang.kor);resources-marqcommander-kor
 marqcommander.lang.tha = $(marqcommander.lang.tha);resources-marqcommander-tha
 marqcommander.lang.vie = $(marqcommander.lang.vie);resources-marqcommander-vie
+
+
+# Set the fr170m family qualifier
+fr170m = $(round-390x390)
+fr170m.resourcePath = $(fr170m.resourcePath);resources-fr170m
+fr170m.personality = $(fr170m.personality);$(devicesPath)\fr170m;resources-fr170m
+
+# Set the fr170m language-specific string resources
+fr170m.lang.ara = $(fr170m.lang.ara);resources-fr170m-ara
+fr170m.lang.bul = $(fr170m.lang.bul);resources-fr170m-bul
+fr170m.lang.ces = $(fr170m.lang.ces);resources-fr170m-ces
+fr170m.lang.dan = $(fr170m.lang.dan);resources-fr170m-dan
+fr170m.lang.deu = $(fr170m.lang.deu);resources-fr170m-deu
+fr170m.lang.dut = $(fr170m.lang.dut);resources-fr170m-dut
+fr170m.lang.eng = $(fr170m.lang.eng);resources-fr170m-eng
+fr170m.lang.est = $(fr170m.lang.est);resources-fr170m-est
+fr170m.lang.fin = $(fr170m.lang.fin);resources-fr170m-fin
+fr170m.lang.fre = $(fr170m.lang.fre);resources-fr170m-fre
+fr170m.lang.gre = $(fr170m.lang.gre);resources-fr170m-gre
+fr170m.lang.heb = $(fr170m.lang.heb);resources-fr170m-heb
+fr170m.lang.hrv = $(fr170m.lang.hrv);resources-fr170m-hrv
+fr170m.lang.hun = $(fr170m.lang.hun);resources-fr170m-hun
+fr170m.lang.ita = $(fr170m.lang.ita);resources-fr170m-ita
+fr170m.lang.lav = $(fr170m.lang.lav);resources-fr170m-lav
+fr170m.lang.lit = $(fr170m.lang.lit);resources-fr170m-lit
+fr170m.lang.nob = $(fr170m.lang.nob);resources-fr170m-nob
+fr170m.lang.pol = $(fr170m.lang.pol);resources-fr170m-pol
+fr170m.lang.por = $(fr170m.lang.por);resources-fr170m-por
+fr170m.lang.ron = $(fr170m.lang.ron);resources-fr170m-ron
+fr170m.lang.rus = $(fr170m.lang.rus);resources-fr170m-rus
+fr170m.lang.slo = $(fr170m.lang.slo);resources-fr170m-slo
+fr170m.lang.slv = $(fr170m.lang.slv);resources-fr170m-slv
+fr170m.lang.spa = $(fr170m.lang.spa);resources-fr170m-spa
+fr170m.lang.swe = $(fr170m.lang.swe);resources-fr170m-swe
+fr170m.lang.tur = $(fr170m.lang.tur);resources-fr170m-tur
+fr170m.lang.ukr = $(fr170m.lang.ukr);resources-fr170m-ukr
+fr170m.lang.ind = $(fr170m.lang.ind);resources-fr170m-ind
+fr170m.lang.zsm = $(fr170m.lang.zsm);resources-fr170m-zsm
+fr170m.lang.vie = $(fr170m.lang.vie);resources-fr170m-vie
+fr170m.lang.zhs = $(fr170m.lang.zhs);resources-fr170m-zhs
+fr170m.lang.zht = $(fr170m.lang.zht);resources-fr170m-zht
+fr170m.lang.jpn = $(fr170m.lang.jpn);resources-fr170m-jpn
+fr170m.lang.kor = $(fr170m.lang.kor);resources-fr170m-kor
+fr170m.lang.tha = $(fr170m.lang.tha);resources-fr170m-tha
 
 
 # Set the instinctcrossoveramoled family qualifier
@@ -7137,6 +7269,42 @@ edge550.lang.kor = $(edge550.lang.kor);resources-edge550-kor
 edge550.lang.tha = $(edge550.lang.tha);resources-edge550-tha
 
 
+# Set the edgemtb family qualifier
+edgemtb = $(rectangle-240x320)
+edgemtb.resourcePath = $(edgemtb.resourcePath);resources-edgemtb
+edgemtb.personality = $(edgemtb.personality);$(devicesPath)\edgemtb;resources-edgemtb
+
+# Set the edgemtb language-specific string resources
+edgemtb.lang.hrv = $(edgemtb.lang.hrv);resources-edgemtb-hrv
+edgemtb.lang.ces = $(edgemtb.lang.ces);resources-edgemtb-ces
+edgemtb.lang.dan = $(edgemtb.lang.dan);resources-edgemtb-dan
+edgemtb.lang.dut = $(edgemtb.lang.dut);resources-edgemtb-dut
+edgemtb.lang.eng = $(edgemtb.lang.eng);resources-edgemtb-eng
+edgemtb.lang.fin = $(edgemtb.lang.fin);resources-edgemtb-fin
+edgemtb.lang.fre = $(edgemtb.lang.fre);resources-edgemtb-fre
+edgemtb.lang.deu = $(edgemtb.lang.deu);resources-edgemtb-deu
+edgemtb.lang.gre = $(edgemtb.lang.gre);resources-edgemtb-gre
+edgemtb.lang.heb = $(edgemtb.lang.heb);resources-edgemtb-heb
+edgemtb.lang.hun = $(edgemtb.lang.hun);resources-edgemtb-hun
+edgemtb.lang.ita = $(edgemtb.lang.ita);resources-edgemtb-ita
+edgemtb.lang.nob = $(edgemtb.lang.nob);resources-edgemtb-nob
+edgemtb.lang.pol = $(edgemtb.lang.pol);resources-edgemtb-pol
+edgemtb.lang.por = $(edgemtb.lang.por);resources-edgemtb-por
+edgemtb.lang.rus = $(edgemtb.lang.rus);resources-edgemtb-rus
+edgemtb.lang.slo = $(edgemtb.lang.slo);resources-edgemtb-slo
+edgemtb.lang.slv = $(edgemtb.lang.slv);resources-edgemtb-slv
+edgemtb.lang.spa = $(edgemtb.lang.spa);resources-edgemtb-spa
+edgemtb.lang.swe = $(edgemtb.lang.swe);resources-edgemtb-swe
+edgemtb.lang.ind = $(edgemtb.lang.ind);resources-edgemtb-ind
+edgemtb.lang.zsm = $(edgemtb.lang.zsm);resources-edgemtb-zsm
+edgemtb.lang.vie = $(edgemtb.lang.vie);resources-edgemtb-vie
+edgemtb.lang.zhs = $(edgemtb.lang.zhs);resources-edgemtb-zhs
+edgemtb.lang.zht = $(edgemtb.lang.zht);resources-edgemtb-zht
+edgemtb.lang.jpn = $(edgemtb.lang.jpn);resources-edgemtb-jpn
+edgemtb.lang.kor = $(edgemtb.lang.kor);resources-edgemtb-kor
+edgemtb.lang.tha = $(edgemtb.lang.tha);resources-edgemtb-tha
+
+
 # Set the fr57042mm family qualifier
 fr57042mm = $(round-390x390)
 fr57042mm.resourcePath = $(fr57042mm.resourcePath);resources-fr57042mm
@@ -7179,42 +7347,6 @@ fr57042mm.lang.zht = $(fr57042mm.lang.zht);resources-fr57042mm-zht
 fr57042mm.lang.jpn = $(fr57042mm.lang.jpn);resources-fr57042mm-jpn
 fr57042mm.lang.kor = $(fr57042mm.lang.kor);resources-fr57042mm-kor
 fr57042mm.lang.tha = $(fr57042mm.lang.tha);resources-fr57042mm-tha
-
-
-# Set the edgemtb family qualifier
-edgemtb = $(rectangle-240x320)
-edgemtb.resourcePath = $(edgemtb.resourcePath);resources-edgemtb
-edgemtb.personality = $(edgemtb.personality);$(devicesPath)\edgemtb;resources-edgemtb
-
-# Set the edgemtb language-specific string resources
-edgemtb.lang.hrv = $(edgemtb.lang.hrv);resources-edgemtb-hrv
-edgemtb.lang.ces = $(edgemtb.lang.ces);resources-edgemtb-ces
-edgemtb.lang.dan = $(edgemtb.lang.dan);resources-edgemtb-dan
-edgemtb.lang.dut = $(edgemtb.lang.dut);resources-edgemtb-dut
-edgemtb.lang.eng = $(edgemtb.lang.eng);resources-edgemtb-eng
-edgemtb.lang.fin = $(edgemtb.lang.fin);resources-edgemtb-fin
-edgemtb.lang.fre = $(edgemtb.lang.fre);resources-edgemtb-fre
-edgemtb.lang.deu = $(edgemtb.lang.deu);resources-edgemtb-deu
-edgemtb.lang.gre = $(edgemtb.lang.gre);resources-edgemtb-gre
-edgemtb.lang.heb = $(edgemtb.lang.heb);resources-edgemtb-heb
-edgemtb.lang.hun = $(edgemtb.lang.hun);resources-edgemtb-hun
-edgemtb.lang.ita = $(edgemtb.lang.ita);resources-edgemtb-ita
-edgemtb.lang.nob = $(edgemtb.lang.nob);resources-edgemtb-nob
-edgemtb.lang.pol = $(edgemtb.lang.pol);resources-edgemtb-pol
-edgemtb.lang.por = $(edgemtb.lang.por);resources-edgemtb-por
-edgemtb.lang.rus = $(edgemtb.lang.rus);resources-edgemtb-rus
-edgemtb.lang.slo = $(edgemtb.lang.slo);resources-edgemtb-slo
-edgemtb.lang.slv = $(edgemtb.lang.slv);resources-edgemtb-slv
-edgemtb.lang.spa = $(edgemtb.lang.spa);resources-edgemtb-spa
-edgemtb.lang.swe = $(edgemtb.lang.swe);resources-edgemtb-swe
-edgemtb.lang.ind = $(edgemtb.lang.ind);resources-edgemtb-ind
-edgemtb.lang.zsm = $(edgemtb.lang.zsm);resources-edgemtb-zsm
-edgemtb.lang.vie = $(edgemtb.lang.vie);resources-edgemtb-vie
-edgemtb.lang.zhs = $(edgemtb.lang.zhs);resources-edgemtb-zhs
-edgemtb.lang.zht = $(edgemtb.lang.zht);resources-edgemtb-zht
-edgemtb.lang.jpn = $(edgemtb.lang.jpn);resources-edgemtb-jpn
-edgemtb.lang.kor = $(edgemtb.lang.kor);resources-edgemtb-kor
-edgemtb.lang.tha = $(edgemtb.lang.tha);resources-edgemtb-tha
 
 
 # Set the edge830 family qualifier
@@ -7330,50 +7462,6 @@ edge520plus.lang.spa = $(edge520plus.lang.spa);resources-edge520plus-spa
 edge520plus.lang.swe = $(edge520plus.lang.swe);resources-edge520plus-swe
 
 
-# Set the legacysagarey family qualifier
-legacysagarey = $(round-218x218)
-legacysagarey.resourcePath = $(legacysagarey.resourcePath);resources-legacysagarey
-legacysagarey.personality = $(legacysagarey.personality);$(devicesPath)\legacysagarey;resources-legacysagarey
-
-# Set the legacysagarey language-specific string resources
-legacysagarey.lang.eng = $(legacysagarey.lang.eng);resources-legacysagarey-eng
-legacysagarey.lang.ind = $(legacysagarey.lang.ind);resources-legacysagarey-ind
-legacysagarey.lang.zsm = $(legacysagarey.lang.zsm);resources-legacysagarey-zsm
-legacysagarey.lang.zhs = $(legacysagarey.lang.zhs);resources-legacysagarey-zhs
-legacysagarey.lang.zht = $(legacysagarey.lang.zht);resources-legacysagarey-zht
-legacysagarey.lang.jpn = $(legacysagarey.lang.jpn);resources-legacysagarey-jpn
-legacysagarey.lang.kor = $(legacysagarey.lang.kor);resources-legacysagarey-kor
-legacysagarey.lang.tha = $(legacysagarey.lang.tha);resources-legacysagarey-tha
-legacysagarey.lang.vie = $(legacysagarey.lang.vie);resources-legacysagarey-vie
-legacysagarey.lang.dan = $(legacysagarey.lang.dan);resources-legacysagarey-dan
-legacysagarey.lang.dut = $(legacysagarey.lang.dut);resources-legacysagarey-dut
-legacysagarey.lang.fin = $(legacysagarey.lang.fin);resources-legacysagarey-fin
-legacysagarey.lang.fre = $(legacysagarey.lang.fre);resources-legacysagarey-fre
-legacysagarey.lang.deu = $(legacysagarey.lang.deu);resources-legacysagarey-deu
-legacysagarey.lang.ita = $(legacysagarey.lang.ita);resources-legacysagarey-ita
-legacysagarey.lang.nob = $(legacysagarey.lang.nob);resources-legacysagarey-nob
-legacysagarey.lang.spa = $(legacysagarey.lang.spa);resources-legacysagarey-spa
-legacysagarey.lang.swe = $(legacysagarey.lang.swe);resources-legacysagarey-swe
-legacysagarey.lang.por = $(legacysagarey.lang.por);resources-legacysagarey-por
-legacysagarey.lang.rus = $(legacysagarey.lang.rus);resources-legacysagarey-rus
-legacysagarey.lang.ces = $(legacysagarey.lang.ces);resources-legacysagarey-ces
-legacysagarey.lang.hun = $(legacysagarey.lang.hun);resources-legacysagarey-hun
-legacysagarey.lang.pol = $(legacysagarey.lang.pol);resources-legacysagarey-pol
-legacysagarey.lang.slo = $(legacysagarey.lang.slo);resources-legacysagarey-slo
-legacysagarey.lang.heb = $(legacysagarey.lang.heb);resources-legacysagarey-heb
-legacysagarey.lang.est = $(legacysagarey.lang.est);resources-legacysagarey-est
-legacysagarey.lang.lav = $(legacysagarey.lang.lav);resources-legacysagarey-lav
-legacysagarey.lang.lit = $(legacysagarey.lang.lit);resources-legacysagarey-lit
-legacysagarey.lang.ukr = $(legacysagarey.lang.ukr);resources-legacysagarey-ukr
-legacysagarey.lang.gre = $(legacysagarey.lang.gre);resources-legacysagarey-gre
-legacysagarey.lang.ara = $(legacysagarey.lang.ara);resources-legacysagarey-ara
-legacysagarey.lang.tur = $(legacysagarey.lang.tur);resources-legacysagarey-tur
-legacysagarey.lang.hrv = $(legacysagarey.lang.hrv);resources-legacysagarey-hrv
-legacysagarey.lang.slv = $(legacysagarey.lang.slv);resources-legacysagarey-slv
-legacysagarey.lang.ron = $(legacysagarey.lang.ron);resources-legacysagarey-ron
-legacysagarey.lang.bul = $(legacysagarey.lang.bul);resources-legacysagarey-bul
-
-
 # Set the marqcaptain family qualifier
 marqcaptain = $(round-240x240)
 marqcaptain.resourcePath = $(marqcaptain.resourcePath);resources-marqcaptain
@@ -7462,48 +7550,48 @@ venu441mm.lang.kor = $(venu441mm.lang.kor);resources-venu441mm-kor
 venu441mm.lang.tha = $(venu441mm.lang.tha);resources-venu441mm-tha
 
 
-# Set the epix2pro47mm family qualifier
-epix2pro47mm = $(round-416x416)
-epix2pro47mm.resourcePath = $(epix2pro47mm.resourcePath);resources-epix2pro47mm
-epix2pro47mm.personality = $(epix2pro47mm.personality);$(devicesPath)\epix2pro47mm;resources-epix2pro47mm
+# Set the legacysagarey family qualifier
+legacysagarey = $(round-218x218)
+legacysagarey.resourcePath = $(legacysagarey.resourcePath);resources-legacysagarey
+legacysagarey.personality = $(legacysagarey.personality);$(devicesPath)\legacysagarey;resources-legacysagarey
 
-# Set the epix2pro47mm language-specific string resources
-epix2pro47mm.lang.ara = $(epix2pro47mm.lang.ara);resources-epix2pro47mm-ara
-epix2pro47mm.lang.bul = $(epix2pro47mm.lang.bul);resources-epix2pro47mm-bul
-epix2pro47mm.lang.ces = $(epix2pro47mm.lang.ces);resources-epix2pro47mm-ces
-epix2pro47mm.lang.dan = $(epix2pro47mm.lang.dan);resources-epix2pro47mm-dan
-epix2pro47mm.lang.deu = $(epix2pro47mm.lang.deu);resources-epix2pro47mm-deu
-epix2pro47mm.lang.dut = $(epix2pro47mm.lang.dut);resources-epix2pro47mm-dut
-epix2pro47mm.lang.eng = $(epix2pro47mm.lang.eng);resources-epix2pro47mm-eng
-epix2pro47mm.lang.est = $(epix2pro47mm.lang.est);resources-epix2pro47mm-est
-epix2pro47mm.lang.fin = $(epix2pro47mm.lang.fin);resources-epix2pro47mm-fin
-epix2pro47mm.lang.fre = $(epix2pro47mm.lang.fre);resources-epix2pro47mm-fre
-epix2pro47mm.lang.gre = $(epix2pro47mm.lang.gre);resources-epix2pro47mm-gre
-epix2pro47mm.lang.heb = $(epix2pro47mm.lang.heb);resources-epix2pro47mm-heb
-epix2pro47mm.lang.hrv = $(epix2pro47mm.lang.hrv);resources-epix2pro47mm-hrv
-epix2pro47mm.lang.hun = $(epix2pro47mm.lang.hun);resources-epix2pro47mm-hun
-epix2pro47mm.lang.ita = $(epix2pro47mm.lang.ita);resources-epix2pro47mm-ita
-epix2pro47mm.lang.lav = $(epix2pro47mm.lang.lav);resources-epix2pro47mm-lav
-epix2pro47mm.lang.lit = $(epix2pro47mm.lang.lit);resources-epix2pro47mm-lit
-epix2pro47mm.lang.nob = $(epix2pro47mm.lang.nob);resources-epix2pro47mm-nob
-epix2pro47mm.lang.pol = $(epix2pro47mm.lang.pol);resources-epix2pro47mm-pol
-epix2pro47mm.lang.por = $(epix2pro47mm.lang.por);resources-epix2pro47mm-por
-epix2pro47mm.lang.ron = $(epix2pro47mm.lang.ron);resources-epix2pro47mm-ron
-epix2pro47mm.lang.rus = $(epix2pro47mm.lang.rus);resources-epix2pro47mm-rus
-epix2pro47mm.lang.slo = $(epix2pro47mm.lang.slo);resources-epix2pro47mm-slo
-epix2pro47mm.lang.slv = $(epix2pro47mm.lang.slv);resources-epix2pro47mm-slv
-epix2pro47mm.lang.spa = $(epix2pro47mm.lang.spa);resources-epix2pro47mm-spa
-epix2pro47mm.lang.swe = $(epix2pro47mm.lang.swe);resources-epix2pro47mm-swe
-epix2pro47mm.lang.tur = $(epix2pro47mm.lang.tur);resources-epix2pro47mm-tur
-epix2pro47mm.lang.ukr = $(epix2pro47mm.lang.ukr);resources-epix2pro47mm-ukr
-epix2pro47mm.lang.ind = $(epix2pro47mm.lang.ind);resources-epix2pro47mm-ind
-epix2pro47mm.lang.zsm = $(epix2pro47mm.lang.zsm);resources-epix2pro47mm-zsm
-epix2pro47mm.lang.zhs = $(epix2pro47mm.lang.zhs);resources-epix2pro47mm-zhs
-epix2pro47mm.lang.zht = $(epix2pro47mm.lang.zht);resources-epix2pro47mm-zht
-epix2pro47mm.lang.jpn = $(epix2pro47mm.lang.jpn);resources-epix2pro47mm-jpn
-epix2pro47mm.lang.kor = $(epix2pro47mm.lang.kor);resources-epix2pro47mm-kor
-epix2pro47mm.lang.tha = $(epix2pro47mm.lang.tha);resources-epix2pro47mm-tha
-epix2pro47mm.lang.vie = $(epix2pro47mm.lang.vie);resources-epix2pro47mm-vie
+# Set the legacysagarey language-specific string resources
+legacysagarey.lang.eng = $(legacysagarey.lang.eng);resources-legacysagarey-eng
+legacysagarey.lang.ind = $(legacysagarey.lang.ind);resources-legacysagarey-ind
+legacysagarey.lang.zsm = $(legacysagarey.lang.zsm);resources-legacysagarey-zsm
+legacysagarey.lang.zhs = $(legacysagarey.lang.zhs);resources-legacysagarey-zhs
+legacysagarey.lang.zht = $(legacysagarey.lang.zht);resources-legacysagarey-zht
+legacysagarey.lang.jpn = $(legacysagarey.lang.jpn);resources-legacysagarey-jpn
+legacysagarey.lang.kor = $(legacysagarey.lang.kor);resources-legacysagarey-kor
+legacysagarey.lang.tha = $(legacysagarey.lang.tha);resources-legacysagarey-tha
+legacysagarey.lang.vie = $(legacysagarey.lang.vie);resources-legacysagarey-vie
+legacysagarey.lang.dan = $(legacysagarey.lang.dan);resources-legacysagarey-dan
+legacysagarey.lang.dut = $(legacysagarey.lang.dut);resources-legacysagarey-dut
+legacysagarey.lang.fin = $(legacysagarey.lang.fin);resources-legacysagarey-fin
+legacysagarey.lang.fre = $(legacysagarey.lang.fre);resources-legacysagarey-fre
+legacysagarey.lang.deu = $(legacysagarey.lang.deu);resources-legacysagarey-deu
+legacysagarey.lang.ita = $(legacysagarey.lang.ita);resources-legacysagarey-ita
+legacysagarey.lang.nob = $(legacysagarey.lang.nob);resources-legacysagarey-nob
+legacysagarey.lang.spa = $(legacysagarey.lang.spa);resources-legacysagarey-spa
+legacysagarey.lang.swe = $(legacysagarey.lang.swe);resources-legacysagarey-swe
+legacysagarey.lang.por = $(legacysagarey.lang.por);resources-legacysagarey-por
+legacysagarey.lang.rus = $(legacysagarey.lang.rus);resources-legacysagarey-rus
+legacysagarey.lang.ces = $(legacysagarey.lang.ces);resources-legacysagarey-ces
+legacysagarey.lang.hun = $(legacysagarey.lang.hun);resources-legacysagarey-hun
+legacysagarey.lang.pol = $(legacysagarey.lang.pol);resources-legacysagarey-pol
+legacysagarey.lang.slo = $(legacysagarey.lang.slo);resources-legacysagarey-slo
+legacysagarey.lang.heb = $(legacysagarey.lang.heb);resources-legacysagarey-heb
+legacysagarey.lang.est = $(legacysagarey.lang.est);resources-legacysagarey-est
+legacysagarey.lang.lav = $(legacysagarey.lang.lav);resources-legacysagarey-lav
+legacysagarey.lang.lit = $(legacysagarey.lang.lit);resources-legacysagarey-lit
+legacysagarey.lang.ukr = $(legacysagarey.lang.ukr);resources-legacysagarey-ukr
+legacysagarey.lang.gre = $(legacysagarey.lang.gre);resources-legacysagarey-gre
+legacysagarey.lang.ara = $(legacysagarey.lang.ara);resources-legacysagarey-ara
+legacysagarey.lang.tur = $(legacysagarey.lang.tur);resources-legacysagarey-tur
+legacysagarey.lang.hrv = $(legacysagarey.lang.hrv);resources-legacysagarey-hrv
+legacysagarey.lang.slv = $(legacysagarey.lang.slv);resources-legacysagarey-slv
+legacysagarey.lang.ron = $(legacysagarey.lang.ron);resources-legacysagarey-ron
+legacysagarey.lang.bul = $(legacysagarey.lang.bul);resources-legacysagarey-bul
 
 
 # Set the venux1 family qualifier
@@ -7550,6 +7638,50 @@ venux1.lang.kor = $(venux1.lang.kor);resources-venux1-kor
 venux1.lang.tha = $(venux1.lang.tha);resources-venux1-tha
 
 
+# Set the epix2pro47mm family qualifier
+epix2pro47mm = $(round-416x416)
+epix2pro47mm.resourcePath = $(epix2pro47mm.resourcePath);resources-epix2pro47mm
+epix2pro47mm.personality = $(epix2pro47mm.personality);$(devicesPath)\epix2pro47mm;resources-epix2pro47mm
+
+# Set the epix2pro47mm language-specific string resources
+epix2pro47mm.lang.ara = $(epix2pro47mm.lang.ara);resources-epix2pro47mm-ara
+epix2pro47mm.lang.bul = $(epix2pro47mm.lang.bul);resources-epix2pro47mm-bul
+epix2pro47mm.lang.ces = $(epix2pro47mm.lang.ces);resources-epix2pro47mm-ces
+epix2pro47mm.lang.dan = $(epix2pro47mm.lang.dan);resources-epix2pro47mm-dan
+epix2pro47mm.lang.deu = $(epix2pro47mm.lang.deu);resources-epix2pro47mm-deu
+epix2pro47mm.lang.dut = $(epix2pro47mm.lang.dut);resources-epix2pro47mm-dut
+epix2pro47mm.lang.eng = $(epix2pro47mm.lang.eng);resources-epix2pro47mm-eng
+epix2pro47mm.lang.est = $(epix2pro47mm.lang.est);resources-epix2pro47mm-est
+epix2pro47mm.lang.fin = $(epix2pro47mm.lang.fin);resources-epix2pro47mm-fin
+epix2pro47mm.lang.fre = $(epix2pro47mm.lang.fre);resources-epix2pro47mm-fre
+epix2pro47mm.lang.gre = $(epix2pro47mm.lang.gre);resources-epix2pro47mm-gre
+epix2pro47mm.lang.heb = $(epix2pro47mm.lang.heb);resources-epix2pro47mm-heb
+epix2pro47mm.lang.hrv = $(epix2pro47mm.lang.hrv);resources-epix2pro47mm-hrv
+epix2pro47mm.lang.hun = $(epix2pro47mm.lang.hun);resources-epix2pro47mm-hun
+epix2pro47mm.lang.ita = $(epix2pro47mm.lang.ita);resources-epix2pro47mm-ita
+epix2pro47mm.lang.lav = $(epix2pro47mm.lang.lav);resources-epix2pro47mm-lav
+epix2pro47mm.lang.lit = $(epix2pro47mm.lang.lit);resources-epix2pro47mm-lit
+epix2pro47mm.lang.nob = $(epix2pro47mm.lang.nob);resources-epix2pro47mm-nob
+epix2pro47mm.lang.pol = $(epix2pro47mm.lang.pol);resources-epix2pro47mm-pol
+epix2pro47mm.lang.por = $(epix2pro47mm.lang.por);resources-epix2pro47mm-por
+epix2pro47mm.lang.ron = $(epix2pro47mm.lang.ron);resources-epix2pro47mm-ron
+epix2pro47mm.lang.rus = $(epix2pro47mm.lang.rus);resources-epix2pro47mm-rus
+epix2pro47mm.lang.slo = $(epix2pro47mm.lang.slo);resources-epix2pro47mm-slo
+epix2pro47mm.lang.slv = $(epix2pro47mm.lang.slv);resources-epix2pro47mm-slv
+epix2pro47mm.lang.spa = $(epix2pro47mm.lang.spa);resources-epix2pro47mm-spa
+epix2pro47mm.lang.swe = $(epix2pro47mm.lang.swe);resources-epix2pro47mm-swe
+epix2pro47mm.lang.tur = $(epix2pro47mm.lang.tur);resources-epix2pro47mm-tur
+epix2pro47mm.lang.ukr = $(epix2pro47mm.lang.ukr);resources-epix2pro47mm-ukr
+epix2pro47mm.lang.ind = $(epix2pro47mm.lang.ind);resources-epix2pro47mm-ind
+epix2pro47mm.lang.zsm = $(epix2pro47mm.lang.zsm);resources-epix2pro47mm-zsm
+epix2pro47mm.lang.zhs = $(epix2pro47mm.lang.zhs);resources-epix2pro47mm-zhs
+epix2pro47mm.lang.zht = $(epix2pro47mm.lang.zht);resources-epix2pro47mm-zht
+epix2pro47mm.lang.jpn = $(epix2pro47mm.lang.jpn);resources-epix2pro47mm-jpn
+epix2pro47mm.lang.kor = $(epix2pro47mm.lang.kor);resources-epix2pro47mm-kor
+epix2pro47mm.lang.tha = $(epix2pro47mm.lang.tha);resources-epix2pro47mm-tha
+epix2pro47mm.lang.vie = $(epix2pro47mm.lang.vie);resources-epix2pro47mm-vie
+
+
 # Set the venusq2m family qualifier
 venusq2m = $(rectangle-320x360)
 venusq2m.resourcePath = $(venusq2m.resourcePath);resources-venusq2m
@@ -7594,50 +7726,6 @@ venusq2m.lang.kor = $(venusq2m.lang.kor);resources-venusq2m-kor
 venusq2m.lang.tha = $(venusq2m.lang.tha);resources-venusq2m-tha
 
 
-# Set the fr265 family qualifier
-fr265 = $(round-416x416)
-fr265.resourcePath = $(fr265.resourcePath);resources-fr265
-fr265.personality = $(fr265.personality);$(devicesPath)\fr265;resources-fr265
-
-# Set the fr265 language-specific string resources
-fr265.lang.ara = $(fr265.lang.ara);resources-fr265-ara
-fr265.lang.bul = $(fr265.lang.bul);resources-fr265-bul
-fr265.lang.ces = $(fr265.lang.ces);resources-fr265-ces
-fr265.lang.dan = $(fr265.lang.dan);resources-fr265-dan
-fr265.lang.deu = $(fr265.lang.deu);resources-fr265-deu
-fr265.lang.dut = $(fr265.lang.dut);resources-fr265-dut
-fr265.lang.eng = $(fr265.lang.eng);resources-fr265-eng
-fr265.lang.est = $(fr265.lang.est);resources-fr265-est
-fr265.lang.fin = $(fr265.lang.fin);resources-fr265-fin
-fr265.lang.fre = $(fr265.lang.fre);resources-fr265-fre
-fr265.lang.gre = $(fr265.lang.gre);resources-fr265-gre
-fr265.lang.heb = $(fr265.lang.heb);resources-fr265-heb
-fr265.lang.hrv = $(fr265.lang.hrv);resources-fr265-hrv
-fr265.lang.hun = $(fr265.lang.hun);resources-fr265-hun
-fr265.lang.ita = $(fr265.lang.ita);resources-fr265-ita
-fr265.lang.lav = $(fr265.lang.lav);resources-fr265-lav
-fr265.lang.lit = $(fr265.lang.lit);resources-fr265-lit
-fr265.lang.nob = $(fr265.lang.nob);resources-fr265-nob
-fr265.lang.pol = $(fr265.lang.pol);resources-fr265-pol
-fr265.lang.por = $(fr265.lang.por);resources-fr265-por
-fr265.lang.ron = $(fr265.lang.ron);resources-fr265-ron
-fr265.lang.rus = $(fr265.lang.rus);resources-fr265-rus
-fr265.lang.slo = $(fr265.lang.slo);resources-fr265-slo
-fr265.lang.slv = $(fr265.lang.slv);resources-fr265-slv
-fr265.lang.spa = $(fr265.lang.spa);resources-fr265-spa
-fr265.lang.swe = $(fr265.lang.swe);resources-fr265-swe
-fr265.lang.tur = $(fr265.lang.tur);resources-fr265-tur
-fr265.lang.ukr = $(fr265.lang.ukr);resources-fr265-ukr
-fr265.lang.ind = $(fr265.lang.ind);resources-fr265-ind
-fr265.lang.zsm = $(fr265.lang.zsm);resources-fr265-zsm
-fr265.lang.vie = $(fr265.lang.vie);resources-fr265-vie
-fr265.lang.zhs = $(fr265.lang.zhs);resources-fr265-zhs
-fr265.lang.zht = $(fr265.lang.zht);resources-fr265-zht
-fr265.lang.jpn = $(fr265.lang.jpn);resources-fr265-jpn
-fr265.lang.kor = $(fr265.lang.kor);resources-fr265-kor
-fr265.lang.tha = $(fr265.lang.tha);resources-fr265-tha
-
-
 # Set the venu445mm family qualifier
 venu445mm = $(round-454x454)
 venu445mm.resourcePath = $(venu445mm.resourcePath);resources-venu445mm
@@ -7680,6 +7768,50 @@ venu445mm.lang.zht = $(venu445mm.lang.zht);resources-venu445mm-zht
 venu445mm.lang.jpn = $(venu445mm.lang.jpn);resources-venu445mm-jpn
 venu445mm.lang.kor = $(venu445mm.lang.kor);resources-venu445mm-kor
 venu445mm.lang.tha = $(venu445mm.lang.tha);resources-venu445mm-tha
+
+
+# Set the fr265 family qualifier
+fr265 = $(round-416x416)
+fr265.resourcePath = $(fr265.resourcePath);resources-fr265
+fr265.personality = $(fr265.personality);$(devicesPath)\fr265;resources-fr265
+
+# Set the fr265 language-specific string resources
+fr265.lang.ara = $(fr265.lang.ara);resources-fr265-ara
+fr265.lang.bul = $(fr265.lang.bul);resources-fr265-bul
+fr265.lang.ces = $(fr265.lang.ces);resources-fr265-ces
+fr265.lang.dan = $(fr265.lang.dan);resources-fr265-dan
+fr265.lang.deu = $(fr265.lang.deu);resources-fr265-deu
+fr265.lang.dut = $(fr265.lang.dut);resources-fr265-dut
+fr265.lang.eng = $(fr265.lang.eng);resources-fr265-eng
+fr265.lang.est = $(fr265.lang.est);resources-fr265-est
+fr265.lang.fin = $(fr265.lang.fin);resources-fr265-fin
+fr265.lang.fre = $(fr265.lang.fre);resources-fr265-fre
+fr265.lang.gre = $(fr265.lang.gre);resources-fr265-gre
+fr265.lang.heb = $(fr265.lang.heb);resources-fr265-heb
+fr265.lang.hrv = $(fr265.lang.hrv);resources-fr265-hrv
+fr265.lang.hun = $(fr265.lang.hun);resources-fr265-hun
+fr265.lang.ita = $(fr265.lang.ita);resources-fr265-ita
+fr265.lang.lav = $(fr265.lang.lav);resources-fr265-lav
+fr265.lang.lit = $(fr265.lang.lit);resources-fr265-lit
+fr265.lang.nob = $(fr265.lang.nob);resources-fr265-nob
+fr265.lang.pol = $(fr265.lang.pol);resources-fr265-pol
+fr265.lang.por = $(fr265.lang.por);resources-fr265-por
+fr265.lang.ron = $(fr265.lang.ron);resources-fr265-ron
+fr265.lang.rus = $(fr265.lang.rus);resources-fr265-rus
+fr265.lang.slo = $(fr265.lang.slo);resources-fr265-slo
+fr265.lang.slv = $(fr265.lang.slv);resources-fr265-slv
+fr265.lang.spa = $(fr265.lang.spa);resources-fr265-spa
+fr265.lang.swe = $(fr265.lang.swe);resources-fr265-swe
+fr265.lang.tur = $(fr265.lang.tur);resources-fr265-tur
+fr265.lang.ukr = $(fr265.lang.ukr);resources-fr265-ukr
+fr265.lang.ind = $(fr265.lang.ind);resources-fr265-ind
+fr265.lang.zsm = $(fr265.lang.zsm);resources-fr265-zsm
+fr265.lang.vie = $(fr265.lang.vie);resources-fr265-vie
+fr265.lang.zhs = $(fr265.lang.zhs);resources-fr265-zhs
+fr265.lang.zht = $(fr265.lang.zht);resources-fr265-zht
+fr265.lang.jpn = $(fr265.lang.jpn);resources-fr265-jpn
+fr265.lang.kor = $(fr265.lang.kor);resources-fr265-kor
+fr265.lang.tha = $(fr265.lang.tha);resources-fr265-tha
 
 
 # Set the edge_520 family qualifier
@@ -7758,37 +7890,6 @@ fenixe.lang.kor = $(fenixe.lang.kor);resources-fenixe-kor
 fenixe.lang.tha = $(fenixe.lang.tha);resources-fenixe-tha
 
 
-# Set the vivoactive3mlte family qualifier
-vivoactive3mlte = $(round-240x240)
-vivoactive3mlte.resourcePath = $(vivoactive3mlte.resourcePath);resources-vivoactive3mlte
-vivoactive3mlte.personality = $(vivoactive3mlte.personality);$(devicesPath)\vivoactive3mlte;resources-vivoactive3mlte
-
-# Set the vivoactive3mlte language-specific string resources
-vivoactive3mlte.lang.ind = $(vivoactive3mlte.lang.ind);resources-vivoactive3mlte-ind
-vivoactive3mlte.lang.zsm = $(vivoactive3mlte.lang.zsm);resources-vivoactive3mlte-zsm
-vivoactive3mlte.lang.hrv = $(vivoactive3mlte.lang.hrv);resources-vivoactive3mlte-hrv
-vivoactive3mlte.lang.ces = $(vivoactive3mlte.lang.ces);resources-vivoactive3mlte-ces
-vivoactive3mlte.lang.dan = $(vivoactive3mlte.lang.dan);resources-vivoactive3mlte-dan
-vivoactive3mlte.lang.dut = $(vivoactive3mlte.lang.dut);resources-vivoactive3mlte-dut
-vivoactive3mlte.lang.eng = $(vivoactive3mlte.lang.eng);resources-vivoactive3mlte-eng
-vivoactive3mlte.lang.fin = $(vivoactive3mlte.lang.fin);resources-vivoactive3mlte-fin
-vivoactive3mlte.lang.fre = $(vivoactive3mlte.lang.fre);resources-vivoactive3mlte-fre
-vivoactive3mlte.lang.deu = $(vivoactive3mlte.lang.deu);resources-vivoactive3mlte-deu
-vivoactive3mlte.lang.gre = $(vivoactive3mlte.lang.gre);resources-vivoactive3mlte-gre
-vivoactive3mlte.lang.hun = $(vivoactive3mlte.lang.hun);resources-vivoactive3mlte-hun
-vivoactive3mlte.lang.ita = $(vivoactive3mlte.lang.ita);resources-vivoactive3mlte-ita
-vivoactive3mlte.lang.nob = $(vivoactive3mlte.lang.nob);resources-vivoactive3mlte-nob
-vivoactive3mlte.lang.pol = $(vivoactive3mlte.lang.pol);resources-vivoactive3mlte-pol
-vivoactive3mlte.lang.por = $(vivoactive3mlte.lang.por);resources-vivoactive3mlte-por
-vivoactive3mlte.lang.rus = $(vivoactive3mlte.lang.rus);resources-vivoactive3mlte-rus
-vivoactive3mlte.lang.slo = $(vivoactive3mlte.lang.slo);resources-vivoactive3mlte-slo
-vivoactive3mlte.lang.slv = $(vivoactive3mlte.lang.slv);resources-vivoactive3mlte-slv
-vivoactive3mlte.lang.spa = $(vivoactive3mlte.lang.spa);resources-vivoactive3mlte-spa
-vivoactive3mlte.lang.swe = $(vivoactive3mlte.lang.swe);resources-vivoactive3mlte-swe
-vivoactive3mlte.lang.ara = $(vivoactive3mlte.lang.ara);resources-vivoactive3mlte-ara
-vivoactive3mlte.lang.heb = $(vivoactive3mlte.lang.heb);resources-vivoactive3mlte-heb
-
-
 # Set the fr945 family qualifier
 fr945 = $(round-240x240)
 fr945.resourcePath = $(fr945.resourcePath);resources-fr945
@@ -7829,6 +7930,37 @@ fr945.lang.slv = $(fr945.lang.slv);resources-fr945-slv
 fr945.lang.spa = $(fr945.lang.spa);resources-fr945-spa
 fr945.lang.swe = $(fr945.lang.swe);resources-fr945-swe
 fr945.lang.tur = $(fr945.lang.tur);resources-fr945-tur
+
+
+# Set the vivoactive3mlte family qualifier
+vivoactive3mlte = $(round-240x240)
+vivoactive3mlte.resourcePath = $(vivoactive3mlte.resourcePath);resources-vivoactive3mlte
+vivoactive3mlte.personality = $(vivoactive3mlte.personality);$(devicesPath)\vivoactive3mlte;resources-vivoactive3mlte
+
+# Set the vivoactive3mlte language-specific string resources
+vivoactive3mlte.lang.ind = $(vivoactive3mlte.lang.ind);resources-vivoactive3mlte-ind
+vivoactive3mlte.lang.zsm = $(vivoactive3mlte.lang.zsm);resources-vivoactive3mlte-zsm
+vivoactive3mlte.lang.hrv = $(vivoactive3mlte.lang.hrv);resources-vivoactive3mlte-hrv
+vivoactive3mlte.lang.ces = $(vivoactive3mlte.lang.ces);resources-vivoactive3mlte-ces
+vivoactive3mlte.lang.dan = $(vivoactive3mlte.lang.dan);resources-vivoactive3mlte-dan
+vivoactive3mlte.lang.dut = $(vivoactive3mlte.lang.dut);resources-vivoactive3mlte-dut
+vivoactive3mlte.lang.eng = $(vivoactive3mlte.lang.eng);resources-vivoactive3mlte-eng
+vivoactive3mlte.lang.fin = $(vivoactive3mlte.lang.fin);resources-vivoactive3mlte-fin
+vivoactive3mlte.lang.fre = $(vivoactive3mlte.lang.fre);resources-vivoactive3mlte-fre
+vivoactive3mlte.lang.deu = $(vivoactive3mlte.lang.deu);resources-vivoactive3mlte-deu
+vivoactive3mlte.lang.gre = $(vivoactive3mlte.lang.gre);resources-vivoactive3mlte-gre
+vivoactive3mlte.lang.hun = $(vivoactive3mlte.lang.hun);resources-vivoactive3mlte-hun
+vivoactive3mlte.lang.ita = $(vivoactive3mlte.lang.ita);resources-vivoactive3mlte-ita
+vivoactive3mlte.lang.nob = $(vivoactive3mlte.lang.nob);resources-vivoactive3mlte-nob
+vivoactive3mlte.lang.pol = $(vivoactive3mlte.lang.pol);resources-vivoactive3mlte-pol
+vivoactive3mlte.lang.por = $(vivoactive3mlte.lang.por);resources-vivoactive3mlte-por
+vivoactive3mlte.lang.rus = $(vivoactive3mlte.lang.rus);resources-vivoactive3mlte-rus
+vivoactive3mlte.lang.slo = $(vivoactive3mlte.lang.slo);resources-vivoactive3mlte-slo
+vivoactive3mlte.lang.slv = $(vivoactive3mlte.lang.slv);resources-vivoactive3mlte-slv
+vivoactive3mlte.lang.spa = $(vivoactive3mlte.lang.spa);resources-vivoactive3mlte-spa
+vivoactive3mlte.lang.swe = $(vivoactive3mlte.lang.swe);resources-vivoactive3mlte-swe
+vivoactive3mlte.lang.ara = $(vivoactive3mlte.lang.ara);resources-vivoactive3mlte-ara
+vivoactive3mlte.lang.heb = $(vivoactive3mlte.lang.heb);resources-vivoactive3mlte-heb
 
 
 # Set the legacyherofirstavenger family qualifier

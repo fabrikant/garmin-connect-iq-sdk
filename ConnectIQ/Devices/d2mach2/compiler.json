@@ -35,7 +35,7 @@
     "deviceFamily": "round-454x454",
     "deviceGroup": "API level 5.2",
     "deviceId": "d2mach2",
-    "deviceVersion": "004f42a9e0a9751d93bd1fabe3d3d889505c3056",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "D2™ Mach 2",
     "displayType": "amoled",
     "enhancedGraphicSupport": true,
@@ -50,6 +50,7 @@
         "height": 65,
         "width": 65
     },
+    "maxPrgFilespace": 67108864,
     "orientation": 0,
     "partNumbers": [
         {

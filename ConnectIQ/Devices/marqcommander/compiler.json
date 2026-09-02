@@ -34,7 +34,7 @@
     "deviceFamily": "round-240x240",
     "deviceGroup": "API level 3.4",
     "deviceId": "marqcommander",
-    "deviceVersion": "8fc30743a4191ec19bcafa28e3ffcc2b5a958a17",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "MARQ® Commander",
     "displayType": "mip",
     "faceIt": {
@@ -80,6 +80,7 @@
         "height": 40,
         "width": 40
     },
+    "maxPrgFilespace": 67108864,
     "orientation": 0,
     "palette": {
         "colors": [

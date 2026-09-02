@@ -224,8 +224,8 @@ system_icon_destructive__hint_action_menu {
 }
 
 system_loc__hint_action_menu {
-    x: 287;
-    y: 71;
+    x: 293;
+    y: 56;
 }
 
 system_input__action_menu {
@@ -314,23 +314,23 @@ confirmation_font_enhanced_readability__body {
 }
 
 confirmation_loc__hint_confirm {
-    x: 285;
-    y: 66;
+    x: 290;
+    y: 60;
 }
 
 confirmation_loc__hint_reject {
-    x: 13;
+    x: 0;
     y: 233;
     horizontalJustification: left;
 }
 
 confirmation_loc__hint_delete {
-    x: 285;
-    y: 66;
+    x: 290;
+    y: 60;
 }
 
 confirmation_loc__hint_keep {
-    x: 13;
+    x: 0;
     y: 233;
     horizontalJustification: left;
 }
@@ -618,23 +618,23 @@ system_icon_destructive__hint_button_right_bottom {
 }
 
 system_loc__hint_button_left_top {
-    x: 12;
-    y: 64;
+    x: 0;
+    y: 53;
 }
 
 system_loc__hint_button_left_middle {
-    x: 6;
+    x: -4;
     y: 147;
 }
 
 system_loc__hint_button_left_bottom {
-    x: 13;
+    x: 2;
     y: 237;
 }
 
 system_loc__hint_button_right_top {
-    x: 287;
-    y: 71;
+    x: 293;
+    y: 56;
 }
 
 system_loc__hint_button_right_middle {
@@ -642,6 +642,6 @@ system_loc__hint_button_right_middle {
 }
 
 system_loc__hint_button_right_bottom {
-    x: 285;
-    y: 234;
+    x: 291;
+    y: 240;
 }

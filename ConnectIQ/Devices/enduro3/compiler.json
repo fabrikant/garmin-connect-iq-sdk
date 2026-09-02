@@ -35,7 +35,7 @@
     "deviceFamily": "round-280x280",
     "deviceGroup": "API level 6.0",
     "deviceId": "enduro3",
-    "deviceVersion": "64e9a617e9472a32c43687e18cd12264b67a820e",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Enduro™ 3",
     "displayType": "mip",
     "enhancedGraphicSupport": true,
@@ -50,11 +50,12 @@
         "height": 40,
         "width": 40
     },
+    "maxPrgFilespace": 67108864,
     "orientation": 0,
     "partNumbers": [
         {
-            "connectIQVersion": "6.0.0",
-            "firmwareVersion": 2125,
+            "connectIQVersion": "6.0.2",
+            "firmwareVersion": 2235,
             "languages": [
                 {
                     "code": "ara",

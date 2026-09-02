@@ -1065,5 +1065,9 @@
             "type": "heartrate"
         }
     ],
+    "sensorSampleRate": {
+        "highFrequencyRate": true,
+        "maxAccelRate": 100
+    },
     "watchdogCount": 120000
 }

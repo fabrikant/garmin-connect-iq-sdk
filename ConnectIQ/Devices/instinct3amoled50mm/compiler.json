@@ -29,9 +29,9 @@
         "width": 40
     },
     "deviceFamily": "round-416x416",
-    "deviceGroup": "API level 5.1",
+    "deviceGroup": "API level 6.0",
     "deviceId": "instinct3amoled50mm",
-    "deviceVersion": "ee2c90490395184b79ae3ac26e4ed9ec835c5208",
+    "deviceVersion": "a331630064dc3043c2508661e93a67218e43d8d4",
     "displayName": "Instinct® 3 AMOLED 50mm",
     "displayType": "amoled",
     "enhancedGraphicSupport": false,
@@ -44,7 +44,8 @@
     "orientation": 0,
     "partNumbers": [
         {
-            "connectIQVersion": "5.1.0",
+            "connectIQVersion": "6.0.2",
+            "firmwareVersion": 1415,
             "languages": [
                 {
                     "code": "ara",

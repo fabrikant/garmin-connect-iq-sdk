@@ -161,61 +161,6 @@
                 {
                     "filename": "FNT_006B458800_CDPG_ROBOTO_25",
                     "name": "simExtNumber5"
-                },
-                {
-                    "filename": "Bionic_Bold_Number_Only",
-                    "name": "BionicBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Bold",
-                    "name": "RobotoCondensedBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Regular",
-                    "name": "RobotoCondensedRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NotoSansSC-Medium-3",
-                    "name": "NotoSansSCMedium",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Kosugi-Regular-3",
-                    "name": "KosugiRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NanumGothic-Regular",
-                    "name": "NanumGothicRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Pridi-Regular_Garmin",
-                    "name": "PridiRegularGarmin",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_bold",
-                    "name": "SakkalMajallaBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_roman",
-                    "name": "SakkalMajallaRoman",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_bd",
-                    "name": "Swiss721Bold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_reg",
-                    "name": "Swiss721Regular",
-                    "type": "system_ttf"
                 }
             ]
         },
@@ -265,61 +210,6 @@
                 {
                     "filename": "FNT_006B410500_BIONIC_SEMI_BOLD_NUMBER_28",
                     "name": "glanceNumberFont"
-                },
-                {
-                    "filename": "Bionic_Bold_Number_Only",
-                    "name": "BionicBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Bold",
-                    "name": "RobotoCondensedBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Regular",
-                    "name": "RobotoCondensedRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NotoSansSC-Medium-3",
-                    "name": "NotoSansSCMedium",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Kosugi-Regular-3",
-                    "name": "KosugiRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NanumGothic-Regular",
-                    "name": "NanumGothicRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Pridi-Regular_Garmin",
-                    "name": "PridiRegularGarmin",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_bold",
-                    "name": "SakkalMajallaBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_roman",
-                    "name": "SakkalMajallaRoman",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_bd",
-                    "name": "Swiss721Bold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_reg",
-                    "name": "Swiss721Regular",
-                    "type": "system_ttf"
                 }
             ]
         },
@@ -369,61 +259,6 @@
                 {
                     "filename": "FNT_006B410500_BIONIC_SEMI_BOLD_NUMBER_28",
                     "name": "glanceNumberFont"
-                },
-                {
-                    "filename": "Bionic_Bold_Number_Only",
-                    "name": "BionicBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Bold",
-                    "name": "RobotoCondensedBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Regular",
-                    "name": "RobotoCondensedRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NotoSansSC-Medium-3",
-                    "name": "NotoSansSCMedium",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Kosugi-Regular-3",
-                    "name": "KosugiRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NanumGothic-Regular",
-                    "name": "NanumGothicRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Pridi-Regular_Garmin",
-                    "name": "PridiRegularGarmin",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_bold",
-                    "name": "SakkalMajallaBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_roman",
-                    "name": "SakkalMajallaRoman",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_bd",
-                    "name": "Swiss721Bold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_reg",
-                    "name": "Swiss721Regular",
-                    "type": "system_ttf"
                 }
             ]
         },
@@ -473,61 +308,6 @@
                 {
                     "filename": "FNT_006B410500_BIONIC_SEMI_BOLD_NUMBER_28",
                     "name": "glanceNumberFont"
-                },
-                {
-                    "filename": "Bionic_Bold_Number_Only",
-                    "name": "BionicBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Bold",
-                    "name": "RobotoCondensedBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Regular",
-                    "name": "RobotoCondensedRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NotoSansSC-Medium-3",
-                    "name": "NotoSansSCMedium",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Kosugi-Regular-3",
-                    "name": "KosugiRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NanumGothic-Regular",
-                    "name": "NanumGothicRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Pridi-Regular_Garmin",
-                    "name": "PridiRegularGarmin",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_bold",
-                    "name": "SakkalMajallaBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_roman",
-                    "name": "SakkalMajallaRoman",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_bd",
-                    "name": "Swiss721Bold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_reg",
-                    "name": "Swiss721Regular",
-                    "type": "system_ttf"
                 }
             ]
         },
@@ -577,61 +357,6 @@
                 {
                     "filename": "FNT_006B410500_BIONIC_SEMI_BOLD_NUMBER_28",
                     "name": "glanceNumberFont"
-                },
-                {
-                    "filename": "Bionic_Bold_Number_Only",
-                    "name": "BionicBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Bold",
-                    "name": "RobotoCondensedBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "RobotoCondensed-Regular",
-                    "name": "RobotoCondensedRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NotoSansSC-Medium-3",
-                    "name": "NotoSansSCMedium",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Kosugi-Regular-3",
-                    "name": "KosugiRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "NanumGothic-Regular",
-                    "name": "NanumGothicRegular",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "Pridi-Regular_Garmin",
-                    "name": "PridiRegularGarmin",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_bold",
-                    "name": "SakkalMajallaBold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "sakkal_majalla_roman",
-                    "name": "SakkalMajallaRoman",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_bd",
-                    "name": "Swiss721Bold",
-                    "type": "system_ttf"
-                },
-                {
-                    "filename": "swiss_721_reg",
-                    "name": "Swiss721Regular",
-                    "type": "system_ttf"
                 }
             ]
         }

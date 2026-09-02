@@ -1,5 +1,5 @@
 {
-    "appStorageCapacity": 131072,
+    "appStorageCapacity": 10485760,
     "constellationConfiguration": [
         {
             "configuration": [
